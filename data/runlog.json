@@ -1,40 +1,40 @@
 {
- "time": "2026-11-29 02:59",
+ "time": "2026-11-30 03:26",
  "sources": [
   {
    "source": "文化部",
    "status": "成功",
-   "fetched": 400,
-   "kept": 44,
-   "seconds": 2.5
+   "fetched": 391,
+   "kept": 42,
+   "seconds": 2.7
   },
   {
    "source": "觀光署",
-   "status": "成功",
-   "fetched": 1211,
-   "kept": 31,
-   "seconds": 3.8
+   "status": "失敗：ConnectionError HTTPSConnectionPool(host='media.taiwan.net.tw', port=443): Max retries exceeded with url: /XMLReleaseAll_public/v2.0/Zh_",
+   "fetched": 0,
+   "kept": 0,
+   "seconds": 282.9
   },
   {
    "source": "北市圖",
    "status": "成功",
    "fetched": 10,
    "kept": 8,
-   "seconds": 2.9
+   "seconds": 0.8
   },
   {
    "source": "新北圖",
    "status": "成功",
-   "fetched": 11,
-   "kept": 9,
-   "seconds": 3.7
+   "fetched": 10,
+   "kept": 8,
+   "seconds": 5.4
   },
   {
    "source": "科教館",
    "status": "成功",
-   "fetched": 34,
-   "kept": 16,
-   "seconds": 25.3
+   "fetched": 33,
+   "kept": 15,
+   "seconds": 28.4
   },
   {
    "source": "桃園市民卡",
@@ -46,45 +46,45 @@
   {
    "source": "ACCUPASS",
    "status": "成功",
-   "fetched": 139,
-   "kept": 62,
-   "seconds": 4.5
+   "fetched": 137,
+   "kept": 59,
+   "seconds": 3.9
   },
   {
    "source": "花博公園",
    "status": "成功",
    "fetched": 27,
-   "kept": 9,
-   "seconds": 2.8
+   "kept": 7,
+   "seconds": 1.5
   },
   {
    "source": "華山1914",
    "status": "成功",
-   "fetched": 41,
+   "fetched": 37,
    "kept": 3,
-   "seconds": 4.2
+   "seconds": 5.3
   },
   {
    "source": "松山文創園區",
    "status": "成功",
    "fetched": 20,
-   "kept": 1,
-   "seconds": 0.8
+   "kept": 0,
+   "seconds": 1.1
   },
   {
    "source": "新聞線索",
    "status": "成功",
-   "fetched": 75,
-   "kept": 75
+   "fetched": 91,
+   "kept": 91
   }
  ],
  "stats": {
-  "原始": 183,
+  "原始": 142,
   "排除字": 17,
   "非兒童": 0,
-  "年齡不符": 5,
+  "年齡不符": 3,
   "超過價格": 8,
   "已排除": 0,
-  "收錄": 141
+  "收錄": 105
  }
 }
