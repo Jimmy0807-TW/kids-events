@@ -153,6 +153,46 @@
  },
  {
   "source": "文化部",
+  "uid": "文化部:6b0e5f8f647a94570fc7aef0",
+  "title": "目聶仔影展 3 - 今天不拍片 !",
+  "url": "https://app.notion.com/p/vol-3-4235e040357b80d5ad0dd8188a8cc00c",
+  "org": "目聶映像文化",
+  "gov": false,
+  "price": 200,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2026-12-12",
+    "end": "2026-12-12",
+    "city": "臺北市",
+    "venue": "CLASSROOM"
+   },
+   {
+    "start": "2026-12-12",
+    "end": "2026-12-12",
+    "city": "臺北市",
+    "venue": "CLASSROOM"
+   },
+   {
+    "start": "2026-12-12",
+    "end": "2026-12-12",
+    "city": "臺北市",
+    "venue": "CLASSROOM"
+   },
+   {
+    "start": "2026-12-12",
+    "end": "2026-12-12",
+    "city": "臺北市",
+    "venue": "CLASSROOM"
+   }
+  ],
+  "text": "目聶仔影展 3 - 今天不拍片 ! 親子單元放映場票價：NT$ 200\n放映加工作坊：NT$ 700 票價：700 元 （1組）\n預計招生：10 組親子 （1 組以 1 大 1 小為主，若 2 位大人陪同，請多購買一張親子電影放映票 200 元） \n適合對象：對實驗電影、類比影像、跨媒材創作有興趣的親子家庭（無需相關經驗）\n 放映單元票價：NT$ 300\n 放映單元票價：NT$ 300\n 不靠攝影機，也能拍電影？\n今年的目聶仔影展「今天不拍片！」以「無攝影機電影」為題，探索在鏡頭與演算法之外，影像觸及真實的另一種可能。\n影展集結手工製作、檔案影像再利用、電腦繪圖、電玩引擎及 AI 生成等非傳統拍攝作品，透過三場精選短片放映、現場表演與實作工作坊，將影像本質從「鏡頭捕捉」導向「物質碰撞」、「系統生成」與「雙手創造」，讓「無機」成為解放影像生命力的「有機」起點。\n【12/12 放映場次（僅此一天）】\n！每場都有難得的16mm 拷貝放映！\n13:00 親子單元「沒攝影機也 OK!」：國內外經典短片放映選加上「手搖動畫箱」親子工作坊，讓孩子感受以手繪、刻畫、拼貼、音樂與動態交織而成的豐富影像世",
+  "kid_required": false
+ },
+ {
+  "source": "文化部",
   "uid": "文化部:6ac7cf8326b324165c32e5c4",
   "title": "2026藝姿舞集【童顏舞記13】《鹽來有你》",
   "url": "https://www.opentix.life/program/2105134533009416192",
@@ -1073,6 +1113,70 @@
  },
  {
   "source": "文化部",
+  "uid": "文化部:6aecb87726b3245efc753795",
+  "title": "《小小音樂大師課》孩子們的冬季交響樂・高雄",
+  "url": "https://www.opentix.life/program/2116064054735835137",
+  "org": "OPENTIX兩廳院文化生活",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2026-12-12",
+    "end": "2026-12-12",
+    "city": "高雄市",
+    "venue": "衛武營國家藝術文化中心1184排練室3"
+   },
+   {
+    "start": "2026-12-12",
+    "end": "2026-12-12",
+    "city": "高雄市",
+    "venue": "衛武營國家藝術文化中心1184排練室3"
+   },
+   {
+    "start": "2026-12-12",
+    "end": "2026-12-12",
+    "city": "高雄市",
+    "venue": "衛武營國家藝術文化中心1184排練室3"
+   },
+   {
+    "start": "2026-12-12",
+    "end": "2026-12-12",
+    "city": "高雄市",
+    "venue": "衛武營國家藝術文化中心1184排練室3"
+   },
+   {
+    "start": "2027-01-30",
+    "end": "2027-01-30",
+    "city": "高雄市",
+    "venue": "衛武營國家藝術文化中心1184排練室3"
+   },
+   {
+    "start": "2027-01-30",
+    "end": "2027-01-30",
+    "city": "高雄市",
+    "venue": "衛武營國家藝術文化中心1184排練室3"
+   },
+   {
+    "start": "2027-01-30",
+    "end": "2027-01-30",
+    "city": "高雄市",
+    "venue": "衛武營國家藝術文化中心1184排練室3"
+   },
+   {
+    "start": "2027-01-30",
+    "end": "2027-01-30",
+    "city": "高雄市",
+    "venue": "衛武營國家藝術文化中心1184排練室3"
+   }
+  ],
+  "text": "《小小音樂大師課》孩子們的冬季交響樂・高雄",
+  "kid_required": false
+ },
+ {
+  "source": "文化部",
   "uid": "文化部:5b3dd544aaa378d7ca9a2e9a",
   "title": "科博館《古代人說故事》南屯山仔腳遺址出土的鐵刀首亮相!",
   "url": "http://www.nmns.edu.tw/ch/visit/price.htm",
@@ -1084,7 +1188,7 @@
   "reg_end": null,
   "sessions": [
    {
-    "start": "2026-12-03",
+    "start": "2026-12-04",
     "end": "2028-12-31",
     "city": "臺中市",
     "venue": "人類文化廳二樓"
@@ -1569,70 +1673,6 @@
    }
   ],
   "text": "《小小音樂大師課》孩子們的冬季交響樂・臺中",
-  "kid_required": false
- },
- {
-  "source": "文化部",
-  "uid": "文化部:6aecb87726b3245efc753795",
-  "title": "《小小音樂大師課》孩子們的冬季交響樂・高雄",
-  "url": "https://www.opentix.life/program/2116064054735835137",
-  "org": "OPENTIX兩廳院文化生活",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-12-12",
-    "end": "2026-12-12",
-    "city": "高雄市",
-    "venue": "衛武營國家藝術文化中心1184排練室3"
-   },
-   {
-    "start": "2026-12-12",
-    "end": "2026-12-12",
-    "city": "高雄市",
-    "venue": "衛武營國家藝術文化中心1184排練室3"
-   },
-   {
-    "start": "2026-12-12",
-    "end": "2026-12-12",
-    "city": "高雄市",
-    "venue": "衛武營國家藝術文化中心1184排練室3"
-   },
-   {
-    "start": "2026-12-12",
-    "end": "2026-12-12",
-    "city": "高雄市",
-    "venue": "衛武營國家藝術文化中心1184排練室3"
-   },
-   {
-    "start": "2027-01-30",
-    "end": "2027-01-30",
-    "city": "高雄市",
-    "venue": "衛武營國家藝術文化中心1184排練室3"
-   },
-   {
-    "start": "2027-01-30",
-    "end": "2027-01-30",
-    "city": "高雄市",
-    "venue": "衛武營國家藝術文化中心1184排練室3"
-   },
-   {
-    "start": "2027-01-30",
-    "end": "2027-01-30",
-    "city": "高雄市",
-    "venue": "衛武營國家藝術文化中心1184排練室3"
-   },
-   {
-    "start": "2027-01-30",
-    "end": "2027-01-30",
-    "city": "高雄市",
-    "venue": "衛武營國家藝術文化中心1184排練室3"
-   }
-  ],
-  "text": "《小小音樂大師課》孩子們的冬季交響樂・高雄",
   "kid_required": false
  },
  {
@@ -2154,7 +2194,7 @@
   "reg_end": null,
   "sessions": [
    {
-    "start": "2026-12-03",
+    "start": "2026-12-04",
     "end": "2028-12-31",
     "city": "臺中市",
     "venue": "人類文化廳二樓"
@@ -3485,12 +3525,6 @@
   "reg_end": null,
   "sessions": [
    {
-    "start": "2026-12-02",
-    "end": "2026-12-02",
-    "city": "臺北市",
-    "venue": "總館地下2樓小小世界外文圖書館「多功能活動室」 小小世界外文圖書館 地址:臺北市大安區建國南路2段125號地下2樓 服務"
-   },
-   {
     "start": "2026-12-09",
     "end": "2026-12-09",
     "city": "臺北市",
@@ -3541,31 +3575,6 @@
    }
   ],
   "text": "叮叮噹～叮叮噹～聖誕節快到了！今年，邀請小朋友變身「小小館員」，一起來圖書館過聖誕啦！跟著林老師走進充滿驚喜的故事世界，聽聽有趣的聖誕故事、發揮想像力做美勞，大家一起玩遊戲，享受溫馨又歡樂的家庭時光。\n【活動時間】12月19日（六）下午2時30分至4時\n【活動地點】大同分館B1樂齡學習中心\n【活動對象】幼稚園至小學\n【報名時間】11月25日（三）至12月14日（一）\n【報名說明】親子或祖孫2人一組，共20組，採抽籤方式決定\n【錄取公告】12月15日（二）下午9時前公布於大同分館Facebook\n【報名網址】\nhttps://www.beclass.com/rid=30528306aa4f4e924c18\n歡迎全家大小一起來，度過一個充滿童趣與驚喜的聖誕午後！❤️",
-  "kid_required": false
- },
- {
-  "source": "北市圖",
-  "uid": "北市圖:7C764822750EB7D0",
-  "title": "親子美育數位圖書館「佳節叮噹:聖誕毬果創作」講座",
-  "url": "https://tpml.gov.taipei/News_Content.aspx?n=49F42C0F3A955E81&s=7C764822750EB7D0",
-  "org": "臺北市立圖書館",
-  "gov": true,
-  "price": 0,
-  "age": [
-   6,
-   12
-  ],
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-12-06",
-    "end": "2026-12-06",
-    "city": "臺北市",
-    "venue": "親子美育數位圖書館2樓多功能放映室 (臺北市南港區研究院路2段61巷15號2樓)"
-   }
-  ],
-  "text": "聖誕節的腳步近了！今年冬天，邀請大小朋友一起透過繪本「選棵松樹過聖誕」、「我就是這樣的一棵樹」以及「我是聖誕樹」，走進充滿溫暖與想像的聖誕世界，讓閱讀與手作為節日增添美好回憶。藉由精采的故事內容，認識不同國家的聖誕文化，在故事中學習接納不完美，發現每個人、每件事都有獨特的美好。並且，活動中老師將帶領大小朋友運用天然松果與繽紛毛球，發揮創意與想像力，親手製作可愛的聖誕毬果吊飾。讓原本平凡的松果，搖身一變成為充滿節慶氣息的獨特作品！\n一、\n活動講題：\n佳節叮噹:聖誕毬果創作\n二、\n活動時間：\n12月6日(日) 下午2時至4時\n三、\n活動講師：\n佘心亭老師\n新北市國際藝術村駐村藝術家\n四、\n活動地點：\n親子美育數位圖書館2樓多功能放映室\n(臺北市南港區研究院路2段61巷15號2樓)\n五、\n報名方式：\n線上報名：\nhttps://forms.gle/UwHf4aTbJ48Vu8t68\n六、\n活動對象：\n6歲至12歲兒童及其家長\n(名額限定12組親子，活動開始後10分鐘未到者，則將名額開放現場候補參加者。)\n七、\n交通路線\n交通路線：\nhttps://reurl.cc/yYX9Xl",
   "kid_required": false
  },
  {
@@ -3728,6 +3737,82 @@
  },
  {
   "source": "新北圖",
+  "uid": "新北圖:a4d5214e76fb44abb83d3144e0700f9d",
+  "title": "【總館】2026臺灣閱讀節歡樂嘉年華,12/5(六)~6(日)熱鬧登場",
+  "url": "https://www.library.ntpc.gov.tw/singlehtml/ActvInfo?cntId=a4d5214e76fb44abb83d3144e0700f9d",
+  "org": "新北市立圖書館",
+  "gov": true,
+  "price": 0,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2026-12-05",
+    "end": "2026-12-05",
+    "city": "新北市",
+    "venue": "國立中正紀念堂園區 《新北限定活動》 A 區(海洋區/民主大道) 旅圖小徑(攤位11)/「新北對對碰」 《12/5(六)"
+   },
+   {
+    "start": "2026-12-05",
+    "end": "2026-12-05",
+    "city": "新北市",
+    "venue": "國立中正紀念堂園區 《新北限定活動》 A 區(海洋區/民主大道) 旅圖小徑(攤位11)/「新北對對碰」 《12/5(六)"
+   },
+   {
+    "start": "2026-12-06",
+    "end": "2026-12-06",
+    "city": "新北市",
+    "venue": "國立中正紀念堂園區 《新北限定活動》 A 區(海洋區/民主大道) 旅圖小徑(攤位11)/「新北對對碰」 《12/5(六)"
+   },
+   {
+    "start": "2026-12-05",
+    "end": "2026-12-05",
+    "city": "新北市",
+    "venue": "國立中正紀念堂園區 《新北限定活動》 A 區(海洋區/民主大道) 旅圖小徑(攤位11)/「新北對對碰」 《12/5(六)"
+   },
+   {
+    "start": "2026-12-05",
+    "end": "2026-12-05",
+    "city": "新北市",
+    "venue": "國立中正紀念堂園區 《新北限定活動》 A 區(海洋區/民主大道) 旅圖小徑(攤位11)/「新北對對碰」 《12/5(六)"
+   },
+   {
+    "start": "2026-12-06",
+    "end": "2026-12-06",
+    "city": "新北市",
+    "venue": "國立中正紀念堂園區 《新北限定活動》 A 區(海洋區/民主大道) 旅圖小徑(攤位11)/「新北對對碰」 《12/5(六)"
+   },
+   {
+    "start": "2026-12-05",
+    "end": "2026-12-05",
+    "city": "新北市",
+    "venue": "國立中正紀念堂園區 《新北限定活動》 A 區(海洋區/民主大道) 旅圖小徑(攤位11)/「新北對對碰」 《12/5(六)"
+   },
+   {
+    "start": "2026-12-06",
+    "end": "2026-12-06",
+    "city": "新北市",
+    "venue": "國立中正紀念堂園區 《新北限定活動》 A 區(海洋區/民主大道) 旅圖小徑(攤位11)/「新北對對碰」 《12/5(六)"
+   },
+   {
+    "start": "2026-12-05",
+    "end": "2026-12-05",
+    "city": "新北市",
+    "venue": "國立中正紀念堂園區 《新北限定活動》 A 區(海洋區/民主大道) 旅圖小徑(攤位11)/「新北對對碰」 《12/5(六)"
+   },
+   {
+    "start": "2026-12-06",
+    "end": "2026-12-06",
+    "city": "新北市",
+    "venue": "國立中正紀念堂園區 《新北限定活動》 A 區(海洋區/民主大道) 旅圖小徑(攤位11)/「新北對對碰」 《12/5(六)"
+   }
+  ],
+  "text": "article-page paging-content\">\n【總館】2026臺灣閱讀節歡樂嘉年華，12/5(六)~6(日)熱鬧登場\n2026\n臺灣閱讀節歡樂嘉年華，熱鬧登場!\n【2026臺灣閱讀節-閱見新世界】詳細活動\n(請點)\n☆活動日期/時間：115年12/5(六)、12/6(日)/10:00-17:00\n☆活動地點：國立中正紀念堂園區\n《新北限定活動》\nA\n區（海洋區／民主大道）\n旅圖小徑(攤位11)/「新北對對碰」\n《12/5(六)》\n鴻圖大展行動書車(攤位10)/「借書學魔法‧驚喜大揭密」\n《12/5(六)-12/6(日)》\nB\n區（宇宙區／大忠門、北林蔭大道）\n歡樂故事村《故事遊樂園》\n《12/5(六)-12/6(日)》\n（12/5）活動表 ( 12/6 )活動表\n※主辦單位保留異動之權利，詳細說明及活動資訊以官網公告為準。",
+  "kid_required": false
+ },
+ {
+  "source": "新北圖",
   "uid": "新北圖:56d124b4642149a0a58f022221ac7d07",
   "title": "【淡水分館】 115年12月系列活動:《偶戲傳奇》",
   "url": "https://www.library.ntpc.gov.tw/singlehtml/ActvInfo?cntId=56d124b4642149a0a58f022221ac7d07",
@@ -3835,32 +3920,14 @@
   "reg_end": null,
   "sessions": [
    {
-    "start": "2026-12-02",
-    "end": "2026-12-02",
-    "city": "新北市",
-    "venue": "新店分館3樓多功能教室 (新北市新店區北新路3段105巷2號3樓) 報名:即日起網路報名 https://reurl"
-   },
-   {
     "start": "2026-12-30",
     "end": "2026-12-30",
     "city": "新北市",
     "venue": "新店分館3樓多功能教室 (新北市新店區北新路3段105巷2號3樓) 報名:即日起網路報名 https://reurl"
    },
    {
-    "start": "2026-12-02",
-    "end": "2026-12-02",
-    "city": "新北市",
-    "venue": "新店分館3樓多功能教室 (新北市新店區北新路3段105巷2號3樓) 報名:即日起網路報名 https://reurl"
-   },
-   {
     "start": "2026-12-30",
     "end": "2026-12-30",
-    "city": "新北市",
-    "venue": "新店分館3樓多功能教室 (新北市新店區北新路3段105巷2號3樓) 報名:即日起網路報名 https://reurl"
-   },
-   {
-    "start": "2026-12-02",
-    "end": "2026-12-02",
     "city": "新北市",
     "venue": "新店分館3樓多功能教室 (新北市新店區北新路3段105巷2號3樓) 報名:即日起網路報名 https://reurl"
    },
@@ -4248,6 +4315,353 @@
  },
  {
   "source": "科教館",
+  "uid": "科教館:0000008171",
+  "title": "臺北科學藝術園區裡的大冒險(三日班)",
+  "url": "https://estore.ntsec.gov.tw/classDetail.aspx?CLASS_NUM=0000008171",
+  "org": "國立臺灣科學教育館",
+  "gov": true,
+  "price": 5500,
+  "age": [
+   6,
+   12
+  ],
+  "reg_start": "2026-10-16",
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-02-01",
+    "end": "2027-02-03",
+    "city": "臺北市",
+    "venue": "國立臺灣科學教育館"
+   }
+  ],
+  "text": "台北科學藝術園區裡的大冒險(三日班)",
+  "kid_required": false
+ },
+ {
+  "source": "科教館",
+  "uid": "科教館:0000008172",
+  "title": "2027/02/01 ~ 2027/02/03",
+  "url": "https://estore.ntsec.gov.tw/classDetail.aspx?CLASS_NUM=0000008172",
+  "org": "國立臺灣科學教育館",
+  "gov": true,
+  "price": 4500,
+  "age": null,
+  "reg_start": "2026-10-16",
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-02-01",
+    "end": "2027-02-03",
+    "city": "臺北市",
+    "venue": "國立臺灣科學教育館"
+   }
+  ],
+  "text": "2027/02/01 ~ 2027/02/03",
+  "kid_required": false
+ },
+ {
+  "source": "科教館",
+  "uid": "科教館:0000008173",
+  "title": "【AI寫程式系列(Vibe Coding)】植物大戰殭屍AI遊戲開發營",
+  "url": "https://estore.ntsec.gov.tw/classDetail.aspx?CLASS_NUM=0000008173",
+  "org": "國立臺灣科學教育館",
+  "gov": true,
+  "price": 4500,
+  "age": [
+   6,
+   12
+  ],
+  "reg_start": "2026-10-16",
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-02-01",
+    "end": "2027-02-03",
+    "city": "臺北市",
+    "venue": "國立臺灣科學教育館"
+   }
+  ],
+  "text": "【AI寫程式系列(Vibe Coding)】植物大戰殭屍AI遊戲開發營\n問題請洽陳老師(分機1417)。",
+  "kid_required": false
+ },
+ {
+  "source": "科教館",
+  "uid": "科教館:0000008174",
+  "title": "玩桌遊學數學:用遊戲培養孩子的數感與世界觀",
+  "url": "https://estore.ntsec.gov.tw/classDetail.aspx?CLASS_NUM=0000008174",
+  "org": "國立臺灣科學教育館",
+  "gov": true,
+  "price": 1800,
+  "age": [
+   6,
+   12
+  ],
+  "reg_start": "2026-10-16",
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-02-01",
+    "end": "2027-02-01",
+    "city": "臺北市",
+    "venue": "國立臺灣科學教育館"
+   }
+  ],
+  "text": "玩桌遊學數學：用遊戲培養孩子的數感與世界觀\n之權利。",
+  "kid_required": false
+ },
+ {
+  "source": "科教館",
+  "uid": "科教館:0000008169",
+  "title": "STEAM科學星際戰",
+  "url": "https://estore.ntsec.gov.tw/classDetail.aspx?CLASS_NUM=0000008169",
+  "org": "國立臺灣科學教育館",
+  "gov": true,
+  "price": 4000,
+  "age": [
+   6,
+   12
+  ],
+  "reg_start": "2026-10-16",
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-02-01",
+    "end": "2027-02-03",
+    "city": "臺北市",
+    "venue": "國立臺灣科學教育館"
+   }
+  ],
+  "text": "STEAM科學星際戰\n1.拉線賽車",
+  "kid_required": false
+ },
+ {
+  "source": "科教館",
+  "uid": "科教館:0000008137",
+  "title": "AI小創客的採礦實驗室",
+  "url": "https://estore.ntsec.gov.tw/classDetail.aspx?CLASS_NUM=0000008137",
+  "org": "國立臺灣科學教育館",
+  "gov": true,
+  "price": 7400,
+  "age": [
+   6,
+   12
+  ],
+  "reg_start": "2026-10-14",
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-02-01",
+    "end": "2027-02-03",
+    "city": "臺北市",
+    "venue": "國立臺灣科學教育館"
+   }
+  ],
+  "text": "AI小創客的採礦實驗室",
+  "kid_required": false
+ },
+ {
+  "source": "科教館",
+  "uid": "科教館:0000008139",
+  "title": "2027/02/01 ~ 2027/02/03",
+  "url": "https://estore.ntsec.gov.tw/classDetail.aspx?CLASS_NUM=0000008139",
+  "org": "國立臺灣科學教育館",
+  "gov": true,
+  "price": 7776,
+  "age": [
+   6,
+   12
+  ],
+  "reg_start": "2026-10-14",
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-02-01",
+    "end": "2027-02-03",
+    "city": "臺北市",
+    "venue": "國立臺灣科學教育館"
+   }
+  ],
+  "text": "2027/02/01 ~ 2027/02/03\n1、布布恰恰變型怪:幫用力打它會碰壁,輕輕觸碰又會陷入的變形怪到底是什麼東西呢?幫孩子們建構「微觀」的概念,由物質的原子及分子談起,並以許多有趣的實驗進行「物理變化」、「化學變化」。",
+  "kid_required": false
+ },
+ {
+  "source": "科教館",
+  "uid": "科教館:0000008141",
+  "title": "2027/02/01 ~ 2027/02/03",
+  "url": "https://estore.ntsec.gov.tw/classDetail.aspx?CLASS_NUM=0000008141",
+  "org": "國立臺灣科學教育館",
+  "gov": true,
+  "price": 7200,
+  "age": [
+   6,
+   12
+  ],
+  "reg_start": "2026-10-14",
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-02-01",
+    "end": "2027-02-03",
+    "city": "臺北市",
+    "venue": "國立臺灣科學教育館"
+   }
+  ],
+  "text": "2027/02/01 ~ 2027/02/03\n1、骨頭的祕密拼圖:拼裝人體骨骼模型,認識支撐我們身體的骨頭秘密。",
+  "kid_required": false
+ },
+ {
+  "source": "科教館",
+  "uid": "科教館:0000008165",
+  "title": "【寒假營隊】初階邏輯-Artec程式機器人",
+  "url": "https://estore.ntsec.gov.tw/classDetail.aspx?CLASS_NUM=0000008165",
+  "org": "國立臺灣科學教育館",
+  "gov": true,
+  "price": 6500,
+  "age": [
+   6,
+   12
+  ],
+  "reg_start": "2026-10-16",
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-02-01",
+    "end": "2027-02-03",
+    "city": "臺北市",
+    "venue": "國立臺灣科學教育館"
+   }
+  ],
+  "text": "【寒假營隊】初階邏輯-Artec程式機器人",
+  "kid_required": false
+ },
+ {
+  "source": "科教館",
+  "uid": "科教館:0000008166",
+  "title": "【寒假營隊】夜市王!夜市裡的科學玩家",
+  "url": "https://estore.ntsec.gov.tw/classDetail.aspx?CLASS_NUM=0000008166",
+  "org": "國立臺灣科學教育館",
+  "gov": true,
+  "price": 6000,
+  "age": [
+   6,
+   12
+  ],
+  "reg_start": "2026-10-16",
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-02-01",
+    "end": "2027-02-03",
+    "city": "臺北市",
+    "venue": "國立臺灣科學教育館"
+   }
+  ],
+  "text": "【寒假營隊】夜市王！夜市裡的科學玩家",
+  "kid_required": false
+ },
+ {
+  "source": "科教館",
+  "uid": "科教館:0000008167",
+  "title": "【寒假營隊】昆蟲採集家-採集工具實作與應用",
+  "url": "https://estore.ntsec.gov.tw/classDetail.aspx?CLASS_NUM=0000008167",
+  "org": "國立臺灣科學教育館",
+  "gov": true,
+  "price": 6000,
+  "age": [
+   6,
+   12
+  ],
+  "reg_start": "2026-10-16",
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-02-01",
+    "end": "2027-02-03",
+    "city": "臺北市",
+    "venue": "國立臺灣科學教育館"
+   }
+  ],
+  "text": "【寒假營隊】昆蟲採集家-採集工具實作與應用",
+  "kid_required": false
+ },
+ {
+  "source": "科教館",
+  "uid": "科教館:0000008162",
+  "title": "足球無人機競技訓練A (含無人機一臺)",
+  "url": "https://estore.ntsec.gov.tw/classDetail.aspx?CLASS_NUM=0000008162",
+  "org": "國立臺灣科學教育館",
+  "gov": true,
+  "price": 8800,
+  "age": [
+   6,
+   12
+  ],
+  "reg_start": "2026-10-15",
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-02-01",
+    "end": "2027-02-03",
+    "city": "臺北市",
+    "venue": "國立臺灣科學教育館"
+   }
+  ],
+  "text": "足球無人機競技訓練Ａ (含無人機一台)\n僅供參考,實際內容將以開課後為主,且主辦單位保有修改或刪除之權利。",
+  "kid_required": false
+ },
+ {
+  "source": "科教館",
+  "uid": "科教館:0000008180",
+  "title": "智高積木-Micro:bit機器人",
+  "url": "https://estore.ntsec.gov.tw/classDetail.aspx?CLASS_NUM=0000008180",
+  "org": "國立臺灣科學教育館",
+  "gov": true,
+  "price": 4000,
+  "age": [
+   6,
+   12
+  ],
+  "reg_start": "2026-10-16",
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-02-01",
+    "end": "2027-02-03",
+    "city": "臺北市",
+    "venue": "國立臺灣科學教育館"
+   }
+  ],
+  "text": "智高積木-Micro:bit機器人\n相關問題請洽02-6610-1234#1509吳小姐。",
+  "kid_required": false
+ },
+ {
+  "source": "科教館",
+  "uid": "科教館:0000008181",
+  "title": "2027/02/01 ~ 2027/02/03",
+  "url": "https://estore.ntsec.gov.tw/classDetail.aspx?CLASS_NUM=0000008181",
+  "org": "國立臺灣科學教育館",
+  "gov": true,
+  "price": 2400,
+  "age": [
+   3,
+   6
+  ],
+  "reg_start": "2026-10-16",
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-02-01",
+    "end": "2027-02-03",
+    "city": "臺北市",
+    "venue": "國立臺灣科學教育館"
+   }
+  ],
+  "text": "2027/02/01 ~ 2027/02/03\n之權利。",
+  "kid_required": false
+ },
+ {
+  "source": "科教館",
   "uid": "科教館:0000008188",
   "title": "【賽恩斯會員專屬日】平衡遊具",
   "url": "https://estore.ntsec.gov.tw/classDetail.aspx?CLASS_NUM=0000008188",
@@ -4360,28 +4774,6 @@
    }
   ],
   "text": "親子拓印春聯 親子手作",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
-  "uid": "ACCUPASS:2611170829211749769965",
-  "title": "扭扭桌上花藝親子手作",
-  "url": "https://www.accupass.com/event/2611170829211749769965",
-  "org": "",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-12-06",
-    "end": "2026-12-06",
-    "city": "高雄市",
-    "venue": ""
-   }
-  ],
-  "text": "扭扭桌上花藝親子手作 親子共學",
   "kid_required": true
  },
  {
@@ -4562,6 +4954,28 @@
  },
  {
   "source": "ACCUPASS",
+  "uid": "ACCUPASS:2611170829211749769965",
+  "title": "扭扭桌上花藝親子手作",
+  "url": "https://www.accupass.com/event/2611170829211749769965",
+  "org": "",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2026-12-06",
+    "end": "2026-12-06",
+    "city": "高雄市",
+    "venue": ""
+   }
+  ],
+  "text": "扭扭桌上花藝親子手作 親子共學",
+  "kid_required": true
+ },
+ {
+  "source": "ACCUPASS",
   "uid": "ACCUPASS:2609190552021935605725",
   "title": "2026紙廠電影院-中興57影展|免費電影放映・戶外特映・映後座談",
   "url": "https://www.accupass.com/event/2609190552021935605725",
@@ -4694,28 +5108,6 @@
  },
  {
   "source": "ACCUPASS",
-  "uid": "ACCUPASS:2612020852219252034500",
-  "title": "聖誕小小造型師|兒童美甲彩繪體驗營",
-  "url": "https://www.accupass.com/event/2612020852219252034500",
-  "org": "",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-12-12",
-    "end": "2026-12-12",
-    "city": "臺北市",
-    "venue": ""
-   }
-  ],
-  "text": "聖誕小小造型師｜兒童美甲彩繪體驗營 兒童無毒指甲水",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
   "uid": "ACCUPASS:2611300804181203882985",
   "title": "【遠距教學】兒童全腦開發訓練師認證輔導《免費課程體驗及說明會》",
   "url": "https://www.accupass.com/event/2611300804181203882985",
@@ -4759,6 +5151,28 @@
    }
   ],
   "text": "孩子扁平足，一定要治療嗎？不只看腳型，更看孩子怎麼走｜學齡前足部發展與居家練習 兒童發展",
+  "kid_required": true
+ },
+ {
+  "source": "ACCUPASS",
+  "uid": "ACCUPASS:2612010258086276215180",
+  "title": "聖誕好食光|兒童聖誕特會",
+  "url": "https://www.accupass.com/event/2612010258086276215180",
+  "org": "",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2026-12-20",
+    "end": "2026-12-27",
+    "city": "臺北市",
+    "venue": ""
+   }
+  ],
+  "text": "聖誕好食光｜兒童聖誕特會 ＠聖誕",
   "kid_required": true
  },
  {
@@ -4807,28 +5221,6 @@
  },
  {
   "source": "ACCUPASS",
-  "uid": "ACCUPASS:2612010258086276215180",
-  "title": "聖誕好食光|兒童聖誕特會",
-  "url": "https://www.accupass.com/event/2612010258086276215180",
-  "org": "",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-12-20",
-    "end": "2026-12-27",
-    "city": "臺北市",
-    "venue": ""
-   }
-  ],
-  "text": "聖誕好食光｜兒童聖誕特會 ＠聖誕",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
   "uid": "ACCUPASS:2611200941161497605383",
   "title": "2026 SHEKINAH KIDS 夏凱納平安夜兒童聖誕晚會💖",
   "url": "https://www.accupass.com/event/2611200941161497605383",
@@ -4847,28 +5239,6 @@
    }
   ],
   "text": "2026 SHEKINAH KIDS 夏凱納平安夜兒童聖誕晚會💖 唱跳",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
-  "uid": "ACCUPASS:2605150802437361083230",
-  "title": "[孩子過敏]總是一下好、一下又來?家有過敏兒,爸媽少走冤枉路講座",
-  "url": "https://www.accupass.com/event/2605150802437361083230",
-  "org": "",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-05-26",
-    "end": "2026-12-31",
-    "city": "臺北市",
-    "venue": ""
-   }
-  ],
-  "text": "［孩子過敏］總是一下好、一下又來?家有過敏兒，爸媽少走冤枉路講座 皮膚過敏",
   "kid_required": true
  },
  {
@@ -4913,6 +5283,28 @@
    }
   ],
   "text": "兒童 • 創意寫作 ┊作文班 作文",
+  "kid_required": true
+ },
+ {
+  "source": "ACCUPASS",
+  "uid": "ACCUPASS:2612020852219252034500",
+  "title": "聖誕小小造型師|兒童美甲彩繪體驗營",
+  "url": "https://www.accupass.com/event/2612020852219252034500",
+  "org": "",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2026-12-12",
+    "end": "2026-12-12",
+    "city": "臺北市",
+    "venue": ""
+   }
+  ],
+  "text": "聖誕小小造型師｜兒童美甲彩繪體驗營 兒童無毒指甲水",
   "kid_required": true
  },
  {
@@ -5184,28 +5576,6 @@
  },
  {
   "source": "ACCUPASS",
-  "uid": "ACCUPASS:2611240432121698949401",
-  "title": "(12/12-12/13)【聖誕主題】 愛花蓮x挺小農 共好市集",
-  "url": "https://www.accupass.com/event/2611240432121698949401",
-  "org": "",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-12-12",
-    "end": "2026-12-13",
-    "city": "臺北市",
-    "venue": ""
-   }
-  ],
-  "text": "(12/12-12/13)【聖誕主題】 愛花蓮x挺小農 共好市集 小農市集",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
   "uid": "ACCUPASS:2610180715504122862770",
   "title": "稻埕食光漫步小市集-12月親子二手市集 (攤位招募)",
   "url": "https://www.accupass.com/event/2610180715504122862770",
@@ -5272,9 +5642,9 @@
  },
  {
   "source": "ACCUPASS",
-  "uid": "ACCUPASS:2611270647582121270810",
-  "title": "小島轉運幸福市集|年末療癒・幸福補給・新年開運",
-  "url": "https://www.accupass.com/event/2611270647582121270810",
+  "uid": "ACCUPASS:2611240432121698949401",
+  "title": "(12/12-12/13)【聖誕主題】 愛花蓮x挺小農 共好市集",
+  "url": "https://www.accupass.com/event/2611240432121698949401",
   "org": "",
   "gov": false,
   "price": null,
@@ -5283,13 +5653,13 @@
   "reg_end": null,
   "sessions": [
    {
-    "start": "2026-12-06",
-    "end": "2026-12-06",
+    "start": "2026-12-12",
+    "end": "2026-12-13",
     "city": "臺北市",
     "venue": ""
    }
   ],
-  "text": "小島轉運幸福市集｜年末療癒・幸福補給・新年開運 身心靈市集",
+  "text": "(12/12-12/13)【聖誕主題】 愛花蓮x挺小農 共好市集 小農市集",
   "kid_required": true
  },
  {
@@ -5312,6 +5682,28 @@
    }
   ],
   "text": "✹ 好好過聖誕｜2026 冬日老屋市集｜A Sogood Xmas｜打狗好好橋 ☃︎ ˚ ༘ ⋆｡ 老屋",
+  "kid_required": true
+ },
+ {
+  "source": "ACCUPASS",
+  "uid": "ACCUPASS:2611270647582121270810",
+  "title": "小島轉運幸福市集|年末療癒・幸福補給・新年開運",
+  "url": "https://www.accupass.com/event/2611270647582121270810",
+  "org": "",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2026-12-06",
+    "end": "2026-12-06",
+    "city": "臺北市",
+    "venue": ""
+   }
+  ],
+  "text": "小島轉運幸福市集｜年末療癒・幸福補給・新年開運 身心靈市集",
   "kid_required": true
  },
  {
@@ -5382,28 +5774,6 @@
  },
  {
   "source": "ACCUPASS",
-  "uid": "ACCUPASS:2611300000493010068750",
-  "title": "臺南魔法聖誕節|迷你魔法師商店街-小老闆市集",
-  "url": "https://www.accupass.com/event/2611300000493010068750",
-  "org": "",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-12-05",
-    "end": "2026-12-06",
-    "city": "臺南市",
-    "venue": ""
-   }
-  ],
-  "text": "台南魔法聖誕節｜迷你魔法師商店街-小老闆市集 臺南總圖",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
   "uid": "ACCUPASS:2611251324052020975059",
   "title": "市集限定!水晶戒指DIY|桃園青埔場",
   "url": "https://www.accupass.com/event/2611251324052020975059",
@@ -5422,6 +5792,50 @@
    }
   ],
   "text": "市集限定！水晶戒指DIY｜桃園青埔場 桃園活動",
+  "kid_required": true
+ },
+ {
+  "source": "ACCUPASS",
+  "uid": "ACCUPASS:2611271341281555591120",
+  "title": "市集限定!水晶戒指DIY|桃園馬祖新村場",
+  "url": "https://www.accupass.com/event/2611271341281555591120",
+  "org": "",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2026-12-19",
+    "end": "2026-12-19",
+    "city": "桃園市",
+    "venue": ""
+   }
+  ],
+  "text": "市集限定！水晶戒指DIY｜桃園馬祖新村場 桃園活動",
+  "kid_required": true
+ },
+ {
+  "source": "ACCUPASS",
+  "uid": "ACCUPASS:2611300000493010068750",
+  "title": "臺南魔法聖誕節|迷你魔法師商店街-小老闆市集",
+  "url": "https://www.accupass.com/event/2611300000493010068750",
+  "org": "",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2026-12-05",
+    "end": "2026-12-06",
+    "city": "臺南市",
+    "venue": ""
+   }
+  ],
+  "text": "台南魔法聖誕節｜迷你魔法師商店街-小老闆市集 臺南總圖",
   "kid_required": true
  },
  {
@@ -5492,28 +5906,6 @@
  },
  {
   "source": "ACCUPASS",
-  "uid": "ACCUPASS:2610020808155120683930",
-  "title": "🌴【高雄戶外體驗】微風景攝影散步任務|邊走邊拍邊聊 × 認識不同「E / I」異性",
-  "url": "https://www.accupass.com/event/2610020808155120683930",
-  "org": "",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-12-26",
-    "end": "2026-12-27",
-    "city": "高雄市",
-    "venue": ""
-   }
-  ],
-  "text": "🌴【高雄戶外體驗】微風景攝影散步任務｜邊走邊拍邊聊 × 認識不同「E / I」異性 學習",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
   "uid": "ACCUPASS:2608090219138284476890",
   "title": "🌴【臺中戶外體驗】微風景攝影散步任務|邊走邊拍邊聊 × 認識不同「E / I」異性",
   "url": "https://www.accupass.com/event/2608090219138284476890",
@@ -5554,6 +5946,28 @@
    }
   ],
   "text": "🌴【台南戶外體驗】微風景攝影散步任務｜邊走邊拍邊聊 × 認識不同「E / I」異性 學習",
+  "kid_required": true
+ },
+ {
+  "source": "ACCUPASS",
+  "uid": "ACCUPASS:2610020808155120683930",
+  "title": "🌴【高雄戶外體驗】微風景攝影散步任務|邊走邊拍邊聊 × 認識不同「E / I」異性",
+  "url": "https://www.accupass.com/event/2610020808155120683930",
+  "org": "",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2026-12-26",
+    "end": "2026-12-27",
+    "city": "高雄市",
+    "venue": ""
+   }
+  ],
+  "text": "🌴【高雄戶外體驗】微風景攝影散步任務｜邊走邊拍邊聊 × 認識不同「E / I」異性 學習",
   "kid_required": true
  },
  {
