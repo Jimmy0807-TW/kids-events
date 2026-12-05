@@ -231,7 +231,7 @@
   "reg_end": null,
   "sessions": [
    {
-    "start": "2026-12-05",
+    "start": "2026-12-06",
     "end": "2028-12-31",
     "city": "臺中市",
     "venue": "人類文化廳二樓"
@@ -253,7 +253,7 @@
   "reg_end": null,
   "sessions": [
    {
-    "start": "2026-12-06",
+    "start": "2026-12-12",
     "end": "2029-12-30",
     "city": "臺南市",
     "venue": "藍晒圖文創園區"
@@ -319,7 +319,7 @@
   "reg_end": null,
   "sessions": [
    {
-    "start": "2026-12-05",
+    "start": "2026-12-06",
     "end": "2028-12-31",
     "city": "臺中市",
     "venue": "人類文化廳二樓"
@@ -1194,12 +1194,6 @@
   "reg_end": null,
   "sessions": [
    {
-    "start": "2026-12-05",
-    "end": "2026-12-05",
-    "city": "臺北市",
-    "venue": ""
-   },
-   {
     "start": "2026-12-12",
     "end": "2026-12-12",
     "city": "臺北市",
@@ -1349,14 +1343,8 @@
   "reg_end": null,
   "sessions": [
    {
-    "start": "2026-12-05",
-    "end": "2026-12-05",
-    "city": "新北市",
-    "venue": "國立中正紀念堂園區 《新北限定活動》 A 區(海洋區/民主大道) 旅圖小徑(攤位11)/「新北對對碰」 《12/5(六)"
-   },
-   {
-    "start": "2026-12-05",
-    "end": "2026-12-05",
+    "start": "2026-12-06",
+    "end": "2026-12-06",
     "city": "新北市",
     "venue": "國立中正紀念堂園區 《新北限定活動》 A 區(海洋區/民主大道) 旅圖小徑(攤位11)/「新北對對碰」 《12/5(六)"
    },
@@ -1367,38 +1355,8 @@
     "venue": "國立中正紀念堂園區 《新北限定活動》 A 區(海洋區/民主大道) 旅圖小徑(攤位11)/「新北對對碰」 《12/5(六)"
    },
    {
-    "start": "2026-12-05",
-    "end": "2026-12-05",
-    "city": "新北市",
-    "venue": "國立中正紀念堂園區 《新北限定活動》 A 區(海洋區/民主大道) 旅圖小徑(攤位11)/「新北對對碰」 《12/5(六)"
-   },
-   {
-    "start": "2026-12-05",
-    "end": "2026-12-05",
-    "city": "新北市",
-    "venue": "國立中正紀念堂園區 《新北限定活動》 A 區(海洋區/民主大道) 旅圖小徑(攤位11)/「新北對對碰」 《12/5(六)"
-   },
-   {
     "start": "2026-12-06",
     "end": "2026-12-06",
-    "city": "新北市",
-    "venue": "國立中正紀念堂園區 《新北限定活動》 A 區(海洋區/民主大道) 旅圖小徑(攤位11)/「新北對對碰」 《12/5(六)"
-   },
-   {
-    "start": "2026-12-05",
-    "end": "2026-12-05",
-    "city": "新北市",
-    "venue": "國立中正紀念堂園區 《新北限定活動》 A 區(海洋區/民主大道) 旅圖小徑(攤位11)/「新北對對碰」 《12/5(六)"
-   },
-   {
-    "start": "2026-12-06",
-    "end": "2026-12-06",
-    "city": "新北市",
-    "venue": "國立中正紀念堂園區 《新北限定活動》 A 區(海洋區/民主大道) 旅圖小徑(攤位11)/「新北對對碰」 《12/5(六)"
-   },
-   {
-    "start": "2026-12-05",
-    "end": "2026-12-05",
     "city": "新北市",
     "venue": "國立中正紀念堂園區 《新北限定活動》 A 區(海洋區/民主大道) 旅圖小徑(攤位11)/「新北對對碰」 《12/5(六)"
    },
@@ -1447,12 +1405,6 @@
   "reg_end": null,
   "sessions": [
    {
-    "start": "2026-12-05",
-    "end": "2026-12-05",
-    "city": "新北市",
-    "venue": "平溪分館"
-   },
-   {
     "start": "2026-12-30",
     "end": "2026-12-30",
     "city": "新北市",
@@ -1481,20 +1433,8 @@
     "venue": "新北市青少年圖書館"
    },
    {
-    "start": "2026-12-05",
-    "end": "2026-12-05",
-    "city": "新北市",
-    "venue": "新北市青少年圖書館"
-   },
-   {
     "start": "2026-12-19",
     "end": "2026-12-19",
-    "city": "新北市",
-    "venue": "新北市青少年圖書館"
-   },
-   {
-    "start": "2026-12-05",
-    "end": "2026-12-05",
     "city": "新北市",
     "venue": "新北市青少年圖書館"
    },
@@ -2401,6 +2341,28 @@
  },
  {
   "source": "ACCUPASS",
+  "uid": "ACCUPASS:2612040903359951859530",
+  "title": "12.12 親子故事 × 兒童戲劇工作坊",
+  "url": "https://www.accupass.com/event/2612040903359951859530",
+  "org": "",
+  "gov": false,
+  "price": 0,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2026-12-12",
+    "end": "2026-12-12",
+    "city": "臺中市",
+    "venue": ""
+   }
+  ],
+  "text": "12.12 親子故事 × 兒童戲劇工作坊 免費",
+  "kid_required": true
+ },
+ {
+  "source": "ACCUPASS",
   "uid": "ACCUPASS:2610210757021020538029",
   "title": "伊萊克斯親子廚房:聖誕麋鹿泡芙",
   "url": "https://www.accupass.com/event/2610210757021020538029",
@@ -2467,28 +2429,6 @@
  },
  {
   "source": "ACCUPASS",
-  "uid": "ACCUPASS:2611200708502662688010",
-  "title": "閱讀好食光|12月親子繪本故事時間",
-  "url": "https://www.accupass.com/event/2611200708502662688010",
-  "org": "",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-12-05",
-    "end": "2026-12-26",
-    "city": "桃園市",
-    "venue": ""
-   }
-  ],
-  "text": "閱讀好食光｜12月親子繪本故事時間 繪本故事屋",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
   "uid": "ACCUPASS:2611200752155268165860",
   "title": "2026夏凱納聖誕雙語親子PARTY-聖誕大冒險 Christmas Adventure",
   "url": "https://www.accupass.com/event/2611200752155268165860",
@@ -2533,24 +2473,24 @@
  },
  {
   "source": "ACCUPASS",
-  "uid": "ACCUPASS:2612040903359951859530",
-  "title": "12.12 親子故事 × 兒童戲劇工作坊",
-  "url": "https://www.accupass.com/event/2612040903359951859530",
+  "uid": "ACCUPASS:2611200708502662688010",
+  "title": "閱讀好食光|12月親子繪本故事時間",
+  "url": "https://www.accupass.com/event/2611200708502662688010",
   "org": "",
   "gov": false,
-  "price": 0,
+  "price": null,
   "age": null,
   "reg_start": null,
   "reg_end": null,
   "sessions": [
    {
-    "start": "2026-12-12",
-    "end": "2026-12-12",
-    "city": "臺中市",
+    "start": "2026-12-05",
+    "end": "2026-12-26",
+    "city": "桃園市",
     "venue": ""
    }
   ],
-  "text": "12.12 親子故事 × 兒童戲劇工作坊 免費",
+  "text": "閱讀好食光｜12月親子繪本故事時間 繪本故事屋",
   "kid_required": true
  },
  {
@@ -2573,28 +2513,6 @@
    }
   ],
   "text": "解鎖AI時代的親子共學新思維｜免費親職講座",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
-  "uid": "ACCUPASS:2611171505328299778510",
-  "title": "【免費入場】2026謝謝你讓我不再餓肚子上學|瑪潮親子慈善園遊會(雙氣墊溜滑梯×小馬騎乘×魔術氣球@桃園平鎮)",
-  "url": "https://www.accupass.com/event/2611171505328299778510",
-  "org": "",
-  "gov": false,
-  "price": 0,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-12-05",
-    "end": "2026-12-05",
-    "city": "桃園市",
-    "venue": ""
-   }
-  ],
-  "text": "【免費入場】2026謝謝你讓我不再餓肚子上學｜瑪潮親子慈善園遊會（雙氣墊溜滑梯×小馬騎乘×魔術氣球＠桃園平鎮） 桃園",
   "kid_required": true
  },
  {
@@ -2775,31 +2693,6 @@
  },
  {
   "source": "ACCUPASS",
-  "uid": "ACCUPASS:2610161626072208310180",
-  "title": "孩子扁平足,一定要治療嗎?不只看腳型,更看孩子怎麼走|學齡前足部發展與居家練習",
-  "url": "https://www.accupass.com/event/2610161626072208310180",
-  "org": "",
-  "gov": false,
-  "price": null,
-  "age": [
-   3,
-   6
-  ],
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-12-05",
-    "end": "2026-12-05",
-    "city": "臺北市",
-    "venue": ""
-   }
-  ],
-  "text": "孩子扁平足，一定要治療嗎？不只看腳型，更看孩子怎麼走｜學齡前足部發展與居家練習 兒童發展",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
   "uid": "ACCUPASS:2612010258086276215180",
   "title": "聖誕好食光|兒童聖誕特會",
   "url": "https://www.accupass.com/event/2612010258086276215180",
@@ -2932,28 +2825,6 @@
  },
  {
   "source": "ACCUPASS",
-  "uid": "ACCUPASS:2103301021531578507856",
-  "title": "兒童 • 創意寫作 ┊作文班",
-  "url": "https://www.accupass.com/event/2103301021531578507856",
-  "org": "",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2023-03-01",
-    "end": "2030-12-29",
-    "city": "臺中市",
-    "venue": ""
-   }
-  ],
-  "text": "兒童 • 創意寫作 ┊作文班 作文",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
   "uid": "ACCUPASS:2612020852219252034500",
   "title": "聖誕小小造型師|兒童美甲彩繪體驗營",
   "url": "https://www.accupass.com/event/2612020852219252034500",
@@ -2972,6 +2843,28 @@
    }
   ],
   "text": "聖誕小小造型師｜兒童美甲彩繪體驗營 兒童無毒指甲水",
+  "kid_required": true
+ },
+ {
+  "source": "ACCUPASS",
+  "uid": "ACCUPASS:2103301021531578507856",
+  "title": "兒童 • 創意寫作 ┊作文班",
+  "url": "https://www.accupass.com/event/2103301021531578507856",
+  "org": "",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2023-03-01",
+    "end": "2030-12-29",
+    "city": "臺中市",
+    "venue": ""
+   }
+  ],
+  "text": "兒童 • 創意寫作 ┊作文班 作文",
   "kid_required": true
  },
  {
@@ -3111,28 +3004,6 @@
  },
  {
   "source": "ACCUPASS",
-  "uid": "ACCUPASS:2608140737162685433640",
-  "title": "【臺北-下午小童場】12/12 親子金錢探險日 | 富小孩養成基地系列活動",
-  "url": "https://www.accupass.com/event/2608140737162685433640",
-  "org": "",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-12-12",
-    "end": "2026-12-12",
-    "city": "臺北市",
-    "venue": ""
-   }
-  ],
-  "text": "【台北-下午小童場】12/12 親子金錢探險日 | 富小孩養成基地系列活動 親子理財",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
   "uid": "ACCUPASS:2611200544301183026483",
   "title": "【親子聖誕手作|Q版花圈 DIY】",
   "url": "https://www.accupass.com/event/2611200544301183026483",
@@ -3177,9 +3048,9 @@
  },
  {
   "source": "ACCUPASS",
-  "uid": "ACCUPASS:2608070159545478247100",
-  "title": "12月份親子共學課【家庭生命之樹】透過藝術創作 × 對話練習 × 愛的陪伴,一起灌溉理解、信任與安全感,讓家的關係慢慢扎根。",
-  "url": "https://www.accupass.com/event/2608070159545478247100",
+  "uid": "ACCUPASS:2608140737162685433640",
+  "title": "【臺北-下午小童場】12/12 親子金錢探險日 | 富小孩養成基地系列活動",
+  "url": "https://www.accupass.com/event/2608140737162685433640",
   "org": "",
   "gov": false,
   "price": null,
@@ -3188,13 +3059,13 @@
   "reg_end": null,
   "sessions": [
    {
-    "start": "2026-12-05",
-    "end": "2026-12-05",
+    "start": "2026-12-12",
+    "end": "2026-12-12",
     "city": "臺北市",
     "venue": ""
    }
   ],
-  "text": "12月份親子共學課【家庭生命之樹】透過藝術創作 × 對話練習 × 愛的陪伴，一起灌溉理解、信任與安全感，讓家的關係慢慢扎根。 情緒解套",
+  "text": "【台北-下午小童場】12/12 親子金錢探險日 | 富小孩養成基地系列活動 親子理財",
   "kid_required": true
  },
  {
@@ -3265,28 +3136,6 @@
  },
  {
   "source": "ACCUPASS",
-  "uid": "ACCUPASS:2610150721431826384040",
-  "title": "ECHOCORE 6.0 頻率共振市集|曖昧頻率 Ambiguous Frequency・12/12–12/13 士林無盡紋身",
-  "url": "https://www.accupass.com/event/2610150721431826384040",
-  "org": "",
-  "gov": false,
-  "price": 0,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-12-12",
-    "end": "2026-12-13",
-    "city": "臺北市",
-    "venue": ""
-   }
-  ],
-  "text": "ECHOCORE 6.0 頻率共振市集｜曖昧頻率 Ambiguous Frequency・12/12–12/13 士林無盡紋身 免費",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
   "uid": "ACCUPASS:2611240432121698949401",
   "title": "(12/12-12/13)【聖誕主題】 愛花蓮x挺小農 共好市集",
   "url": "https://www.accupass.com/event/2611240432121698949401",
@@ -3327,6 +3176,28 @@
    }
   ],
   "text": "日王市集-王船手繪DIY體驗 親子手作DIY",
+  "kid_required": true
+ },
+ {
+  "source": "ACCUPASS",
+  "uid": "ACCUPASS:2610150721431826384040",
+  "title": "ECHOCORE 6.0 頻率共振市集|曖昧頻率 Ambiguous Frequency・12/12–12/13 士林無盡紋身",
+  "url": "https://www.accupass.com/event/2610150721431826384040",
+  "org": "",
+  "gov": false,
+  "price": 0,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2026-12-12",
+    "end": "2026-12-13",
+    "city": "臺北市",
+    "venue": ""
+   }
+  ],
+  "text": "ECHOCORE 6.0 頻率共振市集｜曖昧頻率 Ambiguous Frequency・12/12–12/13 士林無盡紋身 免費",
   "kid_required": true
  },
  {
@@ -3397,9 +3268,9 @@
  },
  {
   "source": "ACCUPASS",
-  "uid": "ACCUPASS:2611300000493010068750",
-  "title": "臺南魔法聖誕節|迷你魔法師商店街-小老闆市集",
-  "url": "https://www.accupass.com/event/2611300000493010068750",
+  "uid": "ACCUPASS:2611270145551822724078",
+  "title": "🎄 臺中園道文具館限定|2026誠品禮物市集 🎄",
+  "url": "https://www.accupass.com/event/2611270145551822724078",
   "org": "",
   "gov": false,
   "price": null,
@@ -3408,13 +3279,13 @@
   "reg_end": null,
   "sessions": [
    {
-    "start": "2026-12-05",
-    "end": "2026-12-06",
-    "city": "臺南市",
+    "start": "2026-12-04",
+    "end": "2027-01-04",
+    "city": "臺中市",
     "venue": ""
    }
   ],
-  "text": "台南魔法聖誕節｜迷你魔法師商店街-小老闆市集 臺南總圖",
+  "text": "🎄 台中園道文具館限定｜2026誠品禮物市集 🎄 禮物",
   "kid_required": true
  },
  {
@@ -3485,9 +3356,9 @@
  },
  {
   "source": "ACCUPASS",
-  "uid": "ACCUPASS:2610020808155120683930",
-  "title": "🌴【高雄戶外體驗】微風景攝影散步任務|邊走邊拍邊聊 × 認識不同「E / I」異性",
-  "url": "https://www.accupass.com/event/2610020808155120683930",
+  "uid": "ACCUPASS:2611300000493010068750",
+  "title": "臺南魔法聖誕節|迷你魔法師商店街-小老闆市集",
+  "url": "https://www.accupass.com/event/2611300000493010068750",
   "org": "",
   "gov": false,
   "price": null,
@@ -3496,13 +3367,13 @@
   "reg_end": null,
   "sessions": [
    {
-    "start": "2026-12-26",
-    "end": "2026-12-27",
-    "city": "高雄市",
+    "start": "2026-12-05",
+    "end": "2026-12-06",
+    "city": "臺南市",
     "venue": ""
    }
   ],
-  "text": "🌴【高雄戶外體驗】微風景攝影散步任務｜邊走邊拍邊聊 × 認識不同「E / I」異性 學習",
+  "text": "台南魔法聖誕節｜迷你魔法師商店街-小老闆市集 臺南總圖",
   "kid_required": true
  },
  {
@@ -3525,6 +3396,28 @@
    }
   ],
   "text": "[專人帶隊體驗] 行動代號：未盡之愛｜西門町HIV戶外實境解謎 實境遊戲",
+  "kid_required": true
+ },
+ {
+  "source": "ACCUPASS",
+  "uid": "ACCUPASS:2610020808155120683930",
+  "title": "🌴【高雄戶外體驗】微風景攝影散步任務|邊走邊拍邊聊 × 認識不同「E / I」異性",
+  "url": "https://www.accupass.com/event/2610020808155120683930",
+  "org": "",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2026-12-26",
+    "end": "2026-12-27",
+    "city": "高雄市",
+    "venue": ""
+   }
+  ],
+  "text": "🌴【高雄戶外體驗】微風景攝影散步任務｜邊走邊拍邊聊 × 認識不同「E / I」異性 學習",
   "kid_required": true
  },
  {
@@ -3679,6 +3572,28 @@
    }
   ],
   "text": "親子跳床嘉年華 ｜ 7/20~8/31暑假限定 ｜ 陪孩子一起跳出健康、快樂與自信！",
+  "kid_required": true
+ },
+ {
+  "source": "ACCUPASS",
+  "uid": "ACCUPASS:2610300238381854201970",
+  "title": "【用愛串聯全臺 × 多走一哩路|親子圓夢計畫】",
+  "url": "https://www.accupass.com/event/2610300238381854201970",
+  "org": "",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2026-10-30",
+    "end": "2027-04-11",
+    "city": "臺北市",
+    "venue": ""
+   }
+  ],
+  "text": "【用愛串聯全台 × 多走一哩路｜親子圓夢計畫】 脆弱家庭",
   "kid_required": true
  },
  {
