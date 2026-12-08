@@ -1404,7 +1404,7 @@
   "reg_end": null,
   "sessions": [
    {
-    "start": "2026-12-08",
+    "start": "2026-12-09",
     "end": "2028-12-31",
     "city": "臺中市",
     "venue": "人類文化廳二樓"
@@ -1958,7 +1958,7 @@
   "reg_end": null,
   "sessions": [
    {
-    "start": "2026-12-08",
+    "start": "2026-12-09",
     "end": "2028-12-31",
     "city": "臺中市",
     "venue": "人類文化廳二樓"
@@ -2823,6 +2823,28 @@
  },
  {
   "source": "觀光署",
+  "uid": "觀光署:Event_376550000A_001177",
+  "title": "2026-2027 花蓮太平洋觀光節跨年演唱會",
+  "url": "",
+  "org": "交通部觀光署",
+  "gov": true,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2026-12-31",
+    "end": "2027-01-02",
+    "city": "花蓮縣",
+    "venue": "花蓮市 東大門廣場"
+   }
+  ],
+  "text": "2026-2027 花蓮太平洋觀光節跨年演唱會 2026年的最後一夜，就來花蓮迎接嶄新的一年！「2026-2027花蓮太平洋觀光節跨年演唱會」將於12月31日晚間8點在花蓮市東大門廣場盛大登場！今年以「跨世代金曲、多元曲風碰撞、在地原創能量」為主軸，集結11組人氣歌手與樂團，從經典華語金曲、獨立搖滾到潮流嘻哈與原住民族音樂，帶來精彩的跨年音樂盛會。",
+  "kid_required": true
+ },
+ {
+  "source": "觀光署",
   "uid": "觀光署:Event_382000000A_004068",
   "title": "2026新北歡樂耶誕城",
   "url": "",
@@ -3128,6 +3150,81 @@
   ],
   "text": "2027暨大櫻花季 暨大賞櫻活動已辦理12年，與日月潭觀光圈串聯，整合日月潭觀光圈櫻花手作活動、台灣之心爸媽放風主題日的親子遊程與台灣之心-埔里鎮吉祥物噗哩等主題活動，亦於日月潭觀光圈舉辦創意市集等，在櫻花季結合「櫻花」、「茶道」、「音樂」、與「咖啡」等主題活動。",
   "kid_required": true
+ },
+ {
+  "source": "觀光署",
+  "uid": "觀光署:Event_A15010000H_082070",
+  "title": "2027高雄燈會",
+  "url": "https://www.facebook.com/khh.travel",
+  "org": "交通部觀光署",
+  "gov": true,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-02-07",
+    "end": "2027-03-01",
+    "city": "高雄市",
+    "venue": "苓雅區 愛河灣"
+   }
+  ],
+  "text": "2027高雄燈會 活動亮點融合具有藝術、設計及創意燈飾，以生肖為概念，營造童趣節慶氛圍。",
+  "kid_required": true
+ },
+ {
+  "source": "觀光署",
+  "uid": "觀光署:Event_A15010000H_082071",
+  "title": "2027月津港燈節",
+  "url": "",
+  "org": "交通部觀光署",
+  "gov": true,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-02-07",
+    "end": "2027-03-08",
+    "city": "臺南市",
+    "venue": "鹽水區 月津港親水公園"
+   }
+  ],
+  "text": "2027月津港燈節 月津港燈節是臺灣眾多燈會中，唯一獲得德國紅點設計大獎、被譽為全臺最藝術、最有質感的燈節。月津港燈節以「一府、二鹿、三艋舺、四月津」的臺南鹽水月津港作為展覽場域，特色在於藉由整治完成的月津港地景環境，結合地方豐厚文化內涵與創新藝術，邀請國內外藝術團隊以當地湖面、水岸景致來襯托藝術燈飾，營造令人驚豔的獨特燈節意象，更有如孕育新銳藝術家的交流平台。活動期間，每到黃昏，五顏六色的藝術燈飾開啟時，月津港呈現一片璀璨亮麗，有如夜之美術館，照耀在河面上，遊客穿梭於河岸旁，充滿著夢幻浪漫氛圍。藉由燈區結合河面燈光倒影，將河景、地貌、建築製作而成奇幻、詩意、飄渺的空間，參觀人潮屢創新高，「月津港燈節」已形塑其活動品牌與知名度，為臺南市最重要的文化活動之一。",
+  "kid_required": true
+ },
+ {
+  "source": "北市圖",
+  "uid": "北市圖:E89672B52DFA43B0",
+  "title": "南港分館「小方老師的親子摺紙課」",
+  "url": "https://tpml.gov.taipei/News_Content.aspx?n=49F42C0F3A955E81&s=E89672B52DFA43B0",
+  "org": "臺北市立圖書館",
+  "gov": true,
+  "price": 0,
+  "age": [
+   6,
+   12
+  ],
+  "reg_start": "2026-12-19",
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-01-03",
+    "end": "2027-01-03",
+    "city": "臺北市",
+    "venue": "臺北市立圖書館南港分館3樓活動室。 (臺北市南港區南港路1段350號)"
+   },
+   {
+    "start": "2027-01-31",
+    "end": "2027-01-31",
+    "city": "臺北市",
+    "venue": "臺北市立圖書館南港分館3樓活動室。 (臺北市南港區南港路1段350號)"
+   }
+  ],
+  "text": "一、\n活動主旨：\n利用學習摺紙時的摺摺疊疊，培養小朋友的空間概念與手指的靈活度，有趣的內容帶出小朋友的耐心，是增進親子互動的最佳選擇。\n課程中擺放摺紙相關書籍，鼓勵大小朋友借閱。\n二、\n活動時間及主題：\n116年1月3日（星期日）下午1時30分至3時30分\n抽屜盒摺紙\n116年1月31日（星期日）上午10時30分至下午3時30分\n迷你立體迷宮紙模型\n116年3月7日（星期日）下午1時30分至3時30分\n陀螺摺紙\n三、\n活動對象：\n國小兒童。\n四、\n活動辦法：\n須事先報名，每一時段小朋友限8位，皆需家長陪同，免費提供摺紙材料及工具，兒童報名人數額滿即截止。\n五、\n報名方式：\n1.報名日期: 115年12月19日開始報名\n2.電話報名: 02-27825232\n六、\n活動地點：\n臺北市立圖書館南港分館3樓活動室。\n（臺北市南港區南港路1段350號）",
+  "kid_required": false
  },
  {
   "source": "北市圖",
@@ -4279,6 +4376,28 @@
  },
  {
   "source": "ACCUPASS",
+  "uid": "ACCUPASS:2612040519422551603200",
+  "title": "鹿芝谷冬日親子小探險|寒假親子半日營",
+  "url": "https://www.accupass.com/event/2612040519422551603200",
+  "org": "",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-01-21",
+    "end": "2027-02-02",
+    "city": "南投縣",
+    "venue": ""
+   }
+  ],
+  "text": "鹿芝谷冬日親子小探險｜寒假親子半日營 中部活動",
+  "kid_required": true
+ },
+ {
+  "source": "ACCUPASS",
   "uid": "ACCUPASS:2611290748051656525127",
   "title": "親子拓印春聯",
   "url": "https://www.accupass.com/event/2611290748051656525127",
@@ -4367,24 +4486,24 @@
  },
  {
   "source": "ACCUPASS",
-  "uid": "ACCUPASS:2610031249482145892451",
-  "title": "2026-2027雙年賞蝶季系列活動|賞蝶親子體驗活動",
-  "url": "https://www.accupass.com/event/2610031249482145892451",
+  "uid": "ACCUPASS:2611291519391927099055",
+  "title": "【2026聖誕玩具搬家派對】免費活動-聖誕限定故事屋",
+  "url": "https://www.accupass.com/event/2611291519391927099055",
   "org": "",
   "gov": false,
-  "price": null,
+  "price": 0,
   "age": null,
   "reg_start": null,
   "reg_end": null,
   "sessions": [
    {
-    "start": "2026-11-21",
-    "end": "2027-01-16",
-    "city": "高雄市",
+    "start": "2026-12-16",
+    "end": "2026-12-26",
+    "city": "桃園市",
     "venue": ""
    }
   ],
-  "text": "2026-2027雙年賞蝶季系列活動｜賞蝶親子體驗活動 賞蝶季",
+  "text": "【2026聖誕玩具搬家派對】免費活動-聖誕限定故事屋 繪本故事屋",
   "kid_required": true
  },
  {
@@ -4407,6 +4526,28 @@
    }
   ],
   "text": "子丑聖誕手作小森林｜IKEA 內湖店親子手作課 ＃親子課程",
+  "kid_required": true
+ },
+ {
+  "source": "ACCUPASS",
+  "uid": "ACCUPASS:2610031249482145892451",
+  "title": "2026-2027雙年賞蝶季系列活動|賞蝶親子體驗活動",
+  "url": "https://www.accupass.com/event/2610031249482145892451",
+  "org": "",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2026-11-21",
+    "end": "2027-01-16",
+    "city": "高雄市",
+    "venue": ""
+   }
+  ],
+  "text": "2026-2027雙年賞蝶季系列活動｜賞蝶親子體驗活動 賞蝶季",
   "kid_required": true
  },
  {
@@ -4451,28 +4592,6 @@
    }
   ],
   "text": "2026紙廠電影院－中興57影展｜免費電影放映・戶外特映・映後座談 影展",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
-  "uid": "ACCUPASS:2612040638338012718100",
-  "title": "下一站,宿霧! 帶孩子看見不一樣的世界",
-  "url": "https://www.accupass.com/event/2612040638338012718100",
-  "org": "",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-12-12",
-    "end": "2026-12-12",
-    "city": "臺中市",
-    "venue": ""
-   }
-  ],
-  "text": "下一站，宿霧！ 帶孩子看見不一樣的世界 親子活動",
   "kid_required": true
  },
  {
@@ -4539,28 +4658,6 @@
    }
   ],
   "text": "【假日線上免費說明會】IKYA國際兒童瑜伽師資認證 @運動",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
-  "uid": "ACCUPASS:2611100420403203699280",
-  "title": "【平日線上免費說明會】IKYA國際兒童瑜伽師資認證",
-  "url": "https://www.accupass.com/event/2611100420403203699280",
-  "org": "",
-  "gov": false,
-  "price": 0,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-12-10",
-    "end": "2026-12-10",
-    "city": "臺北市",
-    "venue": ""
-   }
-  ],
-  "text": "【平日線上免費說明會】IKYA國際兒童瑜伽師資認證 @運動",
   "kid_required": true
  },
  {
@@ -4653,6 +4750,28 @@
  },
  {
   "source": "ACCUPASS",
+  "uid": "ACCUPASS:2612070211023446269390",
+  "title": "聖誕兒童場|兒童瑜伽+聖誕繪本+聖誕小手作(3–7 歲・孩子自己上課)",
+  "url": "https://www.accupass.com/event/2612070211023446269390",
+  "org": "",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2026-12-19",
+    "end": "2026-12-19",
+    "city": "臺北市",
+    "venue": ""
+   }
+  ],
+  "text": "聖誕兒童場｜兒童瑜伽＋聖誕繪本＋聖誕小手作（3–7 歲・孩子自己上課） 親子空中瑜珈",
+  "kid_required": true
+ },
+ {
+  "source": "ACCUPASS",
   "uid": "ACCUPASS:2612010258086276215180",
   "title": "聖誕好食光|兒童聖誕特會",
   "url": "https://www.accupass.com/event/2612010258086276215180",
@@ -4741,24 +4860,24 @@
  },
  {
   "source": "ACCUPASS",
-  "uid": "ACCUPASS:2611200941161497605383",
-  "title": "2026 SHEKINAH KIDS 夏凱納平安夜兒童聖誕晚會💖",
-  "url": "https://www.accupass.com/event/2611200941161497605383",
+  "uid": "ACCUPASS:2611100420403203699280",
+  "title": "【平日線上免費說明會】IKYA國際兒童瑜伽師資認證",
+  "url": "https://www.accupass.com/event/2611100420403203699280",
   "org": "",
   "gov": false,
-  "price": null,
+  "price": 0,
   "age": null,
   "reg_start": null,
   "reg_end": null,
   "sessions": [
    {
-    "start": "2026-12-24",
-    "end": "2026-12-24",
+    "start": "2026-12-10",
+    "end": "2026-12-10",
     "city": "臺北市",
     "venue": ""
    }
   ],
-  "text": "2026 SHEKINAH KIDS 夏凱納平安夜兒童聖誕晚會💖 唱跳",
+  "text": "【平日線上免費說明會】IKYA國際兒童瑜伽師資認證 @運動",
   "kid_required": true
  },
  {
@@ -4898,28 +5017,6 @@
  },
  {
   "source": "ACCUPASS",
-  "uid": "ACCUPASS:2611061804132113117292",
-  "title": "Ta-da!一本不正經?親子手工書製作工作坊 —— 創造我的百變故事盒 @外埔",
-  "url": "https://www.accupass.com/event/2611061804132113117292",
-  "org": "",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-12-20",
-    "end": "2026-12-20",
-    "city": "臺中市",
-    "venue": ""
-   }
-  ],
-  "text": "Ta-da！一本不正經？親子手工書製作工作坊 —— 創造我的百變故事盒 ＠外埔 工作坊",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
   "uid": "ACCUPASS:2608180535451663839841",
   "title": "【富小孩養成基地】年度共學活動",
   "url": "https://www.accupass.com/event/2608180535451663839841",
@@ -4938,6 +5035,28 @@
    }
   ],
   "text": "【富小孩養成基地】年度共學活動 兒童財商",
+  "kid_required": true
+ },
+ {
+  "source": "ACCUPASS",
+  "uid": "ACCUPASS:2611061804132113117292",
+  "title": "Ta-da!一本不正經?親子手工書製作工作坊 —— 創造我的百變故事盒 @外埔",
+  "url": "https://www.accupass.com/event/2611061804132113117292",
+  "org": "",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2026-12-20",
+    "end": "2026-12-20",
+    "city": "臺中市",
+    "venue": ""
+   }
+  ],
+  "text": "Ta-da！一本不正經？親子手工書製作工作坊 —— 創造我的百變故事盒 ＠外埔 工作坊",
   "kid_required": true
  },
  {
@@ -5096,28 +5215,6 @@
  },
  {
   "source": "ACCUPASS",
-  "uid": "ACCUPASS:2611240432121698949401",
-  "title": "(12/12-12/13)【聖誕主題】 愛花蓮x挺小農 共好市集",
-  "url": "https://www.accupass.com/event/2611240432121698949401",
-  "org": "",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-12-12",
-    "end": "2026-12-13",
-    "city": "臺北市",
-    "venue": ""
-   }
-  ],
-  "text": "(12/12-12/13)【聖誕主題】 愛花蓮x挺小農 共好市集 小農市集",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
   "uid": "ACCUPASS:2611250847511257336135",
   "title": "日王市集-王船手繪DIY體驗",
   "url": "https://www.accupass.com/event/2611250847511257336135",
@@ -5136,6 +5233,28 @@
    }
   ],
   "text": "日王市集-王船手繪DIY體驗 親子手作DIY",
+  "kid_required": true
+ },
+ {
+  "source": "ACCUPASS",
+  "uid": "ACCUPASS:2611240432121698949401",
+  "title": "(12/12-12/13)【聖誕主題】 愛花蓮x挺小農 共好市集",
+  "url": "https://www.accupass.com/event/2611240432121698949401",
+  "org": "",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2026-12-12",
+    "end": "2026-12-13",
+    "city": "臺北市",
+    "venue": ""
+   }
+  ],
+  "text": "(12/12-12/13)【聖誕主題】 愛花蓮x挺小農 共好市集 小農市集",
   "kid_required": true
  },
  {
@@ -5294,28 +5413,6 @@
  },
  {
   "source": "ACCUPASS",
-  "uid": "ACCUPASS:2610020808155120683930",
-  "title": "🌴【高雄戶外體驗】微風景攝影散步任務|邊走邊拍邊聊 × 認識不同「E / I」異性",
-  "url": "https://www.accupass.com/event/2610020808155120683930",
-  "org": "",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-12-26",
-    "end": "2026-12-27",
-    "city": "高雄市",
-    "venue": ""
-   }
-  ],
-  "text": "🌴【高雄戶外體驗】微風景攝影散步任務｜邊走邊拍邊聊 × 認識不同「E / I」異性 學習",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
   "uid": "ACCUPASS:2610030806245315592890",
   "title": "[專人帶隊體驗] 行動代號:未盡之愛|西門町HIV戶外實境解謎",
   "url": "https://www.accupass.com/event/2610030806245315592890",
@@ -5334,6 +5431,28 @@
    }
   ],
   "text": "[專人帶隊體驗] 行動代號：未盡之愛｜西門町HIV戶外實境解謎 實境遊戲",
+  "kid_required": true
+ },
+ {
+  "source": "ACCUPASS",
+  "uid": "ACCUPASS:2610020808155120683930",
+  "title": "🌴【高雄戶外體驗】微風景攝影散步任務|邊走邊拍邊聊 × 認識不同「E / I」異性",
+  "url": "https://www.accupass.com/event/2610020808155120683930",
+  "org": "",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2026-12-26",
+    "end": "2026-12-27",
+    "city": "高雄市",
+    "venue": ""
+   }
+  ],
+  "text": "🌴【高雄戶外體驗】微風景攝影散步任務｜邊走邊拍邊聊 × 認識不同「E / I」異性 學習",
   "kid_required": true
  },
  {
