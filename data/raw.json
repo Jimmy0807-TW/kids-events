@@ -281,7 +281,7 @@
   "reg_end": null,
   "sessions": [
    {
-    "start": "2026-12-11",
+    "start": "2026-12-12",
     "end": "2028-12-31",
     "city": "臺中市",
     "venue": "人類文化廳二樓"
@@ -303,7 +303,7 @@
   "reg_end": null,
   "sessions": [
    {
-    "start": "2026-12-12",
+    "start": "2026-12-13",
     "end": "2029-12-30",
     "city": "臺南市",
     "venue": "藍晒圖文創園區"
@@ -391,7 +391,7 @@
   "reg_end": null,
   "sessions": [
    {
-    "start": "2026-12-11",
+    "start": "2026-12-12",
     "end": "2028-12-31",
     "city": "臺中市",
     "venue": "人類文化廳二樓"
@@ -1336,7 +1336,7 @@
     "start": "2026-12-12",
     "end": "2026-12-13",
     "city": "新北市",
-    "venue": "萬里區"
+    "venue": "板橋區 中山路一段161號"
    }
   ],
   "text": "新北歡樂耶誕城 萌幻巨星耶誕演唱會 超人氣歌手互尬拼場，從潮流到嘻哈、文青到R&B，今年更首度融合虛擬歌手，與當紅團體進行虛實共演！最精采的表演只在2026新北歡樂耶誕城!",
@@ -1542,6 +1542,28 @@
  },
  {
   "source": "觀光署",
+  "uid": "觀光署:Event_397000000A_008279",
+  "title": "2026高雄中藥文化生活節",
+  "url": "",
+  "org": "交通部觀光署",
+  "gov": true,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2026-12-12",
+    "end": "2026-12-14",
+    "city": "高雄市",
+    "venue": "鹽埕區 駁二藝術特區 大義區紅磚廊道暨大義公園"
+   }
+  ],
+  "text": "2026高雄中藥文化生活節 高雄為南台灣中藥產業重要據點，長期承擔藥材流通、知識傳承與文化交流之角色。中藥文化亦深植於民眾日常生活，從飲食保健到節氣調養皆有所體現。然隨著世代更迭與生活型態改變，中藥產業面臨認知斷層與轉型挑戰，透過創新策展與多元體驗形式，重新建立與大眾之連結，並提升中藥文化之現代價值與生活應用。「高雄中藥文化生活節」自2022年辦理以來，結合職人體驗、創意策展與藥膳辦桌，成功建立在地中藥文化品牌，並翻轉民眾對中藥之既有印象。2026年邁入第五屆，本次活動將以「中藥本草文化節暨2026年高雄中藥文化生活節」為名，並以「玩一場漢藥派對，過一種草本生活」為活動主題，結合中醫藥基礎理論「五氣、五味、五色」概念，透過五感體驗與生活體驗設計，打造生活化中藥文化饗宴，深化民眾參與與文化認同，促進中藥產業之永續發展。活動日期：2026/12/12（六）-12/13（日）活動時間：13:30-21:00 活動地點：大義區紅磚廊道暨大義公園",
+  "kid_required": true
+ },
+ {
+  "source": "觀光署",
   "uid": "觀光署:Event_A15010000H_081661",
   "title": "2026草嶺古道芒花季",
   "url": "https://events.necoast-nsa.gov.tw/flower26/",
@@ -1632,7 +1654,7 @@
   "source": "觀光署",
   "uid": "觀光署:Event_A15010000H_082070",
   "title": "2027高雄燈會",
-  "url": "https://www.facebook.com/khh.travel",
+  "url": "https://khh.travel/zh-tw/event/news/8183/",
   "org": "交通部觀光署",
   "gov": true,
   "price": null,
@@ -1641,8 +1663,8 @@
   "reg_end": null,
   "sessions": [
    {
-    "start": "2027-02-07",
-    "end": "2027-03-01",
+    "start": "2027-01-23",
+    "end": "2027-02-14",
     "city": "高雄市",
     "venue": "苓雅區 愛河灣"
    }
@@ -1671,6 +1693,34 @@
   ],
   "text": "2027月津港燈節 月津港燈節是臺灣眾多燈會中，唯一獲得德國紅點設計大獎、被譽為全臺最藝術、最有質感的燈節。月津港燈節以「一府、二鹿、三艋舺、四月津」的臺南鹽水月津港作為展覽場域，特色在於藉由整治完成的月津港地景環境，結合地方豐厚文化內涵與創新藝術，邀請國內外藝術團隊以當地湖面、水岸景致來襯托藝術燈飾，營造令人驚豔的獨特燈節意象，更有如孕育新銳藝術家的交流平台。活動期間，每到黃昏，五顏六色的藝術燈飾開啟時，月津港呈現一片璀璨亮麗，有如夜之美術館，照耀在河面上，遊客穿梭於河岸旁，充滿著夢幻浪漫氛圍。藉由燈區結合河面燈光倒影，將河景、地貌、建築製作而成奇幻、詩意、飄渺的空間，參觀人潮屢創新高，「月津港燈節」已形塑其活動品牌與知名度，為臺南市最重要的文化活動之一。",
   "kid_required": true
+ },
+ {
+  "source": "北市圖",
+  "uid": "北市圖:541A5E3DE9308242",
+  "title": "東湖分館 Santa&apos;s Reading Mission解鎖聖誕驚喜",
+  "url": "https://tpml.gov.taipei/News_Content.aspx?n=49F42C0F3A955E81&s=541A5E3DE9308242",
+  "org": "臺北市立圖書館",
+  "gov": true,
+  "price": 0,
+  "age": null,
+  "reg_start": "2026-12-20",
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2026-12-12",
+    "end": "2026-12-12",
+    "city": "臺北市",
+    "venue": "東湖分館(內湖區五分街6號)"
+   },
+   {
+    "start": "2026-12-24",
+    "end": "2026-12-24",
+    "city": "臺北市",
+    "venue": "東湖分館(內湖區五分街6號)"
+   }
+  ],
+  "text": "聖誕節即將到來，準備好迎接一場充滿驚喜的閱讀冒險了嗎？東湖分館邀請小朋友一起走進聖誕故事世界，透過閱讀、聽故事及趣味闖關，解鎖聖誕驚喜！\n【活動訊息】\n一、\n活動日期：\n12月12日（六）至12月24日（四）\n二、\n活動地點：\n東湖分館（內湖區五分街6號）\n三、\n活動內容：\n（一）「聖誕精靈的魔法書櫃」主題書展｜12/12～12/24\n精選國內外聖誕節相關繪本，歡迎借閱。\n（二）Christmas Wonder 聖誕魔法故事屋｜12/20上午10時至12時（需事先報名\n報名網站\n）\n邀請Debbie老師帶來生動有趣的英語說故事活動，並結合創意手作，讓孩子在聽故事與動手創作中，體驗英語學習的樂趣。\n（三）\n聖誕精靈出任務（闖關活動）\n｜12/12～12/20\n於活動期間至服務臺領取活動卡，完成指定任務即可累積點數，任務包含參加說故事活動、探索聖誕電子書、使用手機APP借書等。集滿4點即可於指定時間至館內兌換聖誕造型氣球1個，由布鹿斯老師現場製作！\n四、\n活動備註：\n●每張闖關卡限兌換造型氣球1個，數量有限，兌完為止。\n●若有蓄意集點領獎之情事，恕不得參加本次活動。\n●每筆借閱紀錄限用一次",
+  "kid_required": false
  },
  {
   "source": "北市圖",
@@ -2086,53 +2136,50 @@
   "kid_required": false
  },
  {
-  "source": "新北圖",
-  "uid": "新北圖:8fa076b46b764872aa9865f6d5713fec",
-  "title": "【中和分舘】115年「在地知識學」走讀活動",
-  "url": "https://www.library.ntpc.gov.tw/singlehtml/ActvInfo?cntId=8fa076b46b764872aa9865f6d5713fec",
-  "org": "新北市立圖書館",
+  "source": "科教館",
+  "uid": "科教館:0000008192",
+  "title": "馬來西亞國民早餐(一):烤麵包與半生熟蛋",
+  "url": "https://estore.ntsec.gov.tw/classDetail.aspx?CLASS_NUM=0000008192",
+  "org": "國立臺灣科學教育館",
   "gov": true,
-  "price": 0,
+  "price": 400,
   "age": [
    0,
    99
   ],
-  "reg_start": null,
+  "reg_start": "2026-12-11",
   "reg_end": null,
   "sessions": [
    {
-    "start": "2026-12-11",
-    "end": "2026-12-11",
-    "city": "新北市",
-    "venue": "南洋觀光美食街(新北市中和區華新街1號) 活動日期及排程: 活動日期 活動名稱 活動講師 報名日期 10 月16日(五)"
-   }
-  ],
-  "text": "article-page paging-content\">\n【中和分舘】115年「在地知識學」走讀活動\n【中和分舘】115年「在地知識學」走讀活動\n活動內容：透過走讀形式及教育推廣活動了解在地知識，讓讀者能深入認識中和華新街在地故事、文化歷史，感受不一樣的異國文化。\n活動對象：每場10位，15歲以上至79歲以下成人(需持新北市圖借閱證)\n報名電話：2949-2767#24\n集合地點：南洋觀光美食街(新北市中和區華新街1號)\n活動日期及排程：\n活動日期\n活動名稱\n活動講師\n報名日期\n10\n月16日(五)\n下午14:00-16:00\n華新街隱藏小吃\n李惠玲老師\n09/29(\n二)\n已額滿\n11\n月20日(五)\n下午14:00-16:00\n魚湯麵VS.金山麵(麵麵相聚)\n李惠玲老師\n11/2(\n一)\n已額滿\n12\n月11日(五)\n上午09:30-11:30\n今天早餐吃什麼?\n李惠玲老師\n11/23(\n一)\n09:00\n起\n◎活動單位保有取消、變更之權利，詳情請依現場為主。 \n交通資訊：\n捷運-搭乘捷運[中和新蘆線]至南勢角站「4號」出口，步行約5-10分鐘抵達。",
-  "kid_required": false
- },
- {
-  "source": "科教館",
-  "uid": "科教館:0000008080",
-  "title": "跳跳小丑魚&花蝴蝶翻跟斗",
-  "url": "https://estore.ntsec.gov.tw/classDetail.aspx?CLASS_NUM=0000008080",
-  "org": "國立臺灣科學教育館",
-  "gov": true,
-  "price": 1000,
-  "age": [
-   3,
-   6
-  ],
-  "reg_start": "2026-09-05",
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-12-19",
-    "end": "2026-12-19",
+    "start": "2026-12-25",
+    "end": "2026-12-25",
     "city": "臺北市",
     "venue": "國立臺灣科學教育館"
    }
   ],
-  "text": "跳跳小丑魚&花蝴蝶翻跟斗\n之權利。",
+  "text": "馬來西亞國民早餐(一)：烤麵包與半生熟蛋\n之權利。",
+  "kid_required": false
+ },
+ {
+  "source": "科教館",
+  "uid": "科教館:0000008191",
+  "title": "五力全開,師大理學院大師科學探索營",
+  "url": "https://estore.ntsec.gov.tw/classDetail.aspx?CLASS_NUM=0000008191",
+  "org": "國立臺灣科學教育館",
+  "gov": true,
+  "price": 7500,
+  "age": null,
+  "reg_start": "2026-12-11",
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-01-21",
+    "end": "2027-01-23",
+    "city": "臺北市",
+    "venue": "國立臺灣科學教育館"
+   }
+  ],
+  "text": "五力全開，師大理學院大師科學探索營\n僅供參考,實際內容將以開課後為主,且主辦單位保有修改或刪除之權利。",
   "kid_required": false
  },
  {
@@ -2259,24 +2306,27 @@
  },
  {
   "source": "科教館",
-  "uid": "科教館:0000008191",
-  "title": "五力全開,師大理學院大師科學探索營",
-  "url": "https://estore.ntsec.gov.tw/classDetail.aspx?CLASS_NUM=0000008191",
+  "uid": "科教館:0000008179",
+  "title": "智高積木-城堡攻防戰",
+  "url": "https://estore.ntsec.gov.tw/classDetail.aspx?CLASS_NUM=0000008179",
   "org": "國立臺灣科學教育館",
   "gov": true,
-  "price": 7500,
-  "age": null,
-  "reg_start": "2026-12-11",
+  "price": 2800,
+  "age": [
+   6,
+   12
+  ],
+  "reg_start": "2026-10-16",
   "reg_end": null,
   "sessions": [
    {
     "start": "2027-01-21",
-    "end": "2027-01-23",
+    "end": "2027-01-22",
     "city": "臺北市",
     "venue": "國立臺灣科學教育館"
    }
   ],
-  "text": "五力全開，師大理學院大師科學探索營\n僅供參考,實際內容將以開課後為主,且主辦單位保有修改或刪除之權利。",
+  "text": "智高積木-城堡攻防戰\n相關問題請洽02-6610-1234#1509吳小姐。",
   "kid_required": false
  },
  {
@@ -2302,31 +2352,6 @@
    }
   ],
   "text": "2027/01/21 ~ 2027/01/22\n之權利。",
-  "kid_required": false
- },
- {
-  "source": "科教館",
-  "uid": "科教館:0000008179",
-  "title": "智高積木-城堡攻防戰",
-  "url": "https://estore.ntsec.gov.tw/classDetail.aspx?CLASS_NUM=0000008179",
-  "org": "國立臺灣科學教育館",
-  "gov": true,
-  "price": 2800,
-  "age": [
-   6,
-   12
-  ],
-  "reg_start": "2026-10-16",
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2027-01-21",
-    "end": "2027-01-22",
-    "city": "臺北市",
-    "venue": "國立臺灣科學教育館"
-   }
-  ],
-  "text": "智高積木-城堡攻防戰\n相關問題請洽02-6610-1234#1509吳小姐。",
   "kid_required": false
  },
  {
@@ -2453,6 +2478,106 @@
  },
  {
   "source": "科教館",
+  "uid": "科教館:0000008169",
+  "title": "STEAM科學星際戰",
+  "url": "https://estore.ntsec.gov.tw/classDetail.aspx?CLASS_NUM=0000008169",
+  "org": "國立臺灣科學教育館",
+  "gov": true,
+  "price": 4000,
+  "age": [
+   6,
+   12
+  ],
+  "reg_start": "2026-10-16",
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-02-01",
+    "end": "2027-02-03",
+    "city": "臺北市",
+    "venue": "國立臺灣科學教育館"
+   }
+  ],
+  "text": "STEAM科學星際戰\n1.拉線賽車",
+  "kid_required": false
+ },
+ {
+  "source": "科教館",
+  "uid": "科教館:0000008137",
+  "title": "AI小創客的採礦實驗室",
+  "url": "https://estore.ntsec.gov.tw/classDetail.aspx?CLASS_NUM=0000008137",
+  "org": "國立臺灣科學教育館",
+  "gov": true,
+  "price": 7400,
+  "age": [
+   6,
+   12
+  ],
+  "reg_start": "2026-10-14",
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-02-01",
+    "end": "2027-02-03",
+    "city": "臺北市",
+    "venue": "國立臺灣科學教育館"
+   }
+  ],
+  "text": "AI小創客的採礦實驗室",
+  "kid_required": false
+ },
+ {
+  "source": "科教館",
+  "uid": "科教館:0000008139",
+  "title": "2027/02/01 ~ 2027/02/03",
+  "url": "https://estore.ntsec.gov.tw/classDetail.aspx?CLASS_NUM=0000008139",
+  "org": "國立臺灣科學教育館",
+  "gov": true,
+  "price": 7776,
+  "age": [
+   6,
+   12
+  ],
+  "reg_start": "2026-10-14",
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-02-01",
+    "end": "2027-02-03",
+    "city": "臺北市",
+    "venue": "國立臺灣科學教育館"
+   }
+  ],
+  "text": "2027/02/01 ~ 2027/02/03\n1、布布恰恰變型怪:幫用力打它會碰壁,輕輕觸碰又會陷入的變形怪到底是什麼東西呢?幫孩子們建構「微觀」的概念,由物質的原子及分子談起,並以許多有趣的實驗進行「物理變化」、「化學變化」。",
+  "kid_required": false
+ },
+ {
+  "source": "科教館",
+  "uid": "科教館:0000008141",
+  "title": "2027/02/01 ~ 2027/02/03",
+  "url": "https://estore.ntsec.gov.tw/classDetail.aspx?CLASS_NUM=0000008141",
+  "org": "國立臺灣科學教育館",
+  "gov": true,
+  "price": 7200,
+  "age": [
+   6,
+   12
+  ],
+  "reg_start": "2026-10-14",
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-02-01",
+    "end": "2027-02-03",
+    "city": "臺北市",
+    "venue": "國立臺灣科學教育館"
+   }
+  ],
+  "text": "2027/02/01 ~ 2027/02/03\n1、骨頭的祕密拼圖:拼裝人體骨骼模型,認識支撐我們身體的骨頭秘密。",
+  "kid_required": false
+ },
+ {
+  "source": "科教館",
   "uid": "科教館:0000008180",
   "title": "智高積木-Micro:bit機器人",
   "url": "https://estore.ntsec.gov.tw/classDetail.aspx?CLASS_NUM=0000008180",
@@ -2574,106 +2699,6 @@
    }
   ],
   "text": "足球無人機競技訓練Ａ (含無人機一台)\n僅供參考,實際內容將以開課後為主,且主辦單位保有修改或刪除之權利。",
-  "kid_required": false
- },
- {
-  "source": "科教館",
-  "uid": "科教館:0000008137",
-  "title": "AI小創客的採礦實驗室",
-  "url": "https://estore.ntsec.gov.tw/classDetail.aspx?CLASS_NUM=0000008137",
-  "org": "國立臺灣科學教育館",
-  "gov": true,
-  "price": 7400,
-  "age": [
-   6,
-   12
-  ],
-  "reg_start": "2026-10-14",
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2027-02-01",
-    "end": "2027-02-03",
-    "city": "臺北市",
-    "venue": "國立臺灣科學教育館"
-   }
-  ],
-  "text": "AI小創客的採礦實驗室",
-  "kid_required": false
- },
- {
-  "source": "科教館",
-  "uid": "科教館:0000008139",
-  "title": "2027/02/01 ~ 2027/02/03",
-  "url": "https://estore.ntsec.gov.tw/classDetail.aspx?CLASS_NUM=0000008139",
-  "org": "國立臺灣科學教育館",
-  "gov": true,
-  "price": 7776,
-  "age": [
-   6,
-   12
-  ],
-  "reg_start": "2026-10-14",
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2027-02-01",
-    "end": "2027-02-03",
-    "city": "臺北市",
-    "venue": "國立臺灣科學教育館"
-   }
-  ],
-  "text": "2027/02/01 ~ 2027/02/03\n1、布布恰恰變型怪:幫用力打它會碰壁,輕輕觸碰又會陷入的變形怪到底是什麼東西呢?幫孩子們建構「微觀」的概念,由物質的原子及分子談起,並以許多有趣的實驗進行「物理變化」、「化學變化」。",
-  "kid_required": false
- },
- {
-  "source": "科教館",
-  "uid": "科教館:0000008141",
-  "title": "2027/02/01 ~ 2027/02/03",
-  "url": "https://estore.ntsec.gov.tw/classDetail.aspx?CLASS_NUM=0000008141",
-  "org": "國立臺灣科學教育館",
-  "gov": true,
-  "price": 7200,
-  "age": [
-   6,
-   12
-  ],
-  "reg_start": "2026-10-14",
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2027-02-01",
-    "end": "2027-02-03",
-    "city": "臺北市",
-    "venue": "國立臺灣科學教育館"
-   }
-  ],
-  "text": "2027/02/01 ~ 2027/02/03\n1、骨頭的祕密拼圖:拼裝人體骨骼模型,認識支撐我們身體的骨頭秘密。",
-  "kid_required": false
- },
- {
-  "source": "科教館",
-  "uid": "科教館:0000008169",
-  "title": "STEAM科學星際戰",
-  "url": "https://estore.ntsec.gov.tw/classDetail.aspx?CLASS_NUM=0000008169",
-  "org": "國立臺灣科學教育館",
-  "gov": true,
-  "price": 4000,
-  "age": [
-   6,
-   12
-  ],
-  "reg_start": "2026-10-16",
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2027-02-01",
-    "end": "2027-02-03",
-    "city": "臺北市",
-    "venue": "國立臺灣科學教育館"
-   }
-  ],
-  "text": "STEAM科學星際戰\n1.拉線賽車",
   "kid_required": false
  },
  {
@@ -3042,28 +3067,6 @@
  },
  {
   "source": "ACCUPASS",
-  "uid": "ACCUPASS:2611200752155268165860",
-  "title": "2026夏凱納聖誕雙語親子PARTY-聖誕大冒險 Christmas Adventure",
-  "url": "https://www.accupass.com/event/2611200752155268165860",
-  "org": "",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-12-13",
-    "end": "2026-12-13",
-    "city": "臺北市",
-    "venue": ""
-   }
-  ],
-  "text": "2026夏凱納聖誕雙語親子PARTY-聖誕大冒險 Christmas Adventure 唱跳",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
   "uid": "ACCUPASS:2609190552021935605725",
   "title": "2026紙廠電影院-中興57影展|免費電影放映・戶外特映・映後座談",
   "url": "https://www.accupass.com/event/2609190552021935605725",
@@ -3174,28 +3177,6 @@
  },
  {
   "source": "ACCUPASS",
-  "uid": "ACCUPASS:2611100028281056259379",
-  "title": "90天翻轉兒童長高與過敏",
-  "url": "https://www.accupass.com/event/2611100028281056259379",
-  "org": "",
-  "gov": false,
-  "price": 0,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-11-10",
-    "end": "2026-12-13",
-    "city": "臺北市",
-    "venue": ""
-   }
-  ],
-  "text": "90天翻轉兒童長高與過敏 免費",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
   "uid": "ACCUPASS:2611300804181203882985",
   "title": "【遠距教學】兒童全腦開發訓練師認證輔導《免費課程體驗及說明會》",
   "url": "https://www.accupass.com/event/2611300804181203882985",
@@ -3236,28 +3217,6 @@
    }
   ],
   "text": "媽媽商學院｜兒童財商講師 培訓說明會 兒童財商",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
-  "uid": "ACCUPASS:2612070211023446269390",
-  "title": "聖誕兒童場|兒童瑜伽+聖誕繪本+聖誕小手作(3–7 歲・孩子自己上課)",
-  "url": "https://www.accupass.com/event/2612070211023446269390",
-  "org": "",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-12-19",
-    "end": "2026-12-19",
-    "city": "臺北市",
-    "venue": ""
-   }
-  ],
-  "text": "聖誕兒童場｜兒童瑜伽＋聖誕繪本＋聖誕小手作（3–7 歲・孩子自己上課） 親子空中瑜珈",
   "kid_required": true
  },
  {
@@ -3350,24 +3309,24 @@
  },
  {
   "source": "ACCUPASS",
-  "uid": "ACCUPASS:2611300608002326606670",
-  "title": "【免費線上講座】如何陪跑 4–10 歲孩子的數學學習?不同年齡到底該學什麼?",
-  "url": "https://www.accupass.com/event/2611300608002326606670",
+  "uid": "ACCUPASS:2611200941161497605383",
+  "title": "2026 SHEKINAH KIDS 夏凱納平安夜兒童聖誕晚會💖",
+  "url": "https://www.accupass.com/event/2611200941161497605383",
   "org": "",
   "gov": false,
-  "price": 0,
+  "price": null,
   "age": null,
   "reg_start": null,
   "reg_end": null,
   "sessions": [
    {
-    "start": "2026-12-11",
-    "end": "2026-12-11",
+    "start": "2026-12-24",
+    "end": "2026-12-24",
     "city": "臺北市",
     "venue": ""
    }
   ],
-  "text": "【免費線上講座】如何陪跑 4–10 歲孩子的數學學習？不同年齡到底該學什麼？ 玩中學",
+  "text": "2026 SHEKINAH KIDS 夏凱納平安夜兒童聖誕晚會💖 唱跳",
   "kid_required": true
  },
  {
@@ -3412,6 +3371,28 @@
    }
   ],
   "text": "聖誕小小造型師｜兒童美甲彩繪體驗營 兒童無毒指甲水",
+  "kid_required": true
+ },
+ {
+  "source": "ACCUPASS",
+  "uid": "ACCUPASS:2611100028281056259379",
+  "title": "90天翻轉兒童長高與過敏",
+  "url": "https://www.accupass.com/event/2611100028281056259379",
+  "org": "",
+  "gov": false,
+  "price": 0,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2026-11-10",
+    "end": "2026-12-13",
+    "city": "臺北市",
+    "venue": ""
+   }
+  ],
+  "text": "90天翻轉兒童長高與過敏 免費",
   "kid_required": true
  },
  {
@@ -3705,6 +3686,28 @@
  },
  {
   "source": "ACCUPASS",
+  "uid": "ACCUPASS:2612090659044559037800",
+  "title": "◟◟ 2026 年度三小市集感謝祭 田蜜Trip ◞◞",
+  "url": "https://www.accupass.com/event/2612090659044559037800",
+  "org": "",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2026-12-26",
+    "end": "2026-12-27",
+    "city": "雲林縣",
+    "venue": ""
+   }
+  ],
+  "text": "◟◟ 2026 年度三小市集感謝祭 田蜜Trip ◞◞",
+  "kid_required": true
+ },
+ {
+  "source": "ACCUPASS",
   "uid": "ACCUPASS:2610150721431826384040",
   "title": "ECHOCORE 6.0 頻率共振市集|曖昧頻率 Ambiguous Frequency・12/12–12/13 士林無盡紋身",
   "url": "https://www.accupass.com/event/2610150721431826384040",
@@ -3723,6 +3726,28 @@
    }
   ],
   "text": "ECHOCORE 6.0 頻率共振市集｜曖昧頻率 Ambiguous Frequency・12/12–12/13 士林無盡紋身 免費",
+  "kid_required": true
+ },
+ {
+  "source": "ACCUPASS",
+  "uid": "ACCUPASS:2612101000009655663060",
+  "title": "JC Park 小老闆市集",
+  "url": "https://www.accupass.com/event/2612101000009655663060",
+  "org": "",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-01-16",
+    "end": "2027-01-16",
+    "city": "桃園市",
+    "venue": ""
+   }
+  ],
+  "text": "JC Park 小老闆市集 小檜溪活動",
   "kid_required": true
  },
  {
@@ -3749,24 +3774,24 @@
  },
  {
   "source": "ACCUPASS",
-  "uid": "ACCUPASS:2612020302422139896917",
-  "title": "離線市集 Offline Market // 承德路二段1巷29號2樓(捷運中山站 5 號出口旁)",
-  "url": "https://www.accupass.com/event/2612020302422139896917",
+  "uid": "ACCUPASS:2612100223087073953780",
+  "title": "◎潮好玩市集◎聖誕金勾盃 ✕ 叮叮噹市集",
+  "url": "https://www.accupass.com/event/2612100223087073953780",
   "org": "",
   "gov": false,
-  "price": null,
+  "price": 0,
   "age": null,
   "reg_start": null,
   "reg_end": null,
   "sessions": [
    {
-    "start": "2026-12-19",
-    "end": "2026-12-27",
-    "city": "臺北市",
+    "start": "2026-12-20",
+    "end": "2026-12-20",
+    "city": "屏東縣",
     "venue": ""
    }
   ],
-  "text": "離線市集 Offline Market // 承德路二段1巷29號2樓(捷運中山站 5 號出口旁) 室內",
+  "text": "◎潮好玩市集◎聖誕金勾盃 ✕ 叮叮噹市集 免費",
   "kid_required": true
  },
  {
@@ -3793,28 +3818,6 @@
  },
  {
   "source": "ACCUPASS",
-  "uid": "ACCUPASS:2612100223087073953780",
-  "title": "◎潮好玩市集◎聖誕金勾盃 ✕ 叮叮噹市集",
-  "url": "https://www.accupass.com/event/2612100223087073953780",
-  "org": "",
-  "gov": false,
-  "price": 0,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-12-20",
-    "end": "2026-12-20",
-    "city": "屏東縣",
-    "venue": ""
-   }
-  ],
-  "text": "◎潮好玩市集◎聖誕金勾盃 ✕ 叮叮噹市集 免費",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
   "uid": "ACCUPASS:2608170824454282588400",
   "title": "療癒滾滾苔球課程(親子班)",
   "url": "https://www.accupass.com/event/2608170824454282588400",
@@ -3833,28 +3836,6 @@
    }
   ],
   "text": "療癒滾滾苔球課程(親子班) 綠植",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
-  "uid": "ACCUPASS:2611271341281555591120",
-  "title": "市集限定!水晶戒指DIY|桃園馬祖新村場",
-  "url": "https://www.accupass.com/event/2611271341281555591120",
-  "org": "",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-12-19",
-    "end": "2026-12-19",
-    "city": "桃園市",
-    "venue": ""
-   }
-  ],
-  "text": "市集限定！水晶戒指DIY｜桃園馬祖新村場 桃園活動",
   "kid_required": true
  },
  {
@@ -3947,6 +3928,28 @@
  },
  {
   "source": "ACCUPASS",
+  "uid": "ACCUPASS:2612110143011648095030",
+  "title": "2026年屏東熟齡社團嘉年華",
+  "url": "https://www.accupass.com/event/2612110143011648095030",
+  "org": "",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2026-12-19",
+    "end": "2026-12-19",
+    "city": "屏東縣",
+    "venue": ""
+   }
+  ],
+  "text": "2026年屏東熟齡社團嘉年華 親子戶外活動",
+  "kid_required": true
+ },
+ {
+  "source": "ACCUPASS",
   "uid": "ACCUPASS:2611050905111628911263",
   "title": "Starbucks Wave 跨年活動 | 咖啡奇幻嘉年華",
   "url": "https://www.accupass.com/event/2611050905111628911263",
@@ -4035,28 +4038,6 @@
  },
  {
   "source": "ACCUPASS",
-  "uid": "ACCUPASS:2612091009237217644730",
-  "title": "D3龍山地下奇幻市集-TRPG特區《旅行者服務臺》先行登記",
-  "url": "https://www.accupass.com/event/2612091009237217644730",
-  "org": "",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-12-12",
-    "end": "2026-12-13",
-    "city": "臺北市",
-    "venue": ""
-   }
-  ],
-  "text": "D3龍山地下奇幻市集-TRPG特區《旅行者服務台》先行登記 中世紀嘉年華",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
   "uid": "ACCUPASS:2610300238381854201970",
   "title": "【用愛串聯全臺 × 多走一哩路|親子圓夢計畫】",
   "url": "https://www.accupass.com/event/2610300238381854201970",
@@ -4119,6 +4100,28 @@
    }
   ],
   "text": "2026 新竹縣國際移民日嘉年華會-異國手作體驗 @新竹縣親子活動",
+  "kid_required": true
+ },
+ {
+  "source": "ACCUPASS",
+  "uid": "ACCUPASS:2612091009237217644730",
+  "title": "D3龍山地下奇幻市集-TRPG特區《旅行者服務臺》先行登記",
+  "url": "https://www.accupass.com/event/2612091009237217644730",
+  "org": "",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2026-12-12",
+    "end": "2026-12-13",
+    "city": "臺北市",
+    "venue": ""
+   }
+  ],
+  "text": "D3龍山地下奇幻市集-TRPG特區《旅行者服務台》先行登記 中世紀嘉年華",
   "kid_required": true
  },
  {
