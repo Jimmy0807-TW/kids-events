@@ -1,90 +1,90 @@
 {
- "time": "2026-12-21 00:14",
+ "time": "2026-12-22 04:18",
  "sources": [
   {
    "source": "文化部",
    "status": "成功",
-   "fetched": 891,
-   "kept": 56,
-   "seconds": 4.3
+   "fetched": 333,
+   "kept": 29,
+   "seconds": 2.9
   },
   {
    "source": "觀光署",
    "status": "成功",
    "fetched": 1345,
-   "kept": 31,
-   "seconds": 2.9
+   "kept": 30,
+   "seconds": 2.5
   },
   {
    "source": "北市圖",
    "status": "成功",
-   "fetched": 9,
+   "fetched": 8,
    "kept": 7,
-   "seconds": 0.7
+   "seconds": 0.6
   },
   {
    "source": "新北圖",
    "status": "成功",
    "fetched": 10,
    "kept": 9,
-   "seconds": 8.7
+   "seconds": 9.6
   },
   {
    "source": "科教館",
    "status": "成功",
-   "fetched": 26,
+   "fetched": 28,
    "kept": 26,
-   "seconds": 25.8
+   "seconds": 22.7
   },
   {
    "source": "桃園市民卡",
    "status": "成功",
    "fetched": 0,
    "kept": 0,
-   "seconds": 0.6
+   "seconds": 1.3
   },
   {
    "source": "ACCUPASS",
    "status": "成功",
-   "fetched": 136,
-   "kept": 62,
-   "seconds": 5.0
+   "fetched": 135,
+   "kept": 61,
+   "seconds": 8.9
   },
   {
    "source": "花博公園",
    "status": "成功",
-   "fetched": 19,
-   "kept": 5,
-   "seconds": 1.3
+   "fetched": 20,
+   "kept": 6,
+   "seconds": 1.1
   },
   {
    "source": "華山1914",
    "status": "成功",
-   "fetched": 27,
-   "kept": 1,
-   "seconds": 5.4
+   "fetched": 29,
+   "kept": 2,
+   "seconds": 4.1
   },
   {
    "source": "松山文創園區",
    "status": "成功",
-   "fetched": 19,
+   "fetched": 15,
    "kept": 1,
-   "seconds": 1.0
+   "seconds": 0.8
   },
   {
    "source": "新聞線索",
    "status": "成功",
-   "fetched": 148,
-   "kept": 148
+   "fetched": 146,
+   "kept": 146
   }
  ],
  "stats": {
-  "原始": 198,
-  "排除字": 17,
+  "原始": 171,
+  "排除字": 14,
   "非兒童": 0,
   "年齡不符": 4,
   "超過價格": 24,
   "已排除": 0,
-  "收錄": 146
+  "收錄": 122
  }
 }
