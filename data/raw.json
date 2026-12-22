@@ -188,7 +188,7 @@
   "reg_end": null,
   "sessions": [
    {
-    "start": "2026-12-22",
+    "start": "2026-12-23",
     "end": "2028-12-31",
     "city": "臺中市",
     "venue": "人類文化廳二樓"
@@ -298,7 +298,7 @@
   "reg_end": null,
   "sessions": [
    {
-    "start": "2026-12-22",
+    "start": "2026-12-23",
     "end": "2028-12-31",
     "city": "臺中市",
     "venue": "人類文化廳二樓"
@@ -1504,9 +1504,9 @@
  },
  {
   "source": "新北圖",
-  "uid": "新北圖:f7fb410f0e814b318ec0e5603ff15883",
-  "title": "【泰山分館】116年寒假主題活動-2/13(六)嘉年華謝肉節-創意面具",
-  "url": "https://www.library.ntpc.gov.tw/singlehtml/ActvInfo?cntId=f7fb410f0e814b318ec0e5603ff15883",
+  "uid": "新北圖:0f188e4ba2df4402ab70d531f07e7bbc",
+  "title": "【中和分館】116年「捷克奇『閱』記」寒期兒童閱讀推廣活動,1/15-1/17弱勢優先報名,1/18剩餘名額開放一般生報名,歡迎報名參加~",
+  "url": "https://www.library.ntpc.gov.tw/singlehtml/ActvInfo?cntId=0f188e4ba2df4402ab70d531f07e7bbc",
   "org": "新北市立圖書館",
   "gov": true,
   "price": 0,
@@ -1514,42 +1514,63 @@
    6,
    12
   ],
-  "reg_start": "2027-01-31",
-  "reg_end": null,
+  "reg_start": "2027-01-15",
+  "reg_end": "2027-01-18",
   "sessions": [
    {
-    "start": "2027-02-13",
-    "end": "2027-02-13",
+    "start": "2027-01-29",
+    "end": "2027-01-29",
     "city": "新北市",
-    "venue": "泰山分館研習教室(泰山區全興路212號5樓)"
+    "venue": "新北市立圖書館中和分館 『8樓多功能教室』(新北市中和區南山路236號8樓)"
+   },
+   {
+    "start": "2027-01-30",
+    "end": "2027-01-30",
+    "city": "新北市",
+    "venue": "新北市立圖書館中和分館 『8樓多功能教室』(新北市中和區南山路236號8樓)"
    }
   ],
-  "text": "article-page paging-content\">\n【泰山分館】116年寒假主題活動-2/13(六)嘉年華謝肉節-創意面具\n【泰山分館】116年寒假主題活動-2/13(六)嘉年華謝肉節-創意面具\n戴上面具，化身捷克謝肉節的小小主角！捷克謝肉節（Masopust）是充滿歡樂氣氛的冬季民俗，人們戴上面具、穿著特色服裝，伴隨音樂與舞蹈走上街頭，透過遊行與節慶活動迎接歡樂時光。活動將帶領大小朋友認識謝肉節的文化故事與特色角色，並以動物面具為創作主題，運用顏料、彩紙及裝飾材料，親手彩繪屬於自己的獨特面具。透過故事、創作與分享，讓讀者認識捷克傳統民俗，體驗不同文化的節慶樂趣，同時培養創意與美感，享受一場充滿歡笑的異國文化之旅。\n時間：2/13(六) 10:000-12:00\n 對象：國小學童、親子組20組\n 地點：泰山分館研習教室(泰山區全興路212號5樓)\n 講師：張尹齡 老師\n 報名：1/31(日)上午10點開放\n網路報名\n，額滿為止\n※報名者需持有新北市立圖書館借閱證\n 費用：免費\n 洽詢專線：02-2909-1727 #14 陳小姐\n注意事項：\n 1.請於報名前確認已持有新北市立圖",
+  "text": "article-page paging-content\">\n【中和分館】116年「捷克奇『閱』記」寒期兒童閱讀推廣活動，1/15-1/17弱勢優先報名，1/18剩餘名額開放一般生報名，歡迎報名參加~\n【中和分館】116年「捷克奇『閱』記」寒期兒童閱讀推廣活動，1/15-1/17弱勢優先報名，1/18剩餘名額開放一般生報名，歡迎報名參加~\n活動時間：01/29(五)14:00-16:00，01/30 (六)14:00-16:00\n活動地點：新北市立圖書館中和分館 『8樓多功能教室』（新北市中和區南山路236號8樓）\n報名方式：02-2949-2767#23(電話報名)\n報名期間：1/15-1/17弱勢優先報名，1/18剩餘名額開放一般生報名\n課程內容：\n列儂牆塗鴉畫板：捷克風景城市刮畫\n以布拉格列儂牆的繽紛色彩為靈感，結合捷克城市的尖塔、橋梁與紅屋頂，運用刮畫筆描繪專屬風景。透過線條、圖案與祝福文字，探索街頭藝術的自由表達，將旅行想像化為充滿創意的城市作品。\n布拉格光影節：玻璃紙光影盒\nSignal Festival\n是布拉格的現代光影藝術活動，透過投影、燈光與裝置，讓城市空間呈現不同於",
   "kid_required": false
  },
  {
   "source": "新北圖",
-  "uid": "新北圖:db4f9d91a052406581170de953800f50",
-  "title": "【泰山分館】116年新春活動-2/10(三)洋洋得意羊毛氈吊飾手作活動",
-  "url": "https://www.library.ntpc.gov.tw/singlehtml/ActvInfo?cntId=db4f9d91a052406581170de953800f50",
+  "uid": "新北圖:646a3a432d32421b89de843a05b5f8cf",
+  "title": "【平溪分館】116年寒假閱讀推廣活動1/21-2/21",
+  "url": "https://www.library.ntpc.gov.tw/singlehtml/ActvInfo?cntId=646a3a432d32421b89de843a05b5f8cf",
   "org": "新北市立圖書館",
   "gov": true,
   "price": 0,
-  "age": [
-   6,
-   12
-  ],
-  "reg_start": "2027-01-28",
+  "age": null,
+  "reg_start": "2027-01-29",
   "reg_end": null,
   "sessions": [
    {
-    "start": "2027-02-10",
-    "end": "2027-02-10",
+    "start": "2027-01-21",
+    "end": "2027-01-21",
     "city": "新北市",
-    "venue": "泰山分館研習教室(泰山區全興路212號5樓)"
+    "venue": "平溪分館"
+   },
+   {
+    "start": "2027-02-21",
+    "end": "2027-02-21",
+    "city": "新北市",
+    "venue": "平溪分館"
+   },
+   {
+    "start": "2027-01-21",
+    "end": "2027-01-21",
+    "city": "新北市",
+    "venue": "平溪分館"
+   },
+   {
+    "start": "2027-02-21",
+    "end": "2027-02-21",
+    "city": "新北市",
+    "venue": "平溪分館"
    }
   ],
-  "text": "article-page paging-content\">\n【泰山分館】116年新春活動-2/10(三)洋洋得意羊毛氈吊飾手作活動\n【泰山分館】116年新春活動-2/10(三)洋洋得意羊毛氈吊飾手作活動\n配合\n2027\n年新春佳節，規劃羊毛氈吊飾手作體驗活動，邀請講師帶領民眾認識羊毛氈材料及製作技巧，透過動手創作，製作具有新春節慶意象的羊毛氈吊飾，增添節慶氣氛，並培養民眾的創造力與藝術美感，讓參與者在手作體驗中感受新春的歡樂與溫馨。 \n時間：2/10(三) 10:000-12:00\n 對象：國小學童、親子組20組\n 地點：泰山分館研習教室(泰山區全興路212號5樓)\n 講師：詹歷蓁 老師\n 報名：1/28(四)上午10點開放\n網路報名\n，額滿為止\n※報名者需持有新北市立圖書館借閱證\n 費用：免費\n 洽詢專線：02-2909-1727 #14 陳小姐\n注意事項：\n 1.請於報名前確認已持有新北市立圖書館借閱證(親子活動請填參加學童借閱證)，若尚未辦理者敬請持身分證(學童為戶口名簿正本)逕自櫃檯免費申辦借閱證(可先於\n網路辦理借閱證\n)，並請於報名後1天完成辦理，以利館員後台查詢。\n 2.",
+  "text": "article-page paging-content\">\n【平溪分館】116年寒假閱讀推廣活動1/21-2/21\n配合2027台北國際書展，主題國「捷克」，本活動結合了《十二個月的禮物》故事導讀與捷克琉璃珠手作體驗，帶領學童展開一場跨越時空的冬季奇幻之旅，讓學童在閱讀文學之餘，也能親身體驗與認識捷克精緻的傳統工藝文化，\n感受捷克源遠流長的百年書香文化。\n活動內容：本活動前半段說故事活動，透過生動的口語講敘，引導孩子們體會故事中主角瑪露莎在嚴冬中對春天的盼望，以及「善良與純真終將獲得回報」的深刻寓意。後半段串珠DIY手作則呼應波希米亞地區聞名世界的捷克琉璃工藝文化，讓學童親自動手挑選色彩繽紛、造型各異的捷克琉璃珠，透過自由搭配與串珠創作，親手打造屬於自己的獨一無二手鍊或飾品，將故事中的季節魔法與手作溫度留在指尖，享受一段專注於當下的「慢活」時光。\n活動時間及對象：\n一、主題書展「慢讀捷克‧文學與手作」1/21-2/21開館時間\n二、說故事活動《十二個月的禮物》故事導讀1/29(五)13:00-14:00 ，國小學童(臨櫃報名)\n三、研習班「慢讀捷克‧時光串珠」DIY手作1/29(五)1",
   "kid_required": false
  },
  {
@@ -2314,6 +2335,31 @@
  },
  {
   "source": "科教館",
+  "uid": "科教館:0000008193",
+  "title": "雙語科學實驗班(初階B)",
+  "url": "https://estore.ntsec.gov.tw/classDetail.aspx?CLASS_NUM=0000008193",
+  "org": "國立臺灣科學教育館",
+  "gov": true,
+  "price": 5400,
+  "age": [
+   6,
+   12
+  ],
+  "reg_start": "2026-12-22",
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-02-21",
+    "end": "2027-06-13",
+    "city": "臺北市",
+    "venue": "國立臺灣科學教育館"
+   }
+  ],
+  "text": "雙語科學實驗班(初階B)\n問題請洽實驗組陳小姐02-66101234#1417,如有課程報名操作及繳費問題請洽課程服務臺#1689",
+  "kid_required": false
+ },
+ {
+  "source": "科教館",
   "uid": "科教館:0000008195",
   "title": "【賽恩斯會員專屬日】放電章魚與人造閃電(1-3年級)",
   "url": "https://estore.ntsec.gov.tw/classDetail.aspx?CLASS_NUM=0000008195",
@@ -2540,6 +2586,50 @@
  },
  {
   "source": "ACCUPASS",
+  "uid": "ACCUPASS:2612180558411368011889",
+  "title": "【新竹場】2/20 從零用錢到夢想:《親子金錢探險日》",
+  "url": "https://www.accupass.com/event/2612180558411368011889",
+  "org": "",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-02-20",
+    "end": "2027-02-20",
+    "city": "新竹市",
+    "venue": ""
+   }
+  ],
+  "text": "【新竹場】2/20 從零用錢到夢想：《親子金錢探險日》 兒童財商",
+  "kid_required": true
+ },
+ {
+  "source": "ACCUPASS",
+  "uid": "ACCUPASS:2612150719061109132148",
+  "title": "【臺北場】2/20 從零用錢到夢想:《親子金錢探險日》",
+  "url": "https://www.accupass.com/event/2612150719061109132148",
+  "org": "",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-02-20",
+    "end": "2027-02-20",
+    "city": "臺北市",
+    "venue": ""
+   }
+  ],
+  "text": "【台北場】2/20 從零用錢到夢想：《親子金錢探險日》 兒童財商",
+  "kid_required": true
+ },
+ {
+  "source": "ACCUPASS",
   "uid": "ACCUPASS:2611290748051656525127",
   "title": "親子拓印春聯",
   "url": "https://www.accupass.com/event/2611290748051656525127",
@@ -2760,6 +2850,28 @@
  },
  {
   "source": "ACCUPASS",
+  "uid": "ACCUPASS:2612220347151573625637",
+  "title": "骨齡探索號出動|臺北兒童新樂園場 1/3 (日)",
+  "url": "https://www.accupass.com/event/2612220347151573625637",
+  "org": "",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-01-03",
+    "end": "2027-01-03",
+    "city": "臺北市",
+    "venue": ""
+   }
+  ],
+  "text": "骨齡探索號出動｜台北兒童新樂園場 1/3 (日) 兒童生長",
+  "kid_required": true
+ },
+ {
+  "source": "ACCUPASS",
   "uid": "ACCUPASS:2612011640051537850435",
   "title": "媽媽商學院|兒童財商講師 培訓說明會",
   "url": "https://www.accupass.com/event/2612011640051537850435",
@@ -2892,28 +3004,6 @@
  },
  {
   "source": "ACCUPASS",
-  "uid": "ACCUPASS:2606020754031182120799",
-  "title": "孩子過敏不是鼻子的問題  為什麼總是反覆發作?",
-  "url": "https://www.accupass.com/event/2606020754031182120799",
-  "org": "",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-06-11",
-    "end": "2026-12-31",
-    "city": "臺北市",
-    "venue": ""
-   }
-  ],
-  "text": "孩子過敏不是鼻子的問題 為什麼總是反覆發作？ 兒童健康",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
   "uid": "ACCUPASS:2612121515094520636060",
   "title": "【4-6年級專屬】2027 AI兒童創意科技體驗營!",
   "url": "https://www.accupass.com/event/2612121515094520636060",
@@ -2935,6 +3025,28 @@
    }
   ],
   "text": "【4-6年級專屬】2027 AI兒童創意科技體驗營! 學習",
+  "kid_required": true
+ },
+ {
+  "source": "ACCUPASS",
+  "uid": "ACCUPASS:2606020754031182120799",
+  "title": "孩子過敏不是鼻子的問題  為什麼總是反覆發作?",
+  "url": "https://www.accupass.com/event/2606020754031182120799",
+  "org": "",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2026-06-11",
+    "end": "2026-12-31",
+    "city": "臺北市",
+    "venue": ""
+   }
+  ],
+  "text": "孩子過敏不是鼻子的問題 為什麼總是反覆發作？ 兒童健康",
   "kid_required": true
  },
  {
@@ -3096,28 +3208,6 @@
  },
  {
   "source": "ACCUPASS",
-  "uid": "ACCUPASS:2612170710571617186250",
-  "title": "孩子拖拉專注力不集中怎麼辦",
-  "url": "https://www.accupass.com/event/2612170710571617186250",
-  "org": "",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-12-22",
-    "end": "2026-12-22",
-    "city": "臺北市",
-    "venue": ""
-   }
-  ],
-  "text": "孩子拖拉專注力不集中怎麼辦 孩子互動",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
   "uid": "ACCUPASS:2611200708502662688010",
   "title": "閱讀好食光|12月親子繪本故事時間",
   "url": "https://www.accupass.com/event/2611200708502662688010",
@@ -3136,31 +3226,6 @@
    }
   ],
   "text": "閱讀好食光｜12月親子繪本故事時間 繪本故事屋",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
-  "uid": "ACCUPASS:2612081610315390536700",
-  "title": "國高中生家長親子溝通課",
-  "url": "https://www.accupass.com/event/2612081610315390536700",
-  "org": "",
-  "gov": false,
-  "price": null,
-  "age": [
-   15,
-   18
-  ],
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2027-01-23",
-    "end": "2027-02-13",
-    "city": "臺北市",
-    "venue": ""
-   }
-  ],
-  "text": "國高中生家長親子溝通課 親子溝通",
   "kid_required": true
  },
  {
@@ -3187,28 +3252,6 @@
  },
  {
   "source": "ACCUPASS",
-  "uid": "ACCUPASS:2612110531221345581314",
-  "title": "LUCKY+1 Market|來去嘉義草地市集 ⋆⊹ ──",
-  "url": "https://www.accupass.com/event/2612110531221345581314",
-  "org": "",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2027-01-24",
-    "end": "2027-01-24",
-    "city": "嘉義市",
-    "venue": ""
-   }
-  ],
-  "text": "LUCKY+1 Market｜來去嘉義草地市集 ⋆⊹ ── 藝術市集",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
   "uid": "ACCUPASS:2611301612261104508701",
   "title": "第六屆 狂歡饗宴.綜合交流市集",
   "url": "https://www.accupass.com/event/2611301612261104508701",
@@ -3227,6 +3270,28 @@
    }
   ],
   "text": "第六屆 狂歡饗宴.綜合交流市集 交流",
+  "kid_required": true
+ },
+ {
+  "source": "ACCUPASS",
+  "uid": "ACCUPASS:2612110531221345581314",
+  "title": "LUCKY+1 Market|來去嘉義草地市集 ⋆⊹ ──",
+  "url": "https://www.accupass.com/event/2612110531221345581314",
+  "org": "",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-01-24",
+    "end": "2027-01-24",
+    "city": "嘉義市",
+    "venue": ""
+   }
+  ],
+  "text": "LUCKY+1 Market｜來去嘉義草地市集 ⋆⊹ ── 藝術市集",
   "kid_required": true
  },
  {
@@ -3275,28 +3340,6 @@
  },
  {
   "source": "ACCUPASS",
-  "uid": "ACCUPASS:2612090659044559037800",
-  "title": "◟◟ 2026 年度三小市集感謝祭 田蜜Trip ◞◞",
-  "url": "https://www.accupass.com/event/2612090659044559037800",
-  "org": "",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-12-26",
-    "end": "2026-12-27",
-    "city": "雲林縣",
-    "venue": ""
-   }
-  ],
-  "text": "◟◟ 2026 年度三小市集感謝祭 田蜜Trip ◞◞",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
   "uid": "ACCUPASS:2611261117112031138997",
   "title": "✹ 好好過聖誕|2026 冬日老屋市集|A Sogood Xmas|打狗好好橋 ☃︎  ̊ ༘ ⋆。",
   "url": "https://www.accupass.com/event/2611261117112031138997",
@@ -3315,28 +3358,6 @@
    }
   ],
   "text": "✹ 好好過聖誕｜2026 冬日老屋市集｜A Sogood Xmas｜打狗好好橋 ☃︎ ˚ ༘ ⋆｡ 老屋",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
-  "uid": "ACCUPASS:2612020302422139896917",
-  "title": "離線市集 Offline Market // 承德路二段1巷29號2樓(捷運中山站 5 號出口旁)",
-  "url": "https://www.accupass.com/event/2612020302422139896917",
-  "org": "",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-12-19",
-    "end": "2026-12-27",
-    "city": "臺北市",
-    "venue": ""
-   }
-  ],
-  "text": "離線市集 Offline Market // 承德路二段1巷29號2樓(捷運中山站 5 號出口旁) 室內",
   "kid_required": true
  },
  {
