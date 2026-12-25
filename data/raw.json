@@ -188,7 +188,7 @@
   "reg_end": null,
   "sessions": [
    {
-    "start": "2026-12-25",
+    "start": "2026-12-26",
     "end": "2028-12-31",
     "city": "臺中市",
     "venue": "人類文化廳二樓"
@@ -210,7 +210,7 @@
   "reg_end": null,
   "sessions": [
    {
-    "start": "2026-12-26",
+    "start": "2026-12-27",
     "end": "2029-12-30",
     "city": "臺南市",
     "venue": "藍晒圖文創園區"
@@ -298,7 +298,7 @@
   "reg_end": null,
   "sessions": [
    {
-    "start": "2026-12-25",
+    "start": "2026-12-26",
     "end": "2028-12-31",
     "city": "臺中市",
     "venue": "人類文化廳二樓"
@@ -838,7 +838,7 @@
     "venue": "花蓮市 東大門廣場"
    }
   ],
-  "text": "2026-2027 花蓮太平洋觀光節跨年演唱會 2026年的最後一夜，就來花蓮迎接嶄新的一年！「2026-2027花蓮太平洋觀光節跨年演唱會」將於12月31日晚間8點在花蓮市東大門廣場盛大登場！今年以「跨世代金曲、多元曲風碰撞、在地原創能量」為主軸，集結11組人氣歌手與樂團，從經典華語金曲、獨立搖滾到潮流嘻哈與原住民族音樂，帶來精彩的跨年音樂盛會。",
+  "text": "2026-2027 花蓮太平洋觀光節跨年演唱會 2026年的最後一夜，就來花蓮迎接嶄新的一年！「2026-2027花蓮太平洋觀光節跨年演唱會」將於12月31日晚間7點在花蓮市東大門廣場盛大登場！今年以「跨世代金曲、多元曲風碰撞、在地原創能量」為主軸，集結11組人氣歌手與樂團，從經典華語金曲、獨立搖滾到潮流嘻哈與原住民族音樂，帶來精彩的跨年音樂盛會。",
   "kid_required": true
  },
  {
@@ -1899,28 +1899,6 @@
  },
  {
   "source": "科教館",
-  "uid": "科教館:0000008191",
-  "title": "五力全開,師大理學院大師科學探索營",
-  "url": "https://estore.ntsec.gov.tw/classDetail.aspx?CLASS_NUM=0000008191",
-  "org": "國立臺灣科學教育館",
-  "gov": true,
-  "price": 7500,
-  "age": null,
-  "reg_start": "2026-12-11",
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2027-01-21",
-    "end": "2027-01-23",
-    "city": "臺北市",
-    "venue": "國立臺灣科學教育館"
-   }
-  ],
-  "text": "五力全開，師大理學院大師科學探索營\n僅供參考,實際內容將以開課後為主,且主辦單位保有修改或刪除之權利。",
-  "kid_required": false
- },
- {
-  "source": "科教館",
   "uid": "科教館:0000008197",
   "title": "機率遊戲科學一日營",
   "url": "https://estore.ntsec.gov.tw/classDetail.aspx?CLASS_NUM=0000008197",
@@ -1942,6 +1920,28 @@
    }
   ],
   "text": "機率遊戲科學一日營\n之權利。",
+  "kid_required": false
+ },
+ {
+  "source": "科教館",
+  "uid": "科教館:0000008191",
+  "title": "五力全開,師大理學院大師科學探索營",
+  "url": "https://estore.ntsec.gov.tw/classDetail.aspx?CLASS_NUM=0000008191",
+  "org": "國立臺灣科學教育館",
+  "gov": true,
+  "price": 7500,
+  "age": null,
+  "reg_start": "2026-12-11",
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-01-21",
+    "end": "2027-01-23",
+    "city": "臺北市",
+    "venue": "國立臺灣科學教育館"
+   }
+  ],
+  "text": "五力全開，師大理學院大師科學探索營\n僅供參考,實際內容將以開課後為主,且主辦單位保有修改或刪除之權利。",
   "kid_required": false
  },
  {
@@ -2525,6 +2525,28 @@
  },
  {
   "source": "ACCUPASS",
+  "uid": "ACCUPASS:2612150659171648548438",
+  "title": "【臺中場】1/17 從零用錢到夢想:《親子金錢探險日》",
+  "url": "https://www.accupass.com/event/2612150659171648548438",
+  "org": "",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-01-17",
+    "end": "2027-01-17",
+    "city": "臺中市",
+    "venue": ""
+   }
+  ],
+  "text": "【台中場】1/17 從零用錢到夢想：《親子金錢探險日》 兒童財商",
+  "kid_required": true
+ },
+ {
+  "source": "ACCUPASS",
   "uid": "ACCUPASS:2612150514072274615880",
   "title": "【臺北場】1/16 從零用錢到夢想:《親子金錢探險日》",
   "url": "https://www.accupass.com/event/2612150514072274615880",
@@ -2565,28 +2587,6 @@
    }
   ],
   "text": "【高雄場】2/20 從零用錢到夢想：《親子金錢探險日》 兒童財商",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
-  "uid": "ACCUPASS:2612150659171648548438",
-  "title": "【臺中場】1/17 從零用錢到夢想:《親子金錢探險日》",
-  "url": "https://www.accupass.com/event/2612150659171648548438",
-  "org": "",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2027-01-17",
-    "end": "2027-01-17",
-    "city": "臺中市",
-    "venue": ""
-   }
-  ],
-  "text": "【台中場】1/17 從零用錢到夢想：《親子金錢探險日》 兒童財商",
   "kid_required": true
  },
  {
@@ -3056,31 +3056,6 @@
  },
  {
   "source": "ACCUPASS",
-  "uid": "ACCUPASS:2611181531245762623090",
-  "title": "【2027冬季藝術兒童營】兔比的奇幻旅程|中西音樂體驗x戲劇課程x手作DIY",
-  "url": "https://www.accupass.com/event/2611181531245762623090",
-  "org": "",
-  "gov": false,
-  "price": null,
-  "age": [
-   6,
-   12
-  ],
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2027-01-21",
-    "end": "2027-01-22",
-    "city": "臺北市",
-    "venue": ""
-   }
-  ],
-  "text": "【2027冬季藝術兒童營】兔比的奇幻旅程｜中西音樂體驗x戲劇課程x手作DIY 國小",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
   "uid": "ACCUPASS:2606290515531549583066",
   "title": "兒童成長管理免費講座:身高、過敏、專注力一次看懂",
   "url": "https://www.accupass.com/event/2606290515531549583066",
@@ -3257,6 +3232,28 @@
  },
  {
   "source": "ACCUPASS",
+  "uid": "ACCUPASS:2612230826541464154785",
+  "title": "蛋&番茄 繪本、ZINE迷你市集 主題工作坊--【回憶zine的工作坊】",
+  "url": "https://www.accupass.com/event/2612230826541464154785",
+  "org": "",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-01-24",
+    "end": "2027-01-24",
+    "city": "臺北市",
+    "venue": ""
+   }
+  ],
+  "text": "蛋&番茄 繪本、ZINE迷你市集 主題工作坊--【回憶zine的工作坊】 zine",
+  "kid_required": true
+ },
+ {
+  "source": "ACCUPASS",
   "uid": "ACCUPASS:2611280548081132447043",
   "title": "稻埕食光漫步小市集-12月冬日市集",
   "url": "https://www.accupass.com/event/2611280548081132447043",
@@ -3323,28 +3320,6 @@
  },
  {
   "source": "ACCUPASS",
-  "uid": "ACCUPASS:2612230826541464154785",
-  "title": "蛋&番茄 繪本、ZINE迷你市集 主題工作坊--【回憶zine的工作坊】",
-  "url": "https://www.accupass.com/event/2612230826541464154785",
-  "org": "",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2027-01-24",
-    "end": "2027-01-24",
-    "city": "臺北市",
-    "venue": ""
-   }
-  ],
-  "text": "蛋&番茄 繪本、ZINE迷你市集 主題工作坊--【回憶zine的工作坊】 zine",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
   "uid": "ACCUPASS:2612160559251763001820",
   "title": "2027年稻埕漫步小市集 1月 稻埕北新年貨市集",
   "url": "https://www.accupass.com/event/2612160559251763001820",
@@ -3363,6 +3338,50 @@
    }
   ],
   "text": "2027年稻埕漫步小市集 1月 稻埕北新年貨市集 年貨大街",
+  "kid_required": true
+ },
+ {
+  "source": "ACCUPASS",
+  "uid": "ACCUPASS:2612230802251115589129",
+  "title": "蛋&番茄 繪本、ZINE迷你市集 主題工作坊--【Self in Clay 黏土肖像坊-和小時候的你相遇】",
+  "url": "https://www.accupass.com/event/2612230802251115589129",
+  "org": "",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-01-24",
+    "end": "2027-01-24",
+    "city": "臺北市",
+    "venue": ""
+   }
+  ],
+  "text": "蛋&番茄 繪本、ZINE迷你市集 主題工作坊--【Self in Clay 黏土肖像坊-和小時候的你相遇】 zine",
+  "kid_required": true
+ },
+ {
+  "source": "ACCUPASS",
+  "uid": "ACCUPASS:2612230840171667475840",
+  "title": "蛋&番茄 繪本、ZINE迷你市集 主題工作坊--【做顏料,再畫畫】",
+  "url": "https://www.accupass.com/event/2612230840171667475840",
+  "org": "",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-01-23",
+    "end": "2027-01-23",
+    "city": "臺北市",
+    "venue": ""
+   }
+  ],
+  "text": "蛋&番茄 繪本、ZINE迷你市集 主題工作坊--【做顏料，再畫畫】 奧馬顏料",
   "kid_required": true
  },
  {
@@ -3407,28 +3426,6 @@
    }
   ],
   "text": "離線市集 Offline Market // 承德路二段1巷29號2樓(捷運中山站 5 號出口旁) 室內",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
-  "uid": "ACCUPASS:2611261117112031138997",
-  "title": "✹ 好好過聖誕|2026 冬日老屋市集|A Sogood Xmas|打狗好好橋 ☃︎  ̊ ༘ ⋆。",
-  "url": "https://www.accupass.com/event/2611261117112031138997",
-  "org": "",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-12-24",
-    "end": "2026-12-27",
-    "city": "高雄市",
-    "venue": ""
-   }
-  ],
-  "text": "✹ 好好過聖誕｜2026 冬日老屋市集｜A Sogood Xmas｜打狗好好橋 ☃︎ ˚ ༘ ⋆｡ 老屋",
   "kid_required": true
  },
  {
@@ -3587,28 +3584,6 @@
  },
  {
   "source": "ACCUPASS",
-  "uid": "ACCUPASS:2610020808155120683930",
-  "title": "🌴【高雄戶外體驗】微風景攝影散步任務|邊走邊拍邊聊 × 認識不同「E / I」異性",
-  "url": "https://www.accupass.com/event/2610020808155120683930",
-  "org": "",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-12-26",
-    "end": "2026-12-27",
-    "city": "高雄市",
-    "venue": ""
-   }
-  ],
-  "text": "🌴【高雄戶外體驗】微風景攝影散步任務｜邊走邊拍邊聊 × 認識不同「E / I」異性 學習",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
   "uid": "ACCUPASS:2608090219138284476890",
   "title": "🌴【臺中戶外體驗】微風景攝影散步任務|邊走邊拍邊聊 × 認識不同「E / I」異性",
   "url": "https://www.accupass.com/event/2608090219138284476890",
@@ -3649,6 +3624,28 @@
    }
   ],
   "text": "🌴【台南戶外體驗】微風景攝影散步任務｜邊走邊拍邊聊 × 認識不同「E / I」異性 學習",
+  "kid_required": true
+ },
+ {
+  "source": "ACCUPASS",
+  "uid": "ACCUPASS:2610020808155120683930",
+  "title": "🌴【高雄戶外體驗】微風景攝影散步任務|邊走邊拍邊聊 × 認識不同「E / I」異性",
+  "url": "https://www.accupass.com/event/2610020808155120683930",
+  "org": "",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2026-12-26",
+    "end": "2026-12-27",
+    "city": "高雄市",
+    "venue": ""
+   }
+  ],
+  "text": "🌴【高雄戶外體驗】微風景攝影散步任務｜邊走邊拍邊聊 × 認識不同「E / I」異性 學習",
   "kid_required": true
  },
  {
@@ -3803,28 +3800,6 @@
    }
   ],
   "text": "2027台中兒童冬令營｜日文遊戲×日本文化藝術｜飯糰滾呀滾，滾進日本童話！ 冬令營",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
-  "uid": "ACCUPASS:2610291205223005077150",
-  "title": "出發!Bento All Right!臺鐵便當體驗店 繪本列車",
-  "url": "https://www.accupass.com/event/2610291205223005077150",
-  "org": "",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-10-30",
-    "end": "2027-01-31",
-    "city": "高雄市",
-    "venue": ""
-   }
-  ],
-  "text": "出發！Bento All Right！台鐵便當體驗店 繪本列車 鳳山",
   "kid_required": true
  },
  {
