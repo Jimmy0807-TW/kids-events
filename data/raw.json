@@ -1,6 +1,62 @@
 [
  {
   "source": "文化部",
+  "uid": "文化部:6aa2e5b526b324165c32e3be",
+  "title": "音樂的繪本動物樂團【聖誕音狐響叮噹】",
+  "url": "https://www.opentix.life/program/2094994026796392449",
+  "org": "OPENTIX兩廳院文化生活",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2026-12-27",
+    "end": "2026-12-27",
+    "city": "新北市",
+    "venue": "新北市藝文中心演藝廳"
+   },
+   {
+    "start": "2026-12-27",
+    "end": "2026-12-27",
+    "city": "新北市",
+    "venue": "新北市藝文中心演藝廳"
+   }
+  ],
+  "text": "音樂的繪本動物樂團【聖誕音狐響叮噹】",
+  "kid_required": false
+ },
+ {
+  "source": "文化部",
+  "uid": "文化部:69e65c2e26b3242a48a9e580",
+  "title": "白雪的奇幻邀請函",
+  "url": "https://www.opentix.life/program/2042154718167330817",
+  "org": "OPENTIX兩廳院文化生活",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2026-12-27",
+    "end": "2026-12-27",
+    "city": "臺北市",
+    "venue": "水源劇場"
+   },
+   {
+    "start": "2026-12-27",
+    "end": "2026-12-27",
+    "city": "臺北市",
+    "venue": "水源劇場"
+   }
+  ],
+  "text": "白雪的奇幻邀請函",
+  "kid_required": false
+ },
+ {
+  "source": "文化部",
   "uid": "文化部:6acf2331eb4399d01039b21c",
   "title": "草圖—林明弘特展",
   "url": "https://www.miaobeiac.org/mod/course/index.php?REQUEST_ID=SAJTHC1UVXxKWXA2XS9BWQ1TBUo",
@@ -111,6 +167,243 @@
  },
  {
   "source": "文化部",
+  "uid": "文化部:6afb38c726b3245efc7537ed",
+  "title": "2027寶寶互動劇場:《聲音長出來了》",
+  "url": "https://www.opentix.life/program/2117856354799542273",
+  "org": "OPENTIX兩廳院文化生活",
+  "gov": false,
+  "price": null,
+  "age": [
+   0,
+   3
+  ],
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-01-01",
+    "end": "2027-01-01",
+    "city": "屏東縣",
+    "venue": "屏東演藝廳音樂廳"
+   },
+   {
+    "start": "2027-01-01",
+    "end": "2027-01-01",
+    "city": "屏東縣",
+    "venue": "屏東演藝廳音樂廳"
+   }
+  ],
+  "text": "2027寶寶互動劇場：《聲音長出來了》",
+  "kid_required": false
+ },
+ {
+  "source": "文化部",
+  "uid": "文化部:6a76106e26b32427d0604384",
+  "title": "米特動物樂園《Do Re Mi 喜咧兜?》",
+  "url": "https://www.opentix.life/program/2083124898860347393",
+  "org": "OPENTIX兩廳院文化生活",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2026-12-27",
+    "end": "2026-12-27",
+    "city": "宜蘭縣",
+    "venue": "宜蘭演藝廳"
+   },
+   {
+    "start": "2026-12-27",
+    "end": "2026-12-27",
+    "city": "宜蘭縣",
+    "venue": "宜蘭演藝廳"
+   },
+   {
+    "start": "2027-01-08",
+    "end": "2027-01-08",
+    "city": "臺北市",
+    "venue": "臺北表演藝術中心 球劇場"
+   },
+   {
+    "start": "2027-01-09",
+    "end": "2027-01-09",
+    "city": "臺北市",
+    "venue": "臺北表演藝術中心 球劇場"
+   },
+   {
+    "start": "2027-01-09",
+    "end": "2027-01-09",
+    "city": "臺北市",
+    "venue": "臺北表演藝術中心 球劇場"
+   },
+   {
+    "start": "2027-01-09",
+    "end": "2027-01-09",
+    "city": "臺北市",
+    "venue": "臺北表演藝術中心 球劇場"
+   },
+   {
+    "start": "2027-01-10",
+    "end": "2027-01-10",
+    "city": "臺北市",
+    "venue": "臺北表演藝術中心 球劇場"
+   },
+   {
+    "start": "2027-01-10",
+    "end": "2027-01-10",
+    "city": "臺北市",
+    "venue": "臺北表演藝術中心 球劇場"
+   }
+  ],
+  "text": "米特動物樂園《Do Re Mi 喜咧兜？》",
+  "kid_required": false
+ },
+ {
+  "source": "文化部",
+  "uid": "文化部:6b16e67d26b3245efc753923",
+  "title": "新竹SOGO喜劇節-大型兒童魔術劇《怪盜神偷》",
+  "url": "https://www.opentix.life/program/2129817192099614720",
+  "org": "OPENTIX兩廳院文化生活",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-01-16",
+    "end": "2027-01-16",
+    "city": "新竹市",
+    "venue": "遠東SOGO百貨新竹店演藝廳B廳"
+   }
+  ],
+  "text": "新竹SOGO喜劇節-大型兒童魔術劇《怪盜神偷》",
+  "kid_required": false
+ },
+ {
+  "source": "文化部",
+  "uid": "文化部:6af4a17c26b3245efc7537c2",
+  "title": "給孩子們的室內樂——木韻悠揚",
+  "url": "https://www.opentix.life/program/2118628850600804353",
+  "org": "OPENTIX兩廳院文化生活",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-01-09",
+    "end": "2027-01-09",
+    "city": "臺中市",
+    "venue": "臺中國家歌劇院小劇場"
+   },
+   {
+    "start": "2027-01-09",
+    "end": "2027-01-09",
+    "city": "臺中市",
+    "venue": "臺中國家歌劇院小劇場"
+   },
+   {
+    "start": "2027-01-16",
+    "end": "2027-01-16",
+    "city": "臺北市",
+    "venue": "臺北生技園區多功能廳"
+   }
+  ],
+  "text": "給孩子們的室內樂——木韻悠揚",
+  "kid_required": false
+ },
+ {
+  "source": "文化部",
+  "uid": "文化部:6a9afcbf26b324165c32e368",
+  "title": "米特動物樂園 X 動物警探達克比《達克比出任務:樂園怪蛋事件》",
+  "url": "https://www.opentix.life/program/2092172422094131201",
+  "org": "OPENTIX兩廳院文化生活",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-01-16",
+    "end": "2027-01-16",
+    "city": "臺北市",
+    "venue": "臺北市政大樓親子劇場"
+   },
+   {
+    "start": "2027-01-16",
+    "end": "2027-01-16",
+    "city": "臺北市",
+    "venue": "臺北市政大樓親子劇場"
+   },
+   {
+    "start": "2027-01-16",
+    "end": "2027-01-16",
+    "city": "臺北市",
+    "venue": "臺北市政大樓親子劇場"
+   },
+   {
+    "start": "2027-01-17",
+    "end": "2027-01-17",
+    "city": "臺北市",
+    "venue": "臺北市政大樓親子劇場"
+   },
+   {
+    "start": "2027-01-17",
+    "end": "2027-01-17",
+    "city": "臺北市",
+    "venue": "臺北市政大樓親子劇場"
+   }
+  ],
+  "text": "米特動物樂園 X 動物警探達克比《達克比出任務：樂園怪蛋事件》",
+  "kid_required": false
+ },
+ {
+  "source": "文化部",
+  "uid": "文化部:6a9ef13226b324165c32e382",
+  "title": "極致藝術《海象莫雷的漂流日誌》親子音樂劇",
+  "url": "https://www.opentix.life/program/2087017782302437377",
+  "org": "OPENTIX兩廳院文化生活",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-01-16",
+    "end": "2027-01-16",
+    "city": "臺中市",
+    "venue": "臺中市中山堂"
+   },
+   {
+    "start": "2027-01-16",
+    "end": "2027-01-16",
+    "city": "臺中市",
+    "venue": "臺中市中山堂"
+   },
+   {
+    "start": "2027-01-17",
+    "end": "2027-01-17",
+    "city": "臺中市",
+    "venue": "臺中市中山堂"
+   },
+   {
+    "start": "2027-01-17",
+    "end": "2027-01-17",
+    "city": "臺中市",
+    "venue": "臺中市中山堂"
+   }
+  ],
+  "text": "極致藝術《海象莫雷的漂流日誌》親子音樂劇",
+  "kid_required": false
+ },
+ {
+  "source": "文化部",
   "uid": "文化部:6b0fda1626b3245efc7538e7",
   "title": "傻豆騎士系列-「遙遠的美好時光」",
   "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IZW53R",
@@ -129,6 +422,106 @@
    }
   ],
   "text": "傻豆騎士系列-「遙遠的美好時光」 900、800、650、300",
+  "kid_required": false
+ },
+ {
+  "source": "文化部",
+  "uid": "文化部:6b007ecd26b3245efc75385d",
+  "title": "《聲之響宴:宮崎駿動畫音樂會》",
+  "url": "https://www.opentix.life/program/2120050459817664513",
+  "org": "OPENTIX兩廳院文化生活",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-01-30",
+    "end": "2027-01-30",
+    "city": "臺北市",
+    "venue": "臺北市政大樓親子劇場"
+   }
+  ],
+  "text": "《聲之響宴:宮崎駿動畫音樂會》",
+  "kid_required": false
+ },
+ {
+  "source": "文化部",
+  "uid": "文化部:6b007ecd26b3245efc75385e",
+  "title": "《聲動漫:ACG音樂祭》",
+  "url": "https://www.opentix.life/program/2120346747393937409",
+  "org": "OPENTIX兩廳院文化生活",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-01-30",
+    "end": "2027-01-30",
+    "city": "臺北市",
+    "venue": "臺北市政大樓親子劇場"
+   }
+  ],
+  "text": "《聲動漫:ACG音樂祭》",
+  "kid_required": false
+ },
+ {
+  "source": "文化部",
+  "uid": "文化部:6b0dadd026b3245efc7538d2",
+  "title": "第53屆Yamaha 兒童創作曲全國發表會",
+  "url": "https://www.opentix.life/program/2124097829039013889",
+  "org": "OPENTIX兩廳院文化生活",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-01-30",
+    "end": "2027-01-30",
+    "city": "臺北市",
+    "venue": "臺北生技園區多功能廳"
+   }
+  ],
+  "text": "第53屆Yamaha 兒童創作曲全國發表會",
+  "kid_required": false
+ },
+ {
+  "source": "文化部",
+  "uid": "文化部:6b0dadd026b3245efc7538d1",
+  "title": "小羊圍爐|2027臺灣戲曲中心年節活動",
+  "url": "https://www.opentix.life/program/2121084985763876864",
+  "org": "OPENTIX兩廳院文化生活",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-01-30",
+    "end": "2027-01-30",
+    "city": "臺北市",
+    "venue": "臺灣戲曲中心臺灣音樂館B1視聽室"
+   },
+   {
+    "start": "2027-01-30",
+    "end": "2027-01-30",
+    "city": "臺北市",
+    "venue": "臺灣戲曲中心臺灣音樂館B1視聽室"
+   },
+   {
+    "start": "2027-01-31",
+    "end": "2027-01-31",
+    "city": "臺北市",
+    "venue": "臺灣戲曲中心臺灣音樂館B1視聽室"
+   }
+  ],
+  "text": "小羊圍爐｜2027臺灣戲曲中心年節活動",
   "kid_required": false
  },
  {
@@ -155,6 +548,92 @@
  },
  {
   "source": "文化部",
+  "uid": "文化部:6aecb87726b3245efc753795",
+  "title": "《小小音樂大師課》孩子們的冬季交響樂・高雄",
+  "url": "https://www.opentix.life/program/2116064054735835137",
+  "org": "OPENTIX兩廳院文化生活",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-01-30",
+    "end": "2027-01-30",
+    "city": "高雄市",
+    "venue": "衛武營國家藝術文化中心1184排練室3"
+   },
+   {
+    "start": "2027-01-30",
+    "end": "2027-01-30",
+    "city": "高雄市",
+    "venue": "衛武營國家藝術文化中心1184排練室3"
+   },
+   {
+    "start": "2027-01-30",
+    "end": "2027-01-30",
+    "city": "高雄市",
+    "venue": "衛武營國家藝術文化中心1184排練室3"
+   },
+   {
+    "start": "2027-01-30",
+    "end": "2027-01-30",
+    "city": "高雄市",
+    "venue": "衛武營國家藝術文化中心1184排練室3"
+   },
+   {
+    "start": "2027-02-13",
+    "end": "2027-02-13",
+    "city": "高雄市",
+    "venue": "衛武營國家藝術文化中心1184排練室3"
+   },
+   {
+    "start": "2027-02-13",
+    "end": "2027-02-13",
+    "city": "高雄市",
+    "venue": "衛武營國家藝術文化中心1184排練室3"
+   },
+   {
+    "start": "2027-02-13",
+    "end": "2027-02-13",
+    "city": "高雄市",
+    "venue": "衛武營國家藝術文化中心1184排練室3"
+   },
+   {
+    "start": "2027-02-13",
+    "end": "2027-02-13",
+    "city": "高雄市",
+    "venue": "衛武營國家藝術文化中心1184排練室3"
+   }
+  ],
+  "text": "《小小音樂大師課》孩子們的冬季交響樂・高雄",
+  "kid_required": false
+ },
+ {
+  "source": "文化部",
+  "uid": "文化部:6ada44bd26b3245efc753710",
+  "title": "2027聽孩子在唱歌  米可吉他親子音樂會",
+  "url": "https://www.opentix.life/program/2107720856465080321",
+  "org": "OPENTIX兩廳院文化生活",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-02-13",
+    "end": "2027-02-13",
+    "city": "臺中市",
+    "venue": "臺中國家歌劇院中劇院"
+   }
+  ],
+  "text": "2027聽孩子在唱歌 米可吉他親子音樂會",
+  "kid_required": false
+ },
+ {
+  "source": "文化部",
   "uid": "文化部:6b2359e6647a7a6fb5be854f",
   "title": "無界繁生 王婕林&賴冠仲聯展",
   "url": "https://www.facebook.com/share/1EH5bm2beH/",
@@ -177,6 +656,504 @@
  },
  {
   "source": "文化部",
+  "uid": "文化部:6b0867d326b3245efc7538a8",
+  "title": "成長文教基金會附設鞋子兒童實驗劇團《老鼠娶親》",
+  "url": "https://www.opentix.life/program/2125501494958161921",
+  "org": "OPENTIX兩廳院文化生活",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-02-19",
+    "end": "2027-02-19",
+    "city": "臺北市",
+    "venue": "文山劇場"
+   },
+   {
+    "start": "2027-02-20",
+    "end": "2027-02-20",
+    "city": "臺北市",
+    "venue": "文山劇場"
+   },
+   {
+    "start": "2027-02-21",
+    "end": "2027-02-21",
+    "city": "臺北市",
+    "venue": "文山劇場"
+   }
+  ],
+  "text": "成長文教基金會附設鞋子兒童實驗劇團《老鼠娶親》",
+  "kid_required": false
+ },
+ {
+  "source": "文化部",
+  "uid": "文化部:6aecb87726b3245efc753793",
+  "title": "《小小音樂大師課》孩子們的冬季交響樂・臺北",
+  "url": "https://www.opentix.life/program/2115611996166938625",
+  "org": "OPENTIX兩廳院文化生活",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-01-23",
+    "end": "2027-01-23",
+    "city": "臺北市",
+    "venue": "1980室內樂集"
+   },
+   {
+    "start": "2027-01-23",
+    "end": "2027-01-23",
+    "city": "臺北市",
+    "venue": "1980室內樂集"
+   },
+   {
+    "start": "2027-01-23",
+    "end": "2027-01-23",
+    "city": "臺北市",
+    "venue": "1980室內樂集"
+   },
+   {
+    "start": "2027-01-23",
+    "end": "2027-01-23",
+    "city": "臺北市",
+    "venue": "1980室內樂集"
+   },
+   {
+    "start": "2027-01-24",
+    "end": "2027-01-24",
+    "city": "臺北市",
+    "venue": "1980室內樂集"
+   },
+   {
+    "start": "2027-01-24",
+    "end": "2027-01-24",
+    "city": "臺北市",
+    "venue": "1980室內樂集"
+   },
+   {
+    "start": "2027-01-24",
+    "end": "2027-01-24",
+    "city": "臺北市",
+    "venue": "1980室內樂集"
+   },
+   {
+    "start": "2027-01-24",
+    "end": "2027-01-24",
+    "city": "臺北市",
+    "venue": "1980室內樂集"
+   },
+   {
+    "start": "2027-02-20",
+    "end": "2027-02-20",
+    "city": "臺北市",
+    "venue": "1980室內樂集"
+   },
+   {
+    "start": "2027-02-20",
+    "end": "2027-02-20",
+    "city": "臺北市",
+    "venue": "1980室內樂集"
+   },
+   {
+    "start": "2027-02-20",
+    "end": "2027-02-20",
+    "city": "臺北市",
+    "venue": "1980室內樂集"
+   },
+   {
+    "start": "2027-02-20",
+    "end": "2027-02-20",
+    "city": "臺北市",
+    "venue": "1980室內樂集"
+   },
+   {
+    "start": "2027-02-21",
+    "end": "2027-02-21",
+    "city": "臺北市",
+    "venue": "1980室內樂集"
+   },
+   {
+    "start": "2027-02-21",
+    "end": "2027-02-21",
+    "city": "臺北市",
+    "venue": "1980室內樂集"
+   },
+   {
+    "start": "2027-02-21",
+    "end": "2027-02-21",
+    "city": "臺北市",
+    "venue": "1980室內樂集"
+   },
+   {
+    "start": "2027-02-21",
+    "end": "2027-02-21",
+    "city": "臺北市",
+    "venue": "1980室內樂集"
+   }
+  ],
+  "text": "《小小音樂大師課》孩子們的冬季交響樂・臺北",
+  "kid_required": false
+ },
+ {
+  "source": "文化部",
+  "uid": "文化部:6aecb87726b3245efc753794",
+  "title": "《小小音樂大師課》孩子們的冬季交響樂・臺中",
+  "url": "https://www.opentix.life/program/2115710740029333504",
+  "org": "OPENTIX兩廳院文化生活",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2026-12-27",
+    "end": "2026-12-27",
+    "city": "臺中市",
+    "venue": "臺中國家歌劇院排練室3"
+   },
+   {
+    "start": "2026-12-27",
+    "end": "2026-12-27",
+    "city": "臺中市",
+    "venue": "臺中國家歌劇院排練室3"
+   },
+   {
+    "start": "2026-12-27",
+    "end": "2026-12-27",
+    "city": "臺中市",
+    "venue": "臺中國家歌劇院排練室3"
+   },
+   {
+    "start": "2026-12-27",
+    "end": "2026-12-27",
+    "city": "臺中市",
+    "venue": "臺中國家歌劇院排練室3"
+   },
+   {
+    "start": "2027-01-23",
+    "end": "2027-01-23",
+    "city": "臺中市",
+    "venue": "臺中國家歌劇院排練室1"
+   },
+   {
+    "start": "2027-01-23",
+    "end": "2027-01-23",
+    "city": "臺中市",
+    "venue": "臺中國家歌劇院排練室1"
+   },
+   {
+    "start": "2027-01-23",
+    "end": "2027-01-23",
+    "city": "臺中市",
+    "venue": "臺中國家歌劇院排練室1"
+   },
+   {
+    "start": "2027-01-23",
+    "end": "2027-01-23",
+    "city": "臺中市",
+    "venue": "臺中國家歌劇院排練室1"
+   },
+   {
+    "start": "2027-01-24",
+    "end": "2027-01-24",
+    "city": "臺中市",
+    "venue": "臺中國家歌劇院排練室1"
+   },
+   {
+    "start": "2027-01-24",
+    "end": "2027-01-24",
+    "city": "臺中市",
+    "venue": "臺中國家歌劇院排練室1"
+   },
+   {
+    "start": "2027-01-24",
+    "end": "2027-01-24",
+    "city": "臺中市",
+    "venue": "臺中國家歌劇院排練室1"
+   },
+   {
+    "start": "2027-01-24",
+    "end": "2027-01-24",
+    "city": "臺中市",
+    "venue": "臺中國家歌劇院排練室1"
+   },
+   {
+    "start": "2027-02-20",
+    "end": "2027-02-20",
+    "city": "臺中市",
+    "venue": "臺中國家歌劇院排練室3"
+   },
+   {
+    "start": "2027-02-20",
+    "end": "2027-02-20",
+    "city": "臺中市",
+    "venue": "臺中國家歌劇院排練室3"
+   },
+   {
+    "start": "2027-02-20",
+    "end": "2027-02-20",
+    "city": "臺中市",
+    "venue": "臺中國家歌劇院排練室3"
+   },
+   {
+    "start": "2027-02-20",
+    "end": "2027-02-20",
+    "city": "臺中市",
+    "venue": "臺中國家歌劇院排練室3"
+   },
+   {
+    "start": "2027-02-21",
+    "end": "2027-02-21",
+    "city": "臺中市",
+    "venue": "臺中國家歌劇院排練室3"
+   },
+   {
+    "start": "2027-02-21",
+    "end": "2027-02-21",
+    "city": "臺中市",
+    "venue": "臺中國家歌劇院排練室3"
+   },
+   {
+    "start": "2027-02-21",
+    "end": "2027-02-21",
+    "city": "臺中市",
+    "venue": "臺中國家歌劇院排練室3"
+   },
+   {
+    "start": "2027-02-21",
+    "end": "2027-02-21",
+    "city": "臺中市",
+    "venue": "臺中國家歌劇院排練室3"
+   }
+  ],
+  "text": "《小小音樂大師課》孩子們的冬季交響樂・臺中",
+  "kid_required": false
+ },
+ {
+  "source": "文化部",
+  "uid": "文化部:6b2d4ff626b3246558cc51d5",
+  "title": "移動故事屋《故事歷險記》沉浸式互動體感親子劇場─演員演出場",
+  "url": "https://www.opentix.life/program/2133042702819745792",
+  "org": "OPENTIX兩廳院文化生活",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-02-20",
+    "end": "2027-02-20",
+    "city": "臺北市",
+    "venue": "D.D.Box 劇場(Date Day Box)"
+   },
+   {
+    "start": "2027-02-20",
+    "end": "2027-02-20",
+    "city": "臺北市",
+    "venue": "D.D.Box 劇場(Date Day Box)"
+   },
+   {
+    "start": "2027-02-20",
+    "end": "2027-02-20",
+    "city": "臺北市",
+    "venue": "D.D.Box 劇場(Date Day Box)"
+   },
+   {
+    "start": "2027-02-20",
+    "end": "2027-02-20",
+    "city": "臺北市",
+    "venue": "D.D.Box 劇場(Date Day Box)"
+   },
+   {
+    "start": "2027-02-20",
+    "end": "2027-02-20",
+    "city": "臺北市",
+    "venue": "D.D.Box 劇場(Date Day Box)"
+   },
+   {
+    "start": "2027-02-21",
+    "end": "2027-02-21",
+    "city": "臺北市",
+    "venue": "D.D.Box 劇場(Date Day Box)"
+   },
+   {
+    "start": "2027-02-21",
+    "end": "2027-02-21",
+    "city": "臺北市",
+    "venue": "D.D.Box 劇場(Date Day Box)"
+   },
+   {
+    "start": "2027-02-21",
+    "end": "2027-02-21",
+    "city": "臺北市",
+    "venue": "D.D.Box 劇場(Date Day Box)"
+   },
+   {
+    "start": "2027-02-21",
+    "end": "2027-02-21",
+    "city": "臺北市",
+    "venue": "D.D.Box 劇場(Date Day Box)"
+   },
+   {
+    "start": "2027-02-21",
+    "end": "2027-02-21",
+    "city": "臺北市",
+    "venue": "D.D.Box 劇場(Date Day Box)"
+   }
+  ],
+  "text": "移動故事屋《故事歷險記》沉浸式互動體感親子劇場─演員演出場",
+  "kid_required": false
+ },
+ {
+  "source": "文化部",
+  "uid": "文化部:6b2d4ff626b3246558cc51d6",
+  "title": "移動故事屋《故事歷險記》沉浸式互動體感親子劇場─動畫體驗場",
+  "url": "https://www.opentix.life/program/2133388220431294465",
+  "org": "OPENTIX兩廳院文化生活",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-02-24",
+    "end": "2027-02-24",
+    "city": "臺北市",
+    "venue": "D.D.Box 劇場(Date Day Box)"
+   },
+   {
+    "start": "2027-02-24",
+    "end": "2027-02-24",
+    "city": "臺北市",
+    "venue": "D.D.Box 劇場(Date Day Box)"
+   },
+   {
+    "start": "2027-02-24",
+    "end": "2027-02-24",
+    "city": "臺北市",
+    "venue": "D.D.Box 劇場(Date Day Box)"
+   },
+   {
+    "start": "2027-02-24",
+    "end": "2027-02-24",
+    "city": "臺北市",
+    "venue": "D.D.Box 劇場(Date Day Box)"
+   },
+   {
+    "start": "2027-02-24",
+    "end": "2027-02-24",
+    "city": "臺北市",
+    "venue": "D.D.Box 劇場(Date Day Box)"
+   },
+   {
+    "start": "2027-02-25",
+    "end": "2027-02-25",
+    "city": "臺北市",
+    "venue": "D.D.Box 劇場(Date Day Box)"
+   },
+   {
+    "start": "2027-02-25",
+    "end": "2027-02-25",
+    "city": "臺北市",
+    "venue": "D.D.Box 劇場(Date Day Box)"
+   },
+   {
+    "start": "2027-02-25",
+    "end": "2027-02-25",
+    "city": "臺北市",
+    "venue": "D.D.Box 劇場(Date Day Box)"
+   },
+   {
+    "start": "2027-02-25",
+    "end": "2027-02-25",
+    "city": "臺北市",
+    "venue": "D.D.Box 劇場(Date Day Box)"
+   },
+   {
+    "start": "2027-02-25",
+    "end": "2027-02-25",
+    "city": "臺北市",
+    "venue": "D.D.Box 劇場(Date Day Box)"
+   }
+  ],
+  "text": "移動故事屋《故事歷險記》沉浸式互動體感親子劇場─動畫體驗場",
+  "kid_required": false
+ },
+ {
+  "source": "文化部",
+  "uid": "文化部:6af5f2c126b3245efc7537d1",
+  "title": "文山劇場2027年《親子玩藝》活動系列",
+  "url": "https://www.opentix.life/program/2120402465031839745",
+  "org": "OPENTIX兩廳院文化生活",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-01-09",
+    "end": "2027-01-09",
+    "city": "臺北市",
+    "venue": "文山劇場"
+   },
+   {
+    "start": "2027-01-09",
+    "end": "2027-01-09",
+    "city": "臺北市",
+    "venue": "文山劇場"
+   },
+   {
+    "start": "2027-01-23",
+    "end": "2027-01-23",
+    "city": "臺北市",
+    "venue": "文山劇場"
+   },
+   {
+    "start": "2027-01-23",
+    "end": "2027-01-23",
+    "city": "臺北市",
+    "venue": "文山劇場"
+   },
+   {
+    "start": "2027-02-13",
+    "end": "2027-02-13",
+    "city": "臺北市",
+    "venue": "文山劇場"
+   },
+   {
+    "start": "2027-02-13",
+    "end": "2027-02-13",
+    "city": "臺北市",
+    "venue": "文山劇場"
+   },
+   {
+    "start": "2027-02-20",
+    "end": "2027-02-20",
+    "city": "臺北市",
+    "venue": "文山劇場"
+   },
+   {
+    "start": "2027-02-20",
+    "end": "2027-02-20",
+    "city": "臺北市",
+    "venue": "文山劇場"
+   }
+  ],
+  "text": "文山劇場2027年《親子玩藝》活動系列",
+  "kid_required": false
+ },
+ {
+  "source": "文化部",
   "uid": "文化部:5b3dd544aaa378d7ca9a2e9a",
   "title": "科博館《古代人說故事》南屯山仔腳遺址出土的鐵刀首亮相!",
   "url": "http://www.nmns.edu.tw/ch/visit/price.htm",
@@ -188,7 +1165,7 @@
   "reg_end": null,
   "sessions": [
    {
-    "start": "2026-12-26",
+    "start": "2026-12-27",
     "end": "2028-12-31",
     "city": "臺中市",
     "venue": "人類文化廳二樓"
@@ -210,7 +1187,7 @@
   "reg_end": null,
   "sessions": [
    {
-    "start": "2026-12-27",
+    "start": "2027-01-02",
     "end": "2029-12-30",
     "city": "臺南市",
     "venue": "藍晒圖文創園區"
@@ -265,10 +1242,10 @@
  },
  {
   "source": "文化部",
-  "uid": "文化部:6ad112d426b324165c32e604",
-  "title": "尋找聖誕星-兒童舞劇",
-  "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1H8TE9Y",
-  "org": "年代",
+  "uid": "文化部:6b0eff6726b3245efc7538e2",
+  "title": "卡通大冒險2.0-紅白藍大作戰",
+  "url": "https://www.opentix.life/program/2125435012744892417",
+  "org": "OPENTIX兩廳院文化生活",
   "gov": false,
   "price": null,
   "age": null,
@@ -276,13 +1253,135 @@
   "reg_end": null,
   "sessions": [
    {
-    "start": "2026-12-26",
-    "end": "2026-12-26",
-    "city": "新北市",
-    "venue": "樹林藝文中心演藝廳"
+    "start": "2027-01-23",
+    "end": "2027-01-23",
+    "city": "宜蘭縣",
+    "venue": "宜蘭演藝廳"
    }
   ],
-  "text": "尋找聖誕星-兒童舞劇 500、300",
+  "text": "卡通大冒險2.0－紅白藍大作戰",
+  "kid_required": false
+ },
+ {
+  "source": "文化部",
+  "uid": "文化部:6ad8f32d26b3245efc7536fd",
+  "title": "原創馬戲音樂劇《腳不落地的孩子》",
+  "url": "https://www.opentix.life/program/2108877040990183425",
+  "org": "OPENTIX兩廳院文化生活",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2026-12-27",
+    "end": "2026-12-27",
+    "city": "臺北市",
+    "venue": "臺北表演藝術中心 藍盒子"
+   },
+   {
+    "start": "2026-12-27",
+    "end": "2026-12-27",
+    "city": "臺北市",
+    "venue": "臺北表演藝術中心 藍盒子"
+   }
+  ],
+  "text": "原創馬戲音樂劇《腳不落地的孩子》",
+  "kid_required": true
+ },
+ {
+  "source": "文化部",
+  "uid": "文化部:6ae772eb26b3245efc75375d",
+  "title": "親子公益音樂劇《部落英雄 大冒險2.0》",
+  "url": "https://www.opentix.life/program/2099712528911405057",
+  "org": "OPENTIX兩廳院文化生活",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-01-02",
+    "end": "2027-01-02",
+    "city": "臺中市",
+    "venue": "臺中國家歌劇院中劇院"
+   },
+   {
+    "start": "2027-01-03",
+    "end": "2027-01-03",
+    "city": "臺中市",
+    "venue": "臺中國家歌劇院中劇院"
+   }
+  ],
+  "text": "親子公益音樂劇《部落英雄 大冒險2.0》",
+  "kid_required": true
+ },
+ {
+  "source": "文化部",
+  "uid": "文化部:6af3500526b3245efc7537be",
+  "title": "重生 布袋戲音樂劇",
+  "url": "https://www.opentix.life/program/2117448495120871425",
+  "org": "OPENTIX兩廳院文化生活",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-01-10",
+    "end": "2027-01-10",
+    "city": "嘉義縣",
+    "venue": "嘉義縣表演藝術中心實驗劇場"
+   }
+  ],
+  "text": "重生 布袋戲音樂劇",
+  "kid_required": true
+ },
+ {
+  "source": "文化部",
+  "uid": "文化部:6b15950e26b3245efc753918",
+  "title": "上西園掌中劇團《古城會》",
+  "url": "https://www.opentix.life/program/2127728757512794112",
+  "org": "OPENTIX兩廳院文化生活",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-01-09",
+    "end": "2027-01-09",
+    "city": "屏東縣",
+    "venue": "恆春文化中心劇場館表演廳"
+   }
+  ],
+  "text": "上西園掌中劇團《古城會》",
+  "kid_required": true
+ },
+ {
+  "source": "文化部",
+  "uid": "文化部:6aeb66f526b3245efc75378b",
+  "title": "合唱.音樂劇—金牌指揮徐惠君與臺北愛樂少年及兒童合唱團音樂會",
+  "url": "https://www.opentix.life/program/2108044209413971969",
+  "org": "OPENTIX兩廳院文化生活",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2026-12-27",
+    "end": "2026-12-27",
+    "city": "臺北市",
+    "venue": "國家音樂廳"
+   }
+  ],
+  "text": "合唱．音樂劇—金牌指揮徐惠君與台北愛樂少年及兒童合唱團音樂會",
   "kid_required": true
  },
  {
@@ -298,7 +1397,7 @@
   "reg_end": null,
   "sessions": [
    {
-    "start": "2026-12-26",
+    "start": "2026-12-27",
     "end": "2028-12-31",
     "city": "臺中市",
     "venue": "人類文化廳二樓"
@@ -359,7 +1458,7 @@
   "uid": "文化部:6973eb0b26b32454e437c3ec",
   "title": "桃園市土地公文化館常設展-201兒童互動空間",
   "url": "",
-  "org": "財團法人桃園市文化基金會、桃園市政府文化局",
+  "org": "桃園市政府文化局、財團法人桃園市文化基金會",
   "gov": true,
   "price": null,
   "age": null,
@@ -597,28 +1696,6 @@
    }
   ],
   "text": "新瓦屋童樂繪「寫生比賽得獎作品展」 首屆新瓦屋寫生比賽迎來超過300位小小藝術家共襄盛舉\n孩子們用最純真的筆觸，勾勒出自己心中獨一無二的新瓦屋，在評審老師熱烈討論下，最終決選出39件優秀作品！願這場活動種下的小小藝術種子，未來持續在每個孩子心中發芽茁壯，相約家人朋友來合影打卡，看看孩子們眼中的奇幻世界吧",
-  "kid_required": true
- },
- {
-  "source": "文化部",
-  "uid": "文化部:699a019826b32454e437c9e9",
-  "title": "2026☼朗朗故事樹/朗朗小書房x朗朗愛閱基地",
-  "url": "https://www.facebook.com/sunnybookshouse/",
-  "org": "朗朗小書房",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-01-24",
-    "end": "2026-12-26",
-    "city": "新竹市",
-    "venue": "東區(新竹市)="
-   }
-  ],
-  "text": "2026☼朗朗故事樹/朗朗小書房x朗朗愛閱基地 一起來朗朗故事樹下聽故事\n在這棵故事大樹下，每個聽故事的人都變成了孩子，一起進入神奇的故事世界，一起笑，一起哭！\n我們希望讓大人看到一個不一樣的親子共讀可能❤️在這棵故事大樹下，大人們將學會終生受用的共讀方法，找到與孩子心靈相通的最佳途徑。 \n【極簡共讀】帶領著我們感受～ ​\n✨ 聆聽的樂趣\n透過朗讀，我們帶孩子感受文字的音韻美，讓故事變成一首動人的詩歌，從心靈深處啟迪閱讀的熱情。 ​\n✨ 親子間的連結\n溫暖的聲音為孩子營造安全感與愛，讓每個故事都成為彼此的美好記憶。 ​\n✨ 閱讀的可能性\n透過挑選適齡適性的多樣性精選繪本，讓孩子一次擁抱廣闊的閱讀世界，培養好奇心與想像力。 ​",
   "kid_required": true
  },
  {
@@ -2547,28 +3624,6 @@
  },
  {
   "source": "ACCUPASS",
-  "uid": "ACCUPASS:2612150514072274615880",
-  "title": "【臺北場】1/16 從零用錢到夢想:《親子金錢探險日》",
-  "url": "https://www.accupass.com/event/2612150514072274615880",
-  "org": "",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2027-01-16",
-    "end": "2027-01-16",
-    "city": "臺北市",
-    "venue": ""
-   }
-  ],
-  "text": "【台北場】1/16 從零用錢到夢想：《親子金錢探險日》 兒童財商",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
   "uid": "ACCUPASS:2612150723497911728600",
   "title": "【高雄場】2/20 從零用錢到夢想:《親子金錢探險日》",
   "url": "https://www.accupass.com/event/2612150723497911728600",
@@ -2591,6 +3646,28 @@
  },
  {
   "source": "ACCUPASS",
+  "uid": "ACCUPASS:2612150719061109132148",
+  "title": "【臺北場】2/20 從零用錢到夢想:《親子金錢探險日》",
+  "url": "https://www.accupass.com/event/2612150719061109132148",
+  "org": "",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-02-20",
+    "end": "2027-02-20",
+    "city": "臺北市",
+    "venue": ""
+   }
+  ],
+  "text": "【台北場】2/20 從零用錢到夢想：《親子金錢探險日》 兒童財商",
+  "kid_required": true
+ },
+ {
+  "source": "ACCUPASS",
   "uid": "ACCUPASS:2612180558411368011889",
   "title": "【新竹場】2/20 從零用錢到夢想:《親子金錢探險日》",
   "url": "https://www.accupass.com/event/2612180558411368011889",
@@ -2609,6 +3686,28 @@
    }
   ],
   "text": "【新竹場】2/20 從零用錢到夢想：《親子金錢探險日》 兒童財商",
+  "kid_required": true
+ },
+ {
+  "source": "ACCUPASS",
+  "uid": "ACCUPASS:2612150514072274615880",
+  "title": "【臺北場】1/16 從零用錢到夢想:《親子金錢探險日》",
+  "url": "https://www.accupass.com/event/2612150514072274615880",
+  "org": "",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-01-16",
+    "end": "2027-01-16",
+    "city": "臺北市",
+    "venue": ""
+   }
+  ],
+  "text": "【台北場】1/16 從零用錢到夢想：《親子金錢探險日》 兒童財商",
   "kid_required": true
  },
  {
@@ -2653,28 +3752,6 @@
    }
   ],
   "text": "小小美容師親子體驗營 兒童職業體",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
-  "uid": "ACCUPASS:2612150719061109132148",
-  "title": "【臺北場】2/20 從零用錢到夢想:《親子金錢探險日》",
-  "url": "https://www.accupass.com/event/2612150719061109132148",
-  "org": "",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2027-02-20",
-    "end": "2027-02-20",
-    "city": "臺北市",
-    "venue": ""
-   }
-  ],
-  "text": "【台北場】2/20 從零用錢到夢想：《親子金錢探險日》 兒童財商",
   "kid_required": true
  },
  {
@@ -2767,28 +3844,6 @@
  },
  {
   "source": "ACCUPASS",
-  "uid": "ACCUPASS:2611180854331703282351",
-  "title": "子丑聖誕手作小森林|IKEA 內湖店親子手作課",
-  "url": "https://www.accupass.com/event/2611180854331703282351",
-  "org": "",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-12-25",
-    "end": "2026-12-26",
-    "city": "臺北市",
-    "venue": ""
-   }
-  ],
-  "text": "子丑聖誕手作小森林｜IKEA 內湖店親子手作課 ＃親子課程",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
   "uid": "ACCUPASS:2610031249482145892451",
   "title": "2026-2027雙年賞蝶季系列活動|賞蝶親子體驗活動",
   "url": "https://www.accupass.com/event/2610031249482145892451",
@@ -2807,6 +3862,28 @@
    }
   ],
   "text": "2026-2027雙年賞蝶季系列活動｜賞蝶親子體驗活動 賞蝶季",
+  "kid_required": true
+ },
+ {
+  "source": "ACCUPASS",
+  "uid": "ACCUPASS:2612240403527274421660",
+  "title": "閱讀好食光|2027-1月親子繪本故事時間",
+  "url": "https://www.accupass.com/event/2612240403527274421660",
+  "org": "",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2026-12-26",
+    "end": "2027-01-31",
+    "city": "桃園市",
+    "venue": ""
+   }
+  ],
+  "text": "閱讀好食光｜2027-1月親子繪本故事時間 繪本故事屋",
   "kid_required": true
  },
  {
@@ -3144,28 +4221,6 @@
  },
  {
   "source": "ACCUPASS",
-  "uid": "ACCUPASS:2611061847353175404570",
-  "title": "Ta-da!一本不正經?親子手工書製作工作坊——創造我的百變故事盒 @東勢",
-  "url": "https://www.accupass.com/event/2611061847353175404570",
-  "org": "",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-12-26",
-    "end": "2026-12-26",
-    "city": "臺中市",
-    "venue": ""
-   }
-  ],
-  "text": "Ta-da！一本不正經？親子手工書製作工作坊——創造我的百變故事盒 ＠東勢 工作坊",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
   "uid": "ACCUPASS:2612110209301077028223",
   "title": "《海洋奇遇 ‧ 英語故事屋》親子共讀活動",
   "url": "https://www.accupass.com/event/2612110209301077028223",
@@ -3188,50 +4243,6 @@
  },
  {
   "source": "ACCUPASS",
-  "uid": "ACCUPASS:2612240403527274421660",
-  "title": "閱讀好食光|2027-1月親子繪本故事時間",
-  "url": "https://www.accupass.com/event/2612240403527274421660",
-  "org": "",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-12-26",
-    "end": "2027-01-31",
-    "city": "桃園市",
-    "venue": ""
-   }
-  ],
-  "text": "閱讀好食光｜2027-1月親子繪本故事時間 繪本故事屋",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
-  "uid": "ACCUPASS:2611200708502662688010",
-  "title": "閱讀好食光|親子繪本故事時間",
-  "url": "https://www.accupass.com/event/2611200708502662688010",
-  "org": "",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-12-01",
-    "end": "2026-12-26",
-    "city": "桃園市",
-    "venue": ""
-   }
-  ],
-  "text": "閱讀好食光｜親子繪本故事時間 繪本故事屋",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
   "uid": "ACCUPASS:2612230826541464154785",
   "title": "蛋&番茄 繪本、ZINE迷你市集 主題工作坊--【回憶zine的工作坊】",
   "url": "https://www.accupass.com/event/2612230826541464154785",
@@ -3250,28 +4261,6 @@
    }
   ],
   "text": "蛋&番茄 繪本、ZINE迷你市集 主題工作坊--【回憶zine的工作坊】 zine",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
-  "uid": "ACCUPASS:2611280548081132447043",
-  "title": "稻埕食光漫步小市集-12月冬日市集",
-  "url": "https://www.accupass.com/event/2611280548081132447043",
-  "org": "",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-12-05",
-    "end": "2026-12-26",
-    "city": "臺北市",
-    "venue": ""
-   }
-  ],
-  "text": "稻埕食光漫步小市集-12月冬日市集 文創市集",
   "kid_required": true
  },
  {
@@ -3342,28 +4331,6 @@
  },
  {
   "source": "ACCUPASS",
-  "uid": "ACCUPASS:2612230802251115589129",
-  "title": "蛋&番茄 繪本、ZINE迷你市集 主題工作坊--【Self in Clay 黏土肖像坊-和小時候的你相遇】",
-  "url": "https://www.accupass.com/event/2612230802251115589129",
-  "org": "",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2027-01-24",
-    "end": "2027-01-24",
-    "city": "臺北市",
-    "venue": ""
-   }
-  ],
-  "text": "蛋&番茄 繪本、ZINE迷你市集 主題工作坊--【Self in Clay 黏土肖像坊-和小時候的你相遇】 zine",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
   "uid": "ACCUPASS:2612230840171667475840",
   "title": "蛋&番茄 繪本、ZINE迷你市集 主題工作坊--【做顏料,再畫畫】",
   "url": "https://www.accupass.com/event/2612230840171667475840",
@@ -3408,6 +4375,28 @@
  },
  {
   "source": "ACCUPASS",
+  "uid": "ACCUPASS:2612230802251115589129",
+  "title": "蛋&番茄 繪本、ZINE迷你市集 主題工作坊--【Self in Clay 黏土肖像坊-和小時候的你相遇】",
+  "url": "https://www.accupass.com/event/2612230802251115589129",
+  "org": "",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-01-24",
+    "end": "2027-01-24",
+    "city": "臺北市",
+    "venue": ""
+   }
+  ],
+  "text": "蛋&番茄 繪本、ZINE迷你市集 主題工作坊--【Self in Clay 黏土肖像坊-和小時候的你相遇】 zine",
+  "kid_required": true
+ },
+ {
+  "source": "ACCUPASS",
   "uid": "ACCUPASS:2612020302422139896917",
   "title": "離線市集 Offline Market // 承德路二段1巷29號2樓(捷運中山站 5 號出口旁)",
   "url": "https://www.accupass.com/event/2612020302422139896917",
@@ -3430,6 +4419,28 @@
  },
  {
   "source": "ACCUPASS",
+  "uid": "ACCUPASS:2611261117112031138997",
+  "title": "✹ 好好過聖誕|2026 冬日老屋市集|A Sogood Xmas|打狗好好橋 ☃︎  ̊ ༘ ⋆。",
+  "url": "https://www.accupass.com/event/2611261117112031138997",
+  "org": "",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2026-12-24",
+    "end": "2026-12-27",
+    "city": "高雄市",
+    "venue": ""
+   }
+  ],
+  "text": "✹ 好好過聖誕｜2026 冬日老屋市集｜A Sogood Xmas｜打狗好好橋 ☃︎ ˚ ༘ ⋆｡ 老屋",
+  "kid_required": true
+ },
+ {
+  "source": "ACCUPASS",
   "uid": "ACCUPASS:2611170659351538387184",
   "title": "圓山花博市集 |聖誕夜未眠 市集活動 | GoodShare 好享市集",
   "url": "https://www.accupass.com/event/2611170659351538387184",
@@ -3448,28 +4459,6 @@
    }
   ],
   "text": "圓山花博市集 |聖誕夜未眠 市集活動 | GoodShare 好享市集",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
-  "uid": "ACCUPASS:2611250847511257336135",
-  "title": "日王市集-王船手繪DIY體驗",
-  "url": "https://www.accupass.com/event/2611250847511257336135",
-  "org": "",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-12-25",
-    "end": "2026-12-26",
-    "city": "屏東縣",
-    "venue": ""
-   }
-  ],
-  "text": "日王市集-王船手繪DIY體驗 親子手作DIY",
   "kid_required": true
  },
  {
@@ -3540,28 +4529,6 @@
  },
  {
   "source": "ACCUPASS",
-  "uid": "ACCUPASS:2608170824454282588400",
-  "title": "療癒滾滾苔球課程(親子班)",
-  "url": "https://www.accupass.com/event/2608170824454282588400",
-  "org": "",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-12-26",
-    "end": "2026-12-26",
-    "city": "高雄市",
-    "venue": ""
-   }
-  ],
-  "text": "療癒滾滾苔球課程(親子班) 綠植",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
   "uid": "ACCUPASS:2610030806245315592890",
   "title": "[專人帶隊體驗] 行動代號:未盡之愛|西門町HIV戶外實境解謎",
   "url": "https://www.accupass.com/event/2610030806245315592890",
@@ -3584,6 +4551,28 @@
  },
  {
   "source": "ACCUPASS",
+  "uid": "ACCUPASS:2610020808155120683930",
+  "title": "🌴【高雄戶外體驗】微風景攝影散步任務|邊走邊拍邊聊 × 認識不同「E / I」異性",
+  "url": "https://www.accupass.com/event/2610020808155120683930",
+  "org": "",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-02-06",
+    "end": "2027-02-07",
+    "city": "高雄市",
+    "venue": ""
+   }
+  ],
+  "text": "🌴【高雄戶外體驗】微風景攝影散步任務｜邊走邊拍邊聊 × 認識不同「E / I」異性 學習",
+  "kid_required": true
+ },
+ {
+  "source": "ACCUPASS",
   "uid": "ACCUPASS:2608090219138284476890",
   "title": "🌴【臺中戶外體驗】微風景攝影散步任務|邊走邊拍邊聊 × 認識不同「E / I」異性",
   "url": "https://www.accupass.com/event/2608090219138284476890",
@@ -3595,8 +4584,8 @@
   "reg_end": null,
   "sessions": [
    {
-    "start": "2026-12-26",
-    "end": "2026-12-27",
+    "start": "2027-02-06",
+    "end": "2027-02-07",
     "city": "臺中市",
     "venue": ""
    }
@@ -3617,35 +4606,13 @@
   "reg_end": null,
   "sessions": [
    {
-    "start": "2026-12-26",
-    "end": "2026-12-27",
+    "start": "2027-02-06",
+    "end": "2027-02-07",
     "city": "臺南市",
     "venue": ""
    }
   ],
   "text": "🌴【台南戶外體驗】微風景攝影散步任務｜邊走邊拍邊聊 × 認識不同「E / I」異性 學習",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
-  "uid": "ACCUPASS:2610020808155120683930",
-  "title": "🌴【高雄戶外體驗】微風景攝影散步任務|邊走邊拍邊聊 × 認識不同「E / I」異性",
-  "url": "https://www.accupass.com/event/2610020808155120683930",
-  "org": "",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-12-26",
-    "end": "2026-12-27",
-    "city": "高雄市",
-    "venue": ""
-   }
-  ],
-  "text": "🌴【高雄戶外體驗】微風景攝影散步任務｜邊走邊拍邊聊 × 認識不同「E / I」異性 學習",
   "kid_required": true
  },
  {
@@ -3985,28 +4952,6 @@
   "text": "自由入場 花博農民市集‧TAIPEI EXPO‧Far... 市集活動 116-02-20 ~ 116-02-21 1000 - 1800 長廊廣場 活動時間 交通與提醒 Information 活動說明 自由入場 週末的採買清單，也能是一趟認識產地的小旅行。花博農民市集位於花博公園圓山園區長廊廣場，來自臺灣各地的農民與農會帶來蔬果、農產加工品及地方農特產品，讓平常下廚的家庭、喜歡尋找地方風味的旅人，都能在城市裡逛逛不同產地的收成。 從日常採買到年節送禮，可依家中需要安排逛市集的行程。挑選時不妨多問一句：「這個怎麼挑？買回家怎麼保存？」和攤主聊聊品種、產地與料理方式，再決定適合自己的份量。帶孩",
   "kid_required": true,
   "outing_hint": true
- },
- {
-  "source": "華山1914",
-  "uid": "華山1914:%20小屏風兒童戲劇節%20",
-  "title": "小屏風兒童戲劇節",
-  "url": "https://www.huashan1914.com/umaytheater/performance/%2520%E5%B0%8F%E5%B1%8F%E9%A2%A8%E5%85%92%E7%AB%A5%E6%88%B2%E5%8A%87%E7%AF%80%2520",
-  "org": "華山1914文化創意產業園區",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-12-26",
-    "end": "2026-12-26",
-    "city": "臺北市",
-    "venue": "華山1914 中3館2樓拱廳"
-   }
-  ],
-  "text": "小屏風兒童戲劇節",
-  "kid_required": true
  },
  {
   "source": "華山1914",
