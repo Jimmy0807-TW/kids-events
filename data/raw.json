@@ -1,106 +1,6 @@
 [
  {
   "source": "文化部",
-  "uid": "文化部:6aa2e5b526b324165c32e3be",
-  "title": "音樂的繪本動物樂團【聖誕音狐響叮噹】",
-  "url": "https://www.opentix.life/program/2094994026796392449",
-  "org": "OPENTIX兩廳院文化生活",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-12-27",
-    "end": "2026-12-27",
-    "city": "新北市",
-    "venue": "新北市藝文中心演藝廳"
-   },
-   {
-    "start": "2026-12-27",
-    "end": "2026-12-27",
-    "city": "新北市",
-    "venue": "新北市藝文中心演藝廳"
-   }
-  ],
-  "text": "音樂的繪本動物樂團【聖誕音狐響叮噹】",
-  "kid_required": false
- },
- {
-  "source": "文化部",
-  "uid": "文化部:69e65c2e26b3242a48a9e580",
-  "title": "白雪的奇幻邀請函",
-  "url": "https://www.opentix.life/program/2042154718167330817",
-  "org": "OPENTIX兩廳院文化生活",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-12-27",
-    "end": "2026-12-27",
-    "city": "臺北市",
-    "venue": "水源劇場"
-   },
-   {
-    "start": "2026-12-27",
-    "end": "2026-12-27",
-    "city": "臺北市",
-    "venue": "水源劇場"
-   }
-  ],
-  "text": "白雪的奇幻邀請函",
-  "kid_required": false
- },
- {
-  "source": "文化部",
-  "uid": "文化部:6acf2331eb4399d01039b21c",
-  "title": "草圖—林明弘特展",
-  "url": "https://www.miaobeiac.org/mod/course/index.php?REQUEST_ID=SAJTHC1UVXxKWXA2XS9BWQ1TBUo",
-  "org": "苗栗縣苗北藝文中心",
-  "gov": true,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-10-02",
-    "end": "2026-12-27",
-    "city": "苗栗縣",
-    "venue": "苗北藝文中心"
-   }
-  ],
-  "text": "草圖—林明弘特展 草圖是藝術創作的初步描繪或前期研究。它是一份尚未定案的草稿，具有不確定、未完成且有待轉變的特質。\n展覽《草圖》精選了藝術家林明弘橫跨 30 多年藝術生涯中不同類型的作品。並非一場以時間為軸的回顧展，而是藉由精心挑選的二十餘件展品，為其 1990 年代中期至今的藝術實踐勾勒出一幅輪廓、草圖。由於林明弘的作品多為特定場域的大規模裝置，且與建築空間共生共存、無法自原地移築，因此本展覽特別匯集了相對輕盈且能夠置換空間的作品們。這些作品在一般語境下可能會被視為補充性質的材料，例如作品前期的草稿、作品製作中的線稿及作品完成後的攝影紀錄，但此展覽則強調它們在林明弘的創作軌跡中，同樣扮演著表達其思想概念的重要角色。",
-  "kid_required": false
- },
- {
-  "source": "文化部",
-  "uid": "文化部:6afe96fa647ad3bb538f97ac",
-  "title": "留美旅法畫家 李萬全個展",
-  "url": "https://www.leewanchuan.com/events",
-  "org": "李",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-12-12",
-    "end": "2026-12-27",
-    "city": "臺北市",
-    "venue": "千活藝術中心"
-   }
-  ],
-  "text": "留美旅法畫家 李萬全個展 千活藝術中心\n12月12日∼27日\n 內在的觀照，往往決定畫家在創作上表達的態度和方向，進而影響畫面的呈現。畫面的形與色蘊含著我多年來對藝術思想的體會和探\n索，透過寫生及觀察，讓心靈與自然產生最真摯的對話。\n 漫步於台灣土地與歐洲文化風情之間，作品蘊藏著個人對景物的深刻情感和追求畫面優雅的詩意。此乃我對藝術生命的註解。不論是\n戶外現場寫生時捕捉的靈動流光，或是回到畫室，透過影像沉澱後在大幅畫布上對自然的重新詮釋，無一不源自數十年來的內心體會與\n思想建構。\n 不追求外表形式的刻板複製，而是將對土地質量、幾何結構、大氣光影的洞察及內心深處的抽象情感，轉化為畫布上豐富的調子。在\n微妙的冷暖推移與層層色彩中，每一道紮實而富有力量的筆觸，皆是內心集結感受後的解答，也是多年來對藝術思考的自然流露。\n 視線隨景而動，畫由心生。在光影與心境交織的世界裡，靜靜凝結成創作當下最純粹且真摯的生命能量。（文╱李萬全）",
-  "kid_required": false
- },
- {
-  "source": "文化部",
   "uid": "文化部:6a3a4112647a40ec65297aa6",
   "title": "【新月.藝術鑑賞】中國藝術鑑賞:大清盛世的到來!",
   "url": "https://www.artfocus.com.tw/?,1248",
@@ -208,18 +108,6 @@
   "reg_start": null,
   "reg_end": null,
   "sessions": [
-   {
-    "start": "2026-12-27",
-    "end": "2026-12-27",
-    "city": "宜蘭縣",
-    "venue": "宜蘭演藝廳"
-   },
-   {
-    "start": "2026-12-27",
-    "end": "2026-12-27",
-    "city": "宜蘭縣",
-    "venue": "宜蘭演藝廳"
-   },
    {
     "start": "2027-01-08",
     "end": "2027-01-08",
@@ -813,30 +701,6 @@
   "reg_end": null,
   "sessions": [
    {
-    "start": "2026-12-27",
-    "end": "2026-12-27",
-    "city": "臺中市",
-    "venue": "臺中國家歌劇院排練室3"
-   },
-   {
-    "start": "2026-12-27",
-    "end": "2026-12-27",
-    "city": "臺中市",
-    "venue": "臺中國家歌劇院排練室3"
-   },
-   {
-    "start": "2026-12-27",
-    "end": "2026-12-27",
-    "city": "臺中市",
-    "venue": "臺中國家歌劇院排練室3"
-   },
-   {
-    "start": "2026-12-27",
-    "end": "2026-12-27",
-    "city": "臺中市",
-    "venue": "臺中國家歌劇院排練室3"
-   },
-   {
     "start": "2027-01-23",
     "end": "2027-01-23",
     "city": "臺中市",
@@ -1083,6 +947,36 @@
     "end": "2027-02-25",
     "city": "臺北市",
     "venue": "D.D.Box 劇場(Date Day Box)"
+   },
+   {
+    "start": "2027-02-26",
+    "end": "2027-02-26",
+    "city": "臺北市",
+    "venue": "D.D.Box 劇場(Date Day Box)"
+   },
+   {
+    "start": "2027-02-26",
+    "end": "2027-02-26",
+    "city": "臺北市",
+    "venue": "D.D.Box 劇場(Date Day Box)"
+   },
+   {
+    "start": "2027-02-26",
+    "end": "2027-02-26",
+    "city": "臺北市",
+    "venue": "D.D.Box 劇場(Date Day Box)"
+   },
+   {
+    "start": "2027-02-26",
+    "end": "2027-02-26",
+    "city": "臺北市",
+    "venue": "D.D.Box 劇場(Date Day Box)"
+   },
+   {
+    "start": "2027-02-26",
+    "end": "2027-02-26",
+    "city": "臺北市",
+    "venue": "D.D.Box 劇場(Date Day Box)"
    }
   ],
   "text": "移動故事屋《故事歷險記》沉浸式互動體感親子劇場─動畫體驗場",
@@ -1165,7 +1059,7 @@
   "reg_end": null,
   "sessions": [
    {
-    "start": "2026-12-27",
+    "start": "2026-12-29",
     "end": "2028-12-31",
     "city": "臺中市",
     "venue": "人類文化廳二樓"
@@ -1264,34 +1158,6 @@
  },
  {
   "source": "文化部",
-  "uid": "文化部:6ad8f32d26b3245efc7536fd",
-  "title": "原創馬戲音樂劇《腳不落地的孩子》",
-  "url": "https://www.opentix.life/program/2108877040990183425",
-  "org": "OPENTIX兩廳院文化生活",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-12-27",
-    "end": "2026-12-27",
-    "city": "臺北市",
-    "venue": "臺北表演藝術中心 藍盒子"
-   },
-   {
-    "start": "2026-12-27",
-    "end": "2026-12-27",
-    "city": "臺北市",
-    "venue": "臺北表演藝術中心 藍盒子"
-   }
-  ],
-  "text": "原創馬戲音樂劇《腳不落地的孩子》",
-  "kid_required": true
- },
- {
-  "source": "文化部",
   "uid": "文化部:6ae772eb26b3245efc75375d",
   "title": "親子公益音樂劇《部落英雄 大冒險2.0》",
   "url": "https://www.opentix.life/program/2099712528911405057",
@@ -1364,28 +1230,6 @@
  },
  {
   "source": "文化部",
-  "uid": "文化部:6aeb66f526b3245efc75378b",
-  "title": "合唱.音樂劇—金牌指揮徐惠君與臺北愛樂少年及兒童合唱團音樂會",
-  "url": "https://www.opentix.life/program/2108044209413971969",
-  "org": "OPENTIX兩廳院文化生活",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-12-27",
-    "end": "2026-12-27",
-    "city": "臺北市",
-    "venue": "國家音樂廳"
-   }
-  ],
-  "text": "合唱．音樂劇—金牌指揮徐惠君與台北愛樂少年及兒童合唱團音樂會",
-  "kid_required": true
- },
- {
-  "source": "文化部",
   "uid": "文化部:5b3dd544aaa378d7ca9a2e9a",
   "title": "科博館《古代人說故事》南屯山仔腳遺址出土的鐵刀首亮相!",
   "url": "http://www.nmns.edu.tw/ch/visit/price.htm",
@@ -1397,7 +1241,7 @@
   "reg_end": null,
   "sessions": [
    {
-    "start": "2026-12-27",
+    "start": "2026-12-29",
     "end": "2028-12-31",
     "city": "臺中市",
     "venue": "人類文化廳二樓"
@@ -1942,28 +1786,6 @@
  },
  {
   "source": "觀光署",
-  "uid": "觀光署:Event_382000000A_004068",
-  "title": "2026新北歡樂耶誕城",
-  "url": "",
-  "org": "交通部觀光署",
-  "gov": true,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-11-13",
-    "end": "2026-12-27",
-    "city": "新北市",
-    "venue": "板橋區"
-   }
-  ],
-  "text": "2026新北歡樂耶誕城 2026新北歡樂耶誕城於11/13(五)盛大開城囉！萌幻「卡娜赫拉的小動物」，P助、粉紅兔兔，以及殭屍貓等人氣角色，一連45天化身最佳旅伴，邀請全台民眾搭乘奇幻熱氣球，展開一場充滿驚喜與想像的耶誕旅行，共度歡樂又夢幻的冬日「萌幻旅行」。",
-  "kid_required": true
- },
- {
-  "source": "觀光署",
   "uid": "觀光署:Event_382000000A_004147",
   "title": "2027閃耀新北1314跨河煙火",
   "url": "",
@@ -2413,31 +2235,6 @@
  },
  {
   "source": "北市圖",
-  "uid": "北市圖:834E99E2B522B6F1",
-  "title": "總館兒童室、小小世界「聖誕閱讀大冒險」",
-  "url": "https://tpml.gov.taipei/News_Content.aspx?n=49F42C0F3A955E81&s=834E99E2B522B6F1",
-  "org": "臺北市立圖書館",
-  "gov": true,
-  "price": 0,
-  "age": [
-   0,
-   99
-  ],
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-12-27",
-    "end": "2026-12-27",
-    "city": "臺北市",
-    "venue": "總館B1兒童室及B2小小世界外文圖書館"
-   }
-  ],
-  "text": "聖誕老人把書搞丟了，小精靈也玩起了躲貓貓！ 聖誕老人急需各位「小小偵探」來幫忙！ 只要完成4 個聖誕小任務，再加閱讀存摺點數20點，就能拿到精美好禮喔！\n一、\n活動對象：\n一般民眾\n二、\n活動時間：\n12月7日至12月27日\n三、\n活動地點：\n總館B1兒童室及B2小小世界外文圖書館\n四、\n活動內容：\n完成活動卡上的「借閱任務」、「觀察大考驗」、「館藏查詢」及「著色與分享」四個任務，並至閱讀存摺上兌換「聖誕閱讀大冒險」（閱讀存摺點數20點），即可至B1兒童室兌換精美好禮1份。\n五、\n注意事項\n1.每證限兌換一次。\n2.獎品數量有限，換完為止。\n3.如有未盡事宜，本館保有調整及最終解釋權之權利。\n總館兒童室、小小世界外文圖書館\n地址：臺北市大安區建國南路2段125號地下1、2樓\n服務時間：週一、週日上午9時至下午5時；週二至週六上午9時至下午6時\n洽詢電話：（02）2755-2823 #2130、2140\n交通資訊：\nhttps://tpml.gov.taipei/News_Content.aspx?n=4F66F55F388033A7&s=2AE9D8BCEDF564A2&sms=CFF",
-  "kid_required": false
- },
- {
-  "source": "北市圖",
   "uid": "北市圖:05ABBE1CCA91607D",
   "title": "總館小小世界「咚咚!打開日文繪本之門」-日文故事時間,歡迎參加!",
   "url": "https://tpml.gov.taipei/News_Content.aspx?n=49F42C0F3A955E81&s=05ABBE1CCA91607D",
@@ -2512,43 +2309,6 @@
    }
   ],
   "text": "親愛的國小一至六年級小朋友，恭喜你獲得參加「小博士信箱」資格，本館每月1日於各閱覽單位公布3道題目（低、中、高年級各1題），讓小朋友從館內圖書或電腦網路中查詢答案，每答對1題可得1點，並可以點數換取獎品，如圖書禮券、可愛造型文具等。本館特別為鼓勵持續踴躍參加「小博士信箱」，加碼推出「小博士勇闖知識黃金屋」活動，幸運小博士有機會獲得寶可夢各式好禮。這麼棒的活動，你一定不能錯過!\n一、\n活動期間：\n 1月1日至12月31日\n二、\n活動對象：\n凡持本館有效個人借閱證之滿6歲未滿13歲國小學童\n三、\n活動地點：\n總館、分館及民眾閱覽室（不含親子美育及啟明分館）\n四、\n活動內容：\n符合活動資格之國小學童於每一季(1至3月、4至6月、7至9月、10至12月)參加小博士信箱活動並答對6題者(以小博士信箱之答題紀錄為準)，即有機會抽中寶可夢各式好禮。另外，1至6月及9至12月答對17題以上者即有機會抽中Switch 2主機1臺搭配精選任天堂遊戲1套。\n五、\n活動辦法\n(一) 小博士信箱: \nhttps://reurl.cc/DA1OgN\n1.總館、分館及民眾閱覽室分屬12 個行政區，各區指定館每月 1",
-  "kid_required": false
- },
- {
-  "source": "北市圖",
-  "uid": "北市圖:515B89FFEBF48337",
-  "title": "總館嬰幼兒說故事時間,歡迎學齡前小朋友踴躍參與!",
-  "url": "https://tpml.gov.taipei/News_Content.aspx?n=49F42C0F3A955E81&s=515B89FFEBF48337",
-  "org": "臺北市立圖書館",
-  "gov": true,
-  "price": 0,
-  "age": [
-   0,
-   3
-  ],
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2027-01-10",
-    "end": "2027-01-10",
-    "city": "臺北市",
-    "venue": "總館地下2樓小小世界外文圖書館「階梯教室」 參加辦法: 開放自由入場,不須事先報名 小小世界外文圖書館 地址:臺北市大安"
-   },
-   {
-    "start": "2027-01-24",
-    "end": "2027-01-24",
-    "city": "臺北市",
-    "venue": "總館地下2樓小小世界外文圖書館「階梯教室」 參加辦法: 開放自由入場,不須事先報名 小小世界外文圖書館 地址:臺北市大安"
-   },
-   {
-    "start": "2027-02-14",
-    "end": "2027-02-14",
-    "city": "臺北市",
-    "venue": "總館地下2樓小小世界外文圖書館「階梯教室」 參加辦法: 開放自由入場,不須事先報名 小小世界外文圖書館 地址:臺北市大安"
-   }
-  ],
-  "text": "活動內容：\n由本館林老師說故事團隊志工挑選適合嬰幼兒閱讀之故事繪本進行說故事與手指謠活動，並與家長分享共讀經驗，培養親子間互動關係，讓好書陪伴嬰幼兒快樂成長。\n活動對象：\n0-3歲小朋友與家長\n日期及時間：\n每個月第2個及第4個週六，\n第一場上午10時至10時30分；第二場上午11時至11時30分\n活動時間: \n1/10、1/24、2/14、3/14、3/28、4/11、4/25、5/9、5/23、6/13、6/27、7/11、7/25、8/8、8/22、9/12、10/24、11/14、12/12、12/26\n活動地點：\n總館地下2樓小小世界外文圖書館「階梯教室」\n參加辦法：\n開放自由入場，不須事先報名\n小小世界外文圖書館\n地址：臺北市大安區建國南路2段125號地下2樓\n服務時間：週一、週日9：00～17：00；週二至週六9：00～18：00\n洽詢電話：（02）2755-2823 #2140\n交通資訊：\nhttps://reurl.cc/mrXRm9",
   "kid_required": false
  },
  {
@@ -3998,28 +3758,6 @@
  },
  {
   "source": "ACCUPASS",
-  "uid": "ACCUPASS:2610180700292014451271",
-  "title": "2027「閃亮之星」兒童歌舞劇冬令營",
-  "url": "https://www.accupass.com/event/2610180700292014451271",
-  "org": "",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2027-01-25",
-    "end": "2027-01-29",
-    "city": "臺北市",
-    "venue": ""
-   }
-  ],
-  "text": "2027「閃亮之星」兒童歌舞劇冬令營 閃亮之星",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
   "uid": "ACCUPASS:2612071455546696200420",
   "title": "小小造型師|兒童美學體驗課程",
   "url": "https://www.accupass.com/event/2612071455546696200420",
@@ -4038,6 +3776,28 @@
    }
   ],
   "text": "小小造型師｜兒童美學體驗課程 兒童美學體驗",
+  "kid_required": true
+ },
+ {
+  "source": "ACCUPASS",
+  "uid": "ACCUPASS:2610180700292014451271",
+  "title": "2027「閃亮之星」兒童歌舞劇冬令營",
+  "url": "https://www.accupass.com/event/2610180700292014451271",
+  "org": "",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-01-25",
+    "end": "2027-01-29",
+    "city": "臺北市",
+    "venue": ""
+   }
+  ],
+  "text": "2027「閃亮之星」兒童歌舞劇冬令營 閃亮之星",
   "kid_required": true
  },
  {
@@ -4173,28 +3933,6 @@
    }
   ],
   "text": "兒童 • 創意寫作 ┊作文班 作文",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
-  "uid": "ACCUPASS:2612010258086276215180",
-  "title": "聖誕好食光|兒童聖誕特會",
-  "url": "https://www.accupass.com/event/2612010258086276215180",
-  "org": "",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-12-20",
-    "end": "2026-12-27",
-    "city": "臺北市",
-    "venue": ""
-   }
-  ],
-  "text": "聖誕好食光｜兒童聖誕特會 ＠聖誕",
   "kid_required": true
  },
  {
@@ -4353,28 +4091,6 @@
  },
  {
   "source": "ACCUPASS",
-  "uid": "ACCUPASS:2612160145431796087791",
-  "title": "埔基小教堂藝術光雕投影&好時光聖誕市集",
-  "url": "https://www.accupass.com/event/2612160145431796087791",
-  "org": "",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-12-23",
-    "end": "2026-12-27",
-    "city": "南投縣",
-    "venue": ""
-   }
-  ],
-  "text": "埔基小教堂藝術光雕投影&好時光聖誕市集 埔基",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
   "uid": "ACCUPASS:2612230802251115589129",
   "title": "蛋&番茄 繪本、ZINE迷你市集 主題工作坊--【Self in Clay 黏土肖像坊-和小時候的你相遇】",
   "url": "https://www.accupass.com/event/2612230802251115589129",
@@ -4397,9 +4113,9 @@
  },
  {
   "source": "ACCUPASS",
-  "uid": "ACCUPASS:2612020302422139896917",
-  "title": "離線市集 Offline Market // 承德路二段1巷29號2樓(捷運中山站 5 號出口旁)",
-  "url": "https://www.accupass.com/event/2612020302422139896917",
+  "uid": "ACCUPASS:2605110945261830943004",
+  "title": "🎉聖誕開航~~ expo肖年頭家耶誕市集_南西場【築夢飛行所】🎉|誠品生活文創平臺expo",
+  "url": "https://www.accupass.com/event/2605110945261830943004",
   "org": "",
   "gov": false,
   "price": null,
@@ -4408,20 +4124,20 @@
   "reg_end": null,
   "sessions": [
    {
-    "start": "2026-12-19",
-    "end": "2026-12-27",
+    "start": "2026-12-08",
+    "end": "2026-12-29",
     "city": "臺北市",
     "venue": ""
    }
   ],
-  "text": "離線市集 Offline Market // 承德路二段1巷29號2樓(捷運中山站 5 號出口旁) 室內",
+  "text": "🎉聖誕開航~~ expo肖年頭家耶誕市集＿南西場【築夢飛行所】🎉｜誠品生活文創平台expo expo誠品生活文創平台",
   "kid_required": true
  },
  {
   "source": "ACCUPASS",
-  "uid": "ACCUPASS:2611261117112031138997",
-  "title": "✹ 好好過聖誕|2026 冬日老屋市集|A Sogood Xmas|打狗好好橋 ☃︎  ̊ ༘ ⋆。",
-  "url": "https://www.accupass.com/event/2611261117112031138997",
+  "uid": "ACCUPASS:2612250424409764392330",
+  "title": "田邊的兌夢人書市集Diy(活字印刷、藏書票)",
+  "url": "https://www.accupass.com/event/2612250424409764392330",
   "org": "",
   "gov": false,
   "price": null,
@@ -4430,20 +4146,20 @@
   "reg_end": null,
   "sessions": [
    {
-    "start": "2026-12-24",
-    "end": "2026-12-27",
+    "start": "2027-01-09",
+    "end": "2027-01-10",
     "city": "高雄市",
     "venue": ""
    }
   ],
-  "text": "✹ 好好過聖誕｜2026 冬日老屋市集｜A Sogood Xmas｜打狗好好橋 ☃︎ ˚ ༘ ⋆｡ 老屋",
+  "text": "田邊的兌夢人書市集Diy(活字印刷、藏書票) 田邊的兌夢人",
   "kid_required": true
  },
  {
   "source": "ACCUPASS",
-  "uid": "ACCUPASS:2611170659351538387184",
-  "title": "圓山花博市集 |聖誕夜未眠 市集活動 | GoodShare 好享市集",
-  "url": "https://www.accupass.com/event/2611170659351538387184",
+  "uid": "ACCUPASS:2612080213011010382925",
+  "title": "【2026齊東繪本之森】✨歡迎大小朋友一起來玩!1/16(六)【小動物的冬日市集】Maruco 繪本主題展分享會《茶茶和可可的聖誕市集》來囉!聽故事、聊創作、手作小動物立體拼貼畫,還有作者簽書喔!",
+  "url": "https://www.accupass.com/event/2612080213011010382925",
   "org": "",
   "gov": false,
   "price": null,
@@ -4452,13 +4168,13 @@
   "reg_end": null,
   "sessions": [
    {
-    "start": "2026-12-25",
-    "end": "2026-12-27",
+    "start": "2027-01-16",
+    "end": "2027-01-16",
     "city": "臺北市",
     "venue": ""
    }
   ],
-  "text": "圓山花博市集 |聖誕夜未眠 市集活動 | GoodShare 好享市集",
+  "text": "【2026齊東繪本之森】✨歡迎大小朋友一起來玩！1/16(六)【小動物的冬日市集】Maruco 繪本主題展分享會《茶茶和可可的聖誕市集》來囉！聽故事、聊創作、手作小動物立體拼貼畫，還有作者簽書喔！ 新書分享會",
   "kid_required": true
  },
  {
@@ -4507,9 +4223,9 @@
  },
  {
   "source": "ACCUPASS",
-  "uid": "ACCUPASS:2611251324052020975059",
-  "title": "華泰名品城聖誕市集限定優惠|水晶戒指DIY只要380❗️",
-  "url": "https://www.accupass.com/event/2611251324052020975059",
+  "uid": "ACCUPASS:2612242333301854362882",
+  "title": "田邊的兌夢人書市集DIY(稻草人、紅包袋、手抄紙)",
+  "url": "https://www.accupass.com/event/2612242333301854362882",
   "org": "",
   "gov": false,
   "price": null,
@@ -4518,13 +4234,35 @@
   "reg_end": null,
   "sessions": [
    {
-    "start": "2026-12-25",
-    "end": "2026-12-27",
-    "city": "桃園市",
+    "start": "2027-01-09",
+    "end": "2027-01-10",
+    "city": "高雄市",
     "venue": ""
    }
   ],
-  "text": "華泰名品城聖誕市集限定優惠｜水晶戒指DIY只要380❗️ 桃園活動",
+  "text": "田邊的兌夢人書市集DIY(稻草人、紅包袋、手抄紙) 書市集",
+  "kid_required": true
+ },
+ {
+  "source": "ACCUPASS",
+  "uid": "ACCUPASS:2610221128283047139960",
+  "title": "【飛吧!猛禽】一起認識臺灣猛禽!里仁誠食市集生態策展",
+  "url": "https://www.accupass.com/event/2610221128283047139960",
+  "org": "",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2026-10-23",
+    "end": "2027-04-30",
+    "city": "臺北市",
+    "venue": ""
+   }
+  ],
+  "text": "【飛吧！猛禽】一起認識台灣猛禽！里仁誠食市集生態策展 台灣猛禽研究會",
   "kid_required": true
  },
  {
@@ -4617,28 +4355,6 @@
  },
  {
   "source": "ACCUPASS",
-  "uid": "ACCUPASS:2611180656071886089160",
-  "title": "臺灣新年數鳥嘉年華 NYBC Taiwan-2027觀霧樣區",
-  "url": "https://www.accupass.com/event/2611180656071886089160",
-  "org": "",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-12-31",
-    "end": "2027-01-01",
-    "city": "苗栗縣",
-    "venue": ""
-   }
-  ],
-  "text": "臺灣新年數鳥嘉年華 NYBC Taiwan－2027觀霧樣區 觀霧國家森林遊樂區",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
   "uid": "ACCUPASS:2611050905111628911263",
   "title": "Starbucks Wave 跨年活動 | 咖啡奇幻嘉年華",
   "url": "https://www.accupass.com/event/2611050905111628911263",
@@ -4657,28 +4373,6 @@
    }
   ],
   "text": "Starbucks Wave 跨年活動 | 咖啡奇幻嘉年華 跨年音樂會",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
-  "uid": "ACCUPASS:2610271121376513690090",
-  "title": "大稻埕永續百貨【英倫聖誕嘉年華 Great British Christmas Festival 2026】",
-  "url": "https://www.accupass.com/event/2610271121376513690090",
-  "org": "",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-12-10",
-    "end": "2026-12-27",
-    "city": "臺北市",
-    "venue": ""
-   }
-  ],
-  "text": "大稻埕永續百貨【英倫聖誕嘉年華 Great British Christmas Festival 2026】 ＠聖誕",
   "kid_required": true
  },
  {
@@ -4770,27 +4464,26 @@
   "kid_required": true
  },
  {
-  "source": "花博公園",
-  "uid": "花博公園:4649",
-  "title": "聖誕節未眠",
-  "url": "https://www.expopark.taipei/News_Photo_Content.aspx?n=247&sms=9029&s=4649",
-  "org": "臺北市會展產業發展基金會",
+  "source": "ACCUPASS",
+  "uid": "ACCUPASS:2611180656071886089160",
+  "title": "臺灣新年數鳥嘉年華 NYBC Taiwan-2027觀霧樣區",
+  "url": "https://www.accupass.com/event/2611180656071886089160",
+  "org": "",
   "gov": false,
-  "price": 0,
+  "price": null,
   "age": null,
   "reg_start": null,
   "reg_end": null,
   "sessions": [
    {
-    "start": "2026-12-25",
-    "end": "2026-12-27",
-    "city": "臺北市",
-    "venue": "花博公園 環形廣場"
+    "start": "2026-12-31",
+    "end": "2027-01-01",
+    "city": "苗栗縣",
+    "venue": ""
    }
   ],
-  "text": "自由入場 聖誕節未眠 市集活動 115-12-25 ~ 115-12-27 12/25（五）、26（六）：1200-1900；12/27（日）：1100-1800 環形廣場 活動時間 交通與提醒 Information 活動說明 還在想交換禮物要送什麼？聖誕節起連續三天，好享市集在花博公園圓山園區環形廣場舉辦「聖誕夜未眠」，以星光和燈飾為主題，集結文創手作、生活選物與特色美食。 逛攤時，不妨從朋友常穿的顏色、平常喜歡的圖案找靈感。和家人一起來，也可以和孩子比比看，誰先在攤位上找到聖誕圖案，再一起選份點心，邊逛邊分享。 市集抽獎： 活動期間有機會抽中市集折價券及精選好禮。參加方式請見 好享市集",
-  "kid_required": true,
-  "outing_hint": true
+  "text": "臺灣新年數鳥嘉年華 NYBC Taiwan－2027觀霧樣區 觀霧國家森林遊樂區",
+  "kid_required": true
  },
  {
   "source": "花博公園",
@@ -4952,49 +4645,5 @@
   "text": "自由入場 花博農民市集‧TAIPEI EXPO‧Far... 市集活動 116-02-20 ~ 116-02-21 1000 - 1800 長廊廣場 活動時間 交通與提醒 Information 活動說明 自由入場 週末的採買清單，也能是一趟認識產地的小旅行。花博農民市集位於花博公園圓山園區長廊廣場，來自臺灣各地的農民與農會帶來蔬果、農產加工品及地方農特產品，讓平常下廚的家庭、喜歡尋找地方風味的旅人，都能在城市裡逛逛不同產地的收成。 從日常採買到年節送禮，可依家中需要安排逛市集的行程。挑選時不妨多問一句：「這個怎麼挑？買回家怎麼保存？」和攤主聊聊品種、產地與料理方式，再決定適合自己的份量。帶孩",
   "kid_required": true,
   "outing_hint": true
- },
- {
-  "source": "華山1914",
-  "uid": "華山1914:2026愛手創聖誕市集-冬日森之集",
-  "title": "2026愛手創聖誕市集-冬日森之集",
-  "url": "https://www.huashan1914.com/exhibition/2026%E6%84%9B%E6%89%8B%E5%89%B5%E8%81%96%E8%AA%95%E5%B8%82%E9%9B%86-%E5%86%AC%E6%97%A5%E6%A3%AE%E4%B9%8B%E9%9B%86",
-  "org": "華山1914文化創意產業園區",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-12-24",
-    "end": "2026-12-27",
-    "city": "臺北市",
-    "venue": "華山1914 華山劇場 / 金八廣場"
-   }
-  ],
-  "text": "2026愛手創聖誕市集-冬日森之集",
-  "kid_required": true
- },
- {
-  "source": "松山文創園區",
-  "uid": "松山文創園區:ae0d9df7-b3b1-42d9-b1b9-ef67dfec5cb5",
-  "title": "散步遊者市集 冬青日隅・聖誕小市",
-  "url": "https://www.songshanculturalpark.org/exhibition/activity/ae0d9df7-b3b1-42d9-b1b9-ef67dfec5cb5",
-  "org": "松山文創園區",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-12-25",
-    "end": "2026-12-27",
-    "city": "臺北市",
-    "venue": "松山文創園區"
-   }
-  ],
-  "text": "散步遊者市集 冬青日隅・聖誕小市",
-  "kid_required": true
  }
 ]
