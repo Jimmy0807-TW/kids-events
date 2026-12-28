@@ -1,28 +1,6 @@
 [
  {
   "source": "文化部",
-  "uid": "文化部:6a3a4112647a40ec65297aa6",
-  "title": "【新月.藝術鑑賞】中國藝術鑑賞:大清盛世的到來!",
-  "url": "https://www.artfocus.com.tw/?,1248",
-  "org": "新月藝文",
-  "gov": false,
-  "price": 500,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-07-06",
-    "end": "2026-12-28",
-    "city": "臺北市",
-    "venue": "新月藝文"
-   }
-  ],
-  "text": "【新月．藝術鑑賞】中國藝術鑑賞：大清盛世的到來！ 單堂每人NT$500，或收取〈新月藝術鑑賞券〉1張 單堂每人NT$500，或收取〈新月藝術鑑賞券〉1張 1644年6月6日(順治元年五月初二日)，大清帝國第三位皇帝順治進入北京，成為紫禁城的新主人。自此明代正式宣告滅亡，來自東北的女真人成為中國的新主人。\n大清帝國建立後，一切都與過去顯得不一樣。由於女真人沒有歷史的包袱，也沒有千百年的儒學傳統，因此他們對任何一切都充滿了好奇，不只是漢人的文化，還有來自西方的種種，所有的東西都再度融合，成為一種全新的狀態。\n從方方面面來看，清代的文化藝術都是獨樹一格的，既傳統守舊又追逐新潮，一切的可能性都在大清帝國300年的歷史展開，成為銜接現代的偉大過渡時期\n2025年11/10起，每週一下午2:00，歡迎跟著藝術史學者邱建一老師，一起來認識及欣賞：清代藝術文化的發展與清代的藝術家們！",
-  "kid_required": false
- },
- {
-  "source": "文化部",
   "uid": "文化部:6a3a41aa647a40ec65297aa8",
   "title": "【新月.藝術鑑賞】西洋藝術鑑賞:20世紀.混亂的新世界",
   "url": "https://www.artfocus.com.tw/?,1275",
@@ -288,28 +266,6 @@
    }
   ],
   "text": "極致藝術《海象莫雷的漂流日誌》親子音樂劇",
-  "kid_required": false
- },
- {
-  "source": "文化部",
-  "uid": "文化部:6b0fda1626b3245efc7538e7",
-  "title": "傻豆騎士系列-「遙遠的美好時光」",
-  "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IZW53R",
-  "org": "年代",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2027-01-23",
-    "end": "2027-01-23",
-    "city": "臺中市",
-    "venue": "臺中市屯區藝文中心演藝廳"
-   }
-  ],
-  "text": "傻豆騎士系列-「遙遠的美好時光」 900、800、650、300",
   "kid_required": false
  },
  {
@@ -871,6 +827,36 @@
     "end": "2027-02-21",
     "city": "臺北市",
     "venue": "D.D.Box 劇場(Date Day Box)"
+   },
+   {
+    "start": "2027-02-27",
+    "end": "2027-02-27",
+    "city": "臺北市",
+    "venue": "D.D.Box 劇場(Date Day Box)"
+   },
+   {
+    "start": "2027-02-27",
+    "end": "2027-02-27",
+    "city": "臺北市",
+    "venue": "D.D.Box 劇場(Date Day Box)"
+   },
+   {
+    "start": "2027-02-27",
+    "end": "2027-02-27",
+    "city": "臺北市",
+    "venue": "D.D.Box 劇場(Date Day Box)"
+   },
+   {
+    "start": "2027-02-27",
+    "end": "2027-02-27",
+    "city": "臺北市",
+    "venue": "D.D.Box 劇場(Date Day Box)"
+   },
+   {
+    "start": "2027-02-27",
+    "end": "2027-02-27",
+    "city": "臺北市",
+    "venue": "D.D.Box 劇場(Date Day Box)"
    }
   ],
   "text": "移動故事屋《故事歷險記》沉浸式互動體感親子劇場─演員演出場",
@@ -1302,7 +1288,7 @@
   "uid": "文化部:6973eb0b26b32454e437c3ec",
   "title": "桃園市土地公文化館常設展-201兒童互動空間",
   "url": "",
-  "org": "桃園市政府文化局、財團法人桃園市文化基金會",
+  "org": "財團法人桃園市文化基金會、桃園市政府文化局",
   "gov": true,
   "price": null,
   "age": null,
@@ -1654,28 +1640,6 @@
  },
  {
   "source": "觀光署",
-  "uid": "觀光署:Event_376430000A_007153",
-  "title": "中原文創聖誕節活動《逃跑薑餅人》",
-  "url": "",
-  "org": "交通部觀光署",
-  "gov": true,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-12-19",
-    "end": "2026-12-28",
-    "city": "桃園市",
-    "venue": "中壢區 中原文創園區14倉"
-   }
-  ],
-  "text": "中原文創聖誕節活動《逃跑薑餅人》 ￭相關細節可電洽中原文創園區(03-4333833#220)",
-  "kid_required": true
- },
- {
-  "source": "觀光署",
   "uid": "觀光署:Event_376540000A_006294",
   "title": "2027臺東跨年晚會-東漂去旅行",
   "url": "",
@@ -1760,28 +1724,6 @@
    }
   ],
   "text": "2026-2027 花蓮太平洋觀光節跨年演唱會 2026年的最後一夜，就來花蓮迎接嶄新的一年！「2026-2027花蓮太平洋觀光節跨年演唱會」將於12月31日晚間7點在花蓮市東大門廣場盛大登場！今年以「跨世代金曲、多元曲風碰撞、在地原創能量」為主軸，集結11組人氣歌手與樂團，從經典華語金曲、獨立搖滾到潮流嘻哈與原住民族音樂，帶來精彩的跨年音樂盛會。",
-  "kid_required": true
- },
- {
-  "source": "觀光署",
-  "uid": "觀光署:Event_376550000A_001182",
-  "title": "年末花流聖誕節",
-  "url": "",
-  "org": "交通部觀光署",
-  "gov": true,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-12-19",
-    "end": "2026-12-28",
-    "city": "花蓮縣",
-    "venue": "花蓮市 花蓮文創園區第19棟"
-   }
-  ],
-  "text": "年末花流聖誕節 今年還有什麼心願尚未實現嗎？「年末花流聖誕節」將於12月19日至27日在花蓮文創園區第19棟溫馨登場！今年花流基地邀請大家一起走進聖誕氛圍，將心中的願望寫下來，掛上聖誕樹，為即將到來的新年留下美好的期待與祝福。",
   "kid_required": true
  },
  {
@@ -2203,6 +2145,28 @@
   "kid_required": true
  },
  {
+  "source": "觀光署",
+  "uid": "觀光署:Event_A15010000H_082080",
+  "title": "2027馬祖擺暝文化祭",
+  "url": "https://www.facebook.com/culturematsu",
+  "org": "交通部觀光署",
+  "gov": true,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-02-27",
+    "end": "2027-03-18",
+    "city": "連江縣",
+    "venue": "北竿鄉 芹壁境鐵甲元帥廟"
+   }
+  ],
+  "text": "2027馬祖擺暝文化祭 擺暝文化為馬祖最具代表性的文化活動，極具獨特性，於2019年通過登錄文化部國家重要民俗之一。「擺暝（音ㄅㄟˇ ㄇㄢˋ）」是福州話，為「排夜」的意思，簡單來說就是在夜晚的時候排放供品祭神酬神，在每年的元宵節前後舉行，夜間各廟宇的神還會出宮繞境，以祈求全境平安。此習俗最早源自於福州長樂、連江一帶，流傳至馬祖成為一年當中最重要、最盛大且特有的節慶活動。",
+  "kid_required": true
+ },
+ {
   "source": "北市圖",
   "uid": "北市圖:E89672B52DFA43B0",
   "title": "南港分館「小方老師的親子摺紙課」",
@@ -2309,6 +2273,43 @@
    }
   ],
   "text": "親愛的國小一至六年級小朋友，恭喜你獲得參加「小博士信箱」資格，本館每月1日於各閱覽單位公布3道題目（低、中、高年級各1題），讓小朋友從館內圖書或電腦網路中查詢答案，每答對1題可得1點，並可以點數換取獎品，如圖書禮券、可愛造型文具等。本館特別為鼓勵持續踴躍參加「小博士信箱」，加碼推出「小博士勇闖知識黃金屋」活動，幸運小博士有機會獲得寶可夢各式好禮。這麼棒的活動，你一定不能錯過!\n一、\n活動期間：\n 1月1日至12月31日\n二、\n活動對象：\n凡持本館有效個人借閱證之滿6歲未滿13歲國小學童\n三、\n活動地點：\n總館、分館及民眾閱覽室（不含親子美育及啟明分館）\n四、\n活動內容：\n符合活動資格之國小學童於每一季(1至3月、4至6月、7至9月、10至12月)參加小博士信箱活動並答對6題者(以小博士信箱之答題紀錄為準)，即有機會抽中寶可夢各式好禮。另外，1至6月及9至12月答對17題以上者即有機會抽中Switch 2主機1臺搭配精選任天堂遊戲1套。\n五、\n活動辦法\n(一) 小博士信箱: \nhttps://reurl.cc/DA1OgN\n1.總館、分館及民眾閱覽室分屬12 個行政區，各區指定館每月 1",
+  "kid_required": false
+ },
+ {
+  "source": "新北圖",
+  "uid": "新北圖:11c3f8b2c73f4d6a97683d5b3e3ddbbd",
+  "title": "【林口區】「捷克奇『閱』記」寒期兒童閱讀推廣活動",
+  "url": "https://www.library.ntpc.gov.tw/singlehtml/ActvInfo?cntId=11c3f8b2c73f4d6a97683d5b3e3ddbbd",
+  "org": "新北市立圖書館",
+  "gov": true,
+  "price": 0,
+  "age": [
+   6,
+   12
+  ],
+  "reg_start": "2027-01-09",
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-01-21",
+    "end": "2027-01-21",
+    "city": "新北市",
+    "venue": "報名方式 講師 偶遇捷克: 走進捷克木偶世界 1 月23日 14:00-16:00 林口區李科永紀念圖書館 2 樓小學堂"
+   },
+   {
+    "start": "2027-02-21",
+    "end": "2027-02-21",
+    "city": "新北市",
+    "venue": "報名方式 講師 偶遇捷克: 走進捷克木偶世界 1 月23日 14:00-16:00 林口區李科永紀念圖書館 2 樓小學堂"
+   },
+   {
+    "start": "2027-01-23",
+    "end": "2027-01-23",
+    "city": "新北市",
+    "venue": "報名方式 講師 偶遇捷克: 走進捷克木偶世界 1 月23日 14:00-16:00 林口區李科永紀念圖書館 2 樓小學堂"
+   }
+  ],
+  "text": "article-page paging-content\">\n【林口區】「捷克奇『閱』記」寒期兒童閱讀推廣活動\n116\n年「捷克奇『閱』記」寒期兒童閱讀推廣活動\n配合國際書展「捷克」主題，透過靜態書展及動態研習，帶領讀者深入認識捷克的文學底蘊、藝術成就與獨特的東歐文化魅力。\n主題書展\n活動名稱\n日期\n辦理館別\n布拉格的書香漫步\n1/21-2/21\n林口分館\n林口西林圖書閱覽室\n八里分館\n八里龍形圖書閱覽室\n活動簡介:透過波希米亞風情的展場佈置，帶領讀者穿梭於捷克的經典文學、童書繪本、科普科幻與歷史藝術之間，\n沉浸於布拉格深厚的藝文底蘊與迷人的閱讀時光。\n二、研習班\n活動名稱\n日期\n時間\n辦理館別\n地點\n報名方式\n講師\n偶遇捷克：\n走進捷克木偶世界\n1\n月23日\n14:00-16:00\n林口區李科永紀念圖書館\n2\n樓小學堂\n網路報名\n預計於1/9開放報名\n許景棠\n活動簡介:捷克部分地方保留「送走摩蕾娜」的迎春習俗，以人偶象徵冬季或死亡，透過遊行及送走人偶的儀式，\n表達告別寒冬、迎接新生的心願。課程介紹季節與民俗的關係，再以自然素材製作春日人偶，\n讓孩子理解人們如何用故事迎接季節轉換。",
   "kid_required": false
  },
  {
@@ -3362,28 +3363,6 @@
  },
  {
   "source": "ACCUPASS",
-  "uid": "ACCUPASS:2612150659171648548438",
-  "title": "【臺中場】1/17 從零用錢到夢想:《親子金錢探險日》",
-  "url": "https://www.accupass.com/event/2612150659171648548438",
-  "org": "",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2027-01-17",
-    "end": "2027-01-17",
-    "city": "臺中市",
-    "venue": ""
-   }
-  ],
-  "text": "【台中場】1/17 從零用錢到夢想：《親子金錢探險日》 兒童財商",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
   "uid": "ACCUPASS:2612150723497911728600",
   "title": "【高雄場】2/20 從零用錢到夢想:《親子金錢探險日》",
   "url": "https://www.accupass.com/event/2612150723497911728600",
@@ -3406,9 +3385,9 @@
  },
  {
   "source": "ACCUPASS",
-  "uid": "ACCUPASS:2612150719061109132148",
-  "title": "【臺北場】2/20 從零用錢到夢想:《親子金錢探險日》",
-  "url": "https://www.accupass.com/event/2612150719061109132148",
+  "uid": "ACCUPASS:2612150659171648548438",
+  "title": "【臺中場】1/17 從零用錢到夢想:《親子金錢探險日》",
+  "url": "https://www.accupass.com/event/2612150659171648548438",
   "org": "",
   "gov": false,
   "price": null,
@@ -3417,13 +3396,13 @@
   "reg_end": null,
   "sessions": [
    {
-    "start": "2027-02-20",
-    "end": "2027-02-20",
-    "city": "臺北市",
+    "start": "2027-01-17",
+    "end": "2027-01-17",
+    "city": "臺中市",
     "venue": ""
    }
   ],
-  "text": "【台北場】2/20 從零用錢到夢想：《親子金錢探險日》 兒童財商",
+  "text": "【台中場】1/17 從零用錢到夢想：《親子金錢探險日》 兒童財商",
   "kid_required": true
  },
  {
@@ -3446,6 +3425,28 @@
    }
   ],
   "text": "【新竹場】2/20 從零用錢到夢想：《親子金錢探險日》 兒童財商",
+  "kid_required": true
+ },
+ {
+  "source": "ACCUPASS",
+  "uid": "ACCUPASS:2612150719061109132148",
+  "title": "【臺北場】2/20 從零用錢到夢想:《親子金錢探險日》",
+  "url": "https://www.accupass.com/event/2612150719061109132148",
+  "org": "",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-02-20",
+    "end": "2027-02-20",
+    "city": "臺北市",
+    "venue": ""
+   }
+  ],
+  "text": "【台北場】2/20 從零用錢到夢想：《親子金錢探險日》 兒童財商",
   "kid_required": true
  },
  {
@@ -3578,72 +3579,6 @@
    }
   ],
   "text": "免費線上｜職人講座｜ 該如何從生活中培養孩子自律學習能力 自律能力",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
-  "uid": "ACCUPASS:2612150800115924727400",
-  "title": "【免費線上親子互動場】原來,讓孩子愛上學習可以這麼簡單!魔數親子互動體驗課|12/23 科學場+1/15 數學場",
-  "url": "https://www.accupass.com/event/2612150800115924727400",
-  "org": "",
-  "gov": false,
-  "price": 0,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-12-18",
-    "end": "2027-01-15",
-    "city": "臺北市",
-    "venue": ""
-   }
-  ],
-  "text": "【免費線上親子互動場】原來，讓孩子愛上學習可以這麼簡單！魔數親子互動體驗課｜12/23 科學場＋1/15 數學場 科學",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
-  "uid": "ACCUPASS:2610031249482145892451",
-  "title": "2026-2027雙年賞蝶季系列活動|賞蝶親子體驗活動",
-  "url": "https://www.accupass.com/event/2610031249482145892451",
-  "org": "",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-11-21",
-    "end": "2027-01-16",
-    "city": "高雄市",
-    "venue": ""
-   }
-  ],
-  "text": "2026-2027雙年賞蝶季系列活動｜賞蝶親子體驗活動 賞蝶季",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
-  "uid": "ACCUPASS:2612240403527274421660",
-  "title": "閱讀好食光|2027-1月親子繪本故事時間",
-  "url": "https://www.accupass.com/event/2612240403527274421660",
-  "org": "",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-12-26",
-    "end": "2027-01-31",
-    "city": "桃園市",
-    "venue": ""
-   }
-  ],
-  "text": "閱讀好食光｜2027-1月親子繪本故事時間 繪本故事屋",
   "kid_required": true
  },
  {
@@ -3893,6 +3828,53 @@
  },
  {
   "source": "ACCUPASS",
+  "uid": "ACCUPASS:2611181531245762623090",
+  "title": "【2027冬季藝術兒童營】兔比的奇幻旅程|中西音樂體驗x戲劇課程x手作DIY",
+  "url": "https://www.accupass.com/event/2611181531245762623090",
+  "org": "",
+  "gov": false,
+  "price": null,
+  "age": [
+   6,
+   12
+  ],
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-01-21",
+    "end": "2027-01-22",
+    "city": "臺北市",
+    "venue": ""
+   }
+  ],
+  "text": "【2027冬季藝術兒童營】兔比的奇幻旅程｜中西音樂體驗x戲劇課程x手作DIY 國小",
+  "kid_required": true
+ },
+ {
+  "source": "ACCUPASS",
+  "uid": "ACCUPASS:2601270519191944182174",
+  "title": "【限時優惠】 兒童英語會話線上桌遊課 讓孩子情不自禁開口說英語",
+  "url": "https://www.accupass.com/event/2601270519191944182174",
+  "org": "",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2026-07-01",
+    "end": "2027-02-28",
+    "city": "臺北市",
+    "venue": ""
+   }
+  ],
+  "text": "【限時優惠】 兒童英語會話線上桌遊課 讓孩子情不自禁開口說英語 英語桌遊",
+  "kid_required": true
+ },
+ {
+  "source": "ACCUPASS",
   "uid": "ACCUPASS:2606290515531549583066",
   "title": "兒童成長管理免費講座:身高、過敏、專注力一次看懂",
   "url": "https://www.accupass.com/event/2606290515531549583066",
@@ -3959,6 +3941,28 @@
  },
  {
   "source": "ACCUPASS",
+  "uid": "ACCUPASS:2610031249482145892451",
+  "title": "2026-2027雙年賞蝶季系列活動|賞蝶親子體驗活動",
+  "url": "https://www.accupass.com/event/2610031249482145892451",
+  "org": "",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2026-11-21",
+    "end": "2027-01-16",
+    "city": "高雄市",
+    "venue": ""
+   }
+  ],
+  "text": "2026-2027雙年賞蝶季系列活動｜賞蝶親子體驗活動 賞蝶季",
+  "kid_required": true
+ },
+ {
+  "source": "ACCUPASS",
   "uid": "ACCUPASS:2612110209301077028223",
   "title": "《海洋奇遇 ‧ 英語故事屋》親子共讀活動",
   "url": "https://www.accupass.com/event/2612110209301077028223",
@@ -3977,6 +3981,50 @@
    }
   ],
   "text": "《海洋奇遇 ‧ 英語故事屋》親子共讀活動 親子英文共讀",
+  "kid_required": true
+ },
+ {
+  "source": "ACCUPASS",
+  "uid": "ACCUPASS:2612230808131877842370",
+  "title": "如何提升孩子的自信心",
+  "url": "https://www.accupass.com/event/2612230808131877842370",
+  "org": "",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2026-12-29",
+    "end": "2026-12-29",
+    "city": "臺北市",
+    "venue": ""
+   }
+  ],
+  "text": "如何提升孩子的自信心 提升自信",
+  "kid_required": true
+ },
+ {
+  "source": "ACCUPASS",
+  "uid": "ACCUPASS:2612240403527274421660",
+  "title": "閱讀好食光|2027-1月親子繪本故事時間",
+  "url": "https://www.accupass.com/event/2612240403527274421660",
+  "org": "",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2026-12-26",
+    "end": "2027-01-31",
+    "city": "桃園市",
+    "venue": ""
+   }
+  ],
+  "text": "閱讀好食光｜2027-1月親子繪本故事時間 繪本故事屋",
   "kid_required": true
  },
  {
@@ -4113,6 +4161,28 @@
  },
  {
   "source": "ACCUPASS",
+  "uid": "ACCUPASS:2612230331591643781175",
+  "title": "2027第四屆好年味市集-百人好年味,公園吃辦桌",
+  "url": "https://www.accupass.com/event/2612230331591643781175",
+  "org": "",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-01-16",
+    "end": "2027-01-16",
+    "city": "臺北市",
+    "venue": ""
+   }
+  ],
+  "text": "2027第四屆好年味市集-百人好年味，公園吃辦桌 古早味美食",
+  "kid_required": true
+ },
+ {
+  "source": "ACCUPASS",
   "uid": "ACCUPASS:2605110945261830943004",
   "title": "🎉聖誕開航~~ expo肖年頭家耶誕市集_南西場【築夢飛行所】🎉|誠品生活文創平臺expo",
   "url": "https://www.accupass.com/event/2605110945261830943004",
@@ -4153,28 +4223,6 @@
    }
   ],
   "text": "田邊的兌夢人書市集Diy(活字印刷、藏書票) 田邊的兌夢人",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
-  "uid": "ACCUPASS:2612080213011010382925",
-  "title": "【2026齊東繪本之森】✨歡迎大小朋友一起來玩!1/16(六)【小動物的冬日市集】Maruco 繪本主題展分享會《茶茶和可可的聖誕市集》來囉!聽故事、聊創作、手作小動物立體拼貼畫,還有作者簽書喔!",
-  "url": "https://www.accupass.com/event/2612080213011010382925",
-  "org": "",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2027-01-16",
-    "end": "2027-01-16",
-    "city": "臺北市",
-    "venue": ""
-   }
-  ],
-  "text": "【2026齊東繪本之森】✨歡迎大小朋友一起來玩！1/16(六)【小動物的冬日市集】Maruco 繪本主題展分享會《茶茶和可可的聖誕市集》來囉！聽故事、聊創作、手作小動物立體拼貼畫，還有作者簽書喔！ 新書分享會",
   "kid_required": true
  },
  {
@@ -4245,28 +4293,6 @@
  },
  {
   "source": "ACCUPASS",
-  "uid": "ACCUPASS:2610221128283047139960",
-  "title": "【飛吧!猛禽】一起認識臺灣猛禽!里仁誠食市集生態策展",
-  "url": "https://www.accupass.com/event/2610221128283047139960",
-  "org": "",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-10-23",
-    "end": "2027-04-30",
-    "city": "臺北市",
-    "venue": ""
-   }
-  ],
-  "text": "【飛吧！猛禽】一起認識台灣猛禽！里仁誠食市集生態策展 台灣猛禽研究會",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
   "uid": "ACCUPASS:2610030806245315592890",
   "title": "[專人帶隊體驗] 行動代號:未盡之愛|西門町HIV戶外實境解謎",
   "url": "https://www.accupass.com/event/2610030806245315592890",
@@ -4285,28 +4311,6 @@
    }
   ],
   "text": "[專人帶隊體驗] 行動代號：未盡之愛｜西門町HIV戶外實境解謎 實境遊戲",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
-  "uid": "ACCUPASS:2610020808155120683930",
-  "title": "🌴【高雄戶外體驗】微風景攝影散步任務|邊走邊拍邊聊 × 認識不同「E / I」異性",
-  "url": "https://www.accupass.com/event/2610020808155120683930",
-  "org": "",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2027-02-06",
-    "end": "2027-02-07",
-    "city": "高雄市",
-    "venue": ""
-   }
-  ],
-  "text": "🌴【高雄戶外體驗】微風景攝影散步任務｜邊走邊拍邊聊 × 認識不同「E / I」異性 學習",
   "kid_required": true
  },
  {
@@ -4355,6 +4359,28 @@
  },
  {
   "source": "ACCUPASS",
+  "uid": "ACCUPASS:2610020808155120683930",
+  "title": "🌴【高雄戶外體驗】微風景攝影散步任務|邊走邊拍邊聊 × 認識不同「E / I」異性",
+  "url": "https://www.accupass.com/event/2610020808155120683930",
+  "org": "",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-02-06",
+    "end": "2027-02-07",
+    "city": "高雄市",
+    "venue": ""
+   }
+  ],
+  "text": "🌴【高雄戶外體驗】微風景攝影散步任務｜邊走邊拍邊聊 × 認識不同「E / I」異性 學習",
+  "kid_required": true
+ },
+ {
+  "source": "ACCUPASS",
   "uid": "ACCUPASS:2611050905111628911263",
   "title": "Starbucks Wave 跨年活動 | 咖啡奇幻嘉年華",
   "url": "https://www.accupass.com/event/2611050905111628911263",
@@ -4373,6 +4399,28 @@
    }
   ],
   "text": "Starbucks Wave 跨年活動 | 咖啡奇幻嘉年華 跨年音樂會",
+  "kid_required": true
+ },
+ {
+  "source": "ACCUPASS",
+  "uid": "ACCUPASS:2609010906082513196150",
+  "title": "2027 臺灣兩棲爬蟲特寵嘉年華-臺北花博新春場-",
+  "url": "https://www.accupass.com/event/2609010906082513196150",
+  "org": "",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-02-12",
+    "end": "2027-02-14",
+    "city": "臺北市",
+    "venue": ""
+   }
+  ],
+  "text": "2027 台灣兩棲爬蟲特寵嘉年華-台北花博新春場- 守宮",
   "kid_required": true
  },
  {
@@ -4484,6 +4532,29 @@
   ],
   "text": "臺灣新年數鳥嘉年華 NYBC Taiwan－2027觀霧樣區 觀霧國家森林遊樂區",
   "kid_required": true
+ },
+ {
+  "source": "花博公園",
+  "uid": "花博公園:4660",
+  "title": "天使冬季嘉年華",
+  "url": "https://www.expopark.taipei/News_Photo_Content.aspx?n=247&sms=9029&s=4660",
+  "org": "臺北市會展產業發展基金會",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2026-12-22",
+    "end": "2027-01-24",
+    "city": "臺北市",
+    "venue": "花博公園"
+   }
+  ],
+  "text": "售票入場 天使冬季嘉年華 藝文活動 115-12-22 ~ 116-01-24 09:00 - 18:00 | 周一休館 天使生活館 開放時間 展覽亮點 交通與提醒 Information 活動說明 同一株蝴蝶蘭，放在素色陶器裡，或擺在深色原木桌上，看起來有什麼不同？花博公園新生園區的天使生活館以「莫內花園」為背景，在「天使冬季嘉年華」裡，用花卉、陶藝、家具與數位藝術，呈現臺灣當代生活美學。 和親友一起來，不妨各自挑一個最想搬回家的角落。有人先看見花色，有人偏愛木紋，坐下來喝杯茶，交換彼此拍下的風景，也是逛展的樂趣。 開放時間與入場方式 活動期間 2026 年 12 月 22 日（二）至 20",
+  "kid_required": true,
+  "outing_hint": false
  },
  {
   "source": "花博公園",
@@ -4625,6 +4696,29 @@
  },
  {
   "source": "花博公園",
+  "uid": "花博公園:4658",
+  "title": "花博農民市集‧TAIPEI EXPO‧Far...",
+  "url": "https://www.expopark.taipei/News_Photo_Content.aspx?n=247&sms=9029&s=4658",
+  "org": "臺北市會展產業發展基金會",
+  "gov": false,
+  "price": 0,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-02-27",
+    "end": "2027-02-28",
+    "city": "臺北市",
+    "venue": "花博公園 長廊廣場"
+   }
+  ],
+  "text": "自由入場 花博農民市集‧TAIPEI EXPO‧Far... 市集活動 116-02-27 ~ 116-02-28 1000 - 1800 長廊廣場 活動時間 交通與提醒 Information 活動說明 自由入場 週末的採買清單，也能是一趟認識產地的小旅行。花博農民市集位於花博公園圓山園區長廊廣場，來自臺灣各地的農民與農會帶來蔬果、農產加工品及地方農特產品，讓平常下廚的家庭、喜歡尋找地方風味的旅人，都能在城市裡逛逛不同產地的收成。 從日常採買到年節送禮，可依家中需要安排逛市集的行程。挑選時不妨多問一句：「這個怎麼挑？買回家怎麼保存？」和攤主聊聊品種、產地與料理方式，再決定適合自己的份量。帶孩",
+  "kid_required": true,
+  "outing_hint": true
+ },
+ {
+  "source": "花博公園",
   "uid": "花博公園:4657",
   "title": "花博農民市集‧TAIPEI EXPO‧Far...",
   "url": "https://www.expopark.taipei/News_Photo_Content.aspx?n=247&sms=9029&s=4657",
@@ -4645,5 +4739,27 @@
   "text": "自由入場 花博農民市集‧TAIPEI EXPO‧Far... 市集活動 116-02-20 ~ 116-02-21 1000 - 1800 長廊廣場 活動時間 交通與提醒 Information 活動說明 自由入場 週末的採買清單，也能是一趟認識產地的小旅行。花博農民市集位於花博公園圓山園區長廊廣場，來自臺灣各地的農民與農會帶來蔬果、農產加工品及地方農特產品，讓平常下廚的家庭、喜歡尋找地方風味的旅人，都能在城市裡逛逛不同產地的收成。 從日常採買到年節送禮，可依家中需要安排逛市集的行程。挑選時不妨多問一句：「這個怎麼挑？買回家怎麼保存？」和攤主聊聊品種、產地與料理方式，再決定適合自己的份量。帶孩",
   "kid_required": true,
   "outing_hint": true
+ },
+ {
+  "source": "華山1914",
+  "uid": "華山1914:2027濕地日坔市集－一方水土%20萬種生活",
+  "title": "2027濕地日坔市集-一方水土 萬種生活",
+  "url": "https://www.huashan1914.com/exhibition/2027%E6%BF%95%E5%9C%B0%E6%97%A5%E5%9D%94%E5%B8%82%E9%9B%86%EF%BC%8D%E4%B8%80%E6%96%B9%E6%B0%B4%E5%9C%9F%2520%E8%90%AC%E7%A8%AE%E7%94%9F%E6%B4%BB",
+  "org": "華山1914文化創意產業園區",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-01-09",
+    "end": "2027-01-10",
+    "city": "臺北市",
+    "venue": "華山1914 華山劇場 / 忠孝三角"
+   }
+  ],
+  "text": "2027濕地日坔市集－一方水土 萬種生活",
+  "kid_required": true
  }
 ]
