@@ -857,6 +857,36 @@
     "end": "2027-02-27",
     "city": "臺北市",
     "venue": "D.D.Box 劇場(Date Day Box)"
+   },
+   {
+    "start": "2027-02-28",
+    "end": "2027-02-28",
+    "city": "臺北市",
+    "venue": "D.D.Box 劇場(Date Day Box)"
+   },
+   {
+    "start": "2027-02-28",
+    "end": "2027-02-28",
+    "city": "臺北市",
+    "venue": "D.D.Box 劇場(Date Day Box)"
+   },
+   {
+    "start": "2027-02-28",
+    "end": "2027-02-28",
+    "city": "臺北市",
+    "venue": "D.D.Box 劇場(Date Day Box)"
+   },
+   {
+    "start": "2027-02-28",
+    "end": "2027-02-28",
+    "city": "臺北市",
+    "venue": "D.D.Box 劇場(Date Day Box)"
+   },
+   {
+    "start": "2027-02-28",
+    "end": "2027-02-28",
+    "city": "臺北市",
+    "venue": "D.D.Box 劇場(Date Day Box)"
    }
   ],
   "text": "移動故事屋《故事歷險記》沉浸式互動體感親子劇場─演員演出場",
@@ -1045,7 +1075,7 @@
   "reg_end": null,
   "sessions": [
    {
-    "start": "2026-12-29",
+    "start": "2026-12-30",
     "end": "2028-12-31",
     "city": "臺中市",
     "venue": "人類文化廳二樓"
@@ -1227,7 +1257,7 @@
   "reg_end": null,
   "sessions": [
    {
-    "start": "2026-12-29",
+    "start": "2026-12-30",
     "end": "2028-12-31",
     "city": "臺中市",
     "venue": "人類文化廳二樓"
@@ -2277,39 +2307,54 @@
  },
  {
   "source": "新北圖",
-  "uid": "新北圖:11c3f8b2c73f4d6a97683d5b3e3ddbbd",
-  "title": "【林口區】「捷克奇『閱』記」寒期兒童閱讀推廣活動",
-  "url": "https://www.library.ntpc.gov.tw/singlehtml/ActvInfo?cntId=11c3f8b2c73f4d6a97683d5b3e3ddbbd",
+  "uid": "新北圖:3e94962d442a42de9e63886ea737fcb0",
+  "title": "【新店分館】116年1月社區學堂 - 01/20、01/27(三) 羊羊得意手作(以兩場全程參與為優先)",
+  "url": "https://www.library.ntpc.gov.tw/singlehtml/ActvInfo?cntId=3e94962d442a42de9e63886ea737fcb0",
   "org": "新北市立圖書館",
   "gov": true,
   "price": 0,
-  "age": [
-   6,
-   12
-  ],
-  "reg_start": "2027-01-09",
+  "age": null,
+  "reg_start": null,
   "reg_end": null,
   "sessions": [
    {
-    "start": "2027-01-21",
-    "end": "2027-01-21",
+    "start": "2027-01-20",
+    "end": "2027-01-20",
     "city": "新北市",
-    "venue": "報名方式 講師 偶遇捷克: 走進捷克木偶世界 1 月23日 14:00-16:00 林口區李科永紀念圖書館 2 樓小學堂"
+    "venue": "新店分館3樓多功能教室(新北市新店區北新路三段105巷2號3樓)"
    },
    {
-    "start": "2027-02-21",
-    "end": "2027-02-21",
+    "start": "2027-01-27",
+    "end": "2027-01-27",
     "city": "新北市",
-    "venue": "報名方式 講師 偶遇捷克: 走進捷克木偶世界 1 月23日 14:00-16:00 林口區李科永紀念圖書館 2 樓小學堂"
+    "venue": "新店分館3樓多功能教室(新北市新店區北新路三段105巷2號3樓)"
    },
    {
-    "start": "2027-01-23",
-    "end": "2027-01-23",
+    "start": "2027-01-20",
+    "end": "2027-01-20",
     "city": "新北市",
-    "venue": "報名方式 講師 偶遇捷克: 走進捷克木偶世界 1 月23日 14:00-16:00 林口區李科永紀念圖書館 2 樓小學堂"
+    "venue": "新店分館3樓多功能教室(新北市新店區北新路三段105巷2號3樓)"
+   },
+   {
+    "start": "2027-01-27",
+    "end": "2027-01-27",
+    "city": "新北市",
+    "venue": "新店分館3樓多功能教室(新北市新店區北新路三段105巷2號3樓)"
+   },
+   {
+    "start": "2027-01-20",
+    "end": "2027-01-20",
+    "city": "新北市",
+    "venue": "新店分館3樓多功能教室(新北市新店區北新路三段105巷2號3樓)"
+   },
+   {
+    "start": "2027-01-27",
+    "end": "2027-01-27",
+    "city": "新北市",
+    "venue": "新店分館3樓多功能教室(新北市新店區北新路三段105巷2號3樓)"
    }
   ],
-  "text": "article-page paging-content\">\n【林口區】「捷克奇『閱』記」寒期兒童閱讀推廣活動\n116\n年「捷克奇『閱』記」寒期兒童閱讀推廣活動\n配合國際書展「捷克」主題，透過靜態書展及動態研習，帶領讀者深入認識捷克的文學底蘊、藝術成就與獨特的東歐文化魅力。\n主題書展\n活動名稱\n日期\n辦理館別\n布拉格的書香漫步\n1/21-2/21\n林口分館\n林口西林圖書閱覽室\n八里分館\n八里龍形圖書閱覽室\n活動簡介:透過波希米亞風情的展場佈置，帶領讀者穿梭於捷克的經典文學、童書繪本、科普科幻與歷史藝術之間，\n沉浸於布拉格深厚的藝文底蘊與迷人的閱讀時光。\n二、研習班\n活動名稱\n日期\n時間\n辦理館別\n地點\n報名方式\n講師\n偶遇捷克：\n走進捷克木偶世界\n1\n月23日\n14:00-16:00\n林口區李科永紀念圖書館\n2\n樓小學堂\n網路報名\n預計於1/9開放報名\n許景棠\n活動簡介:捷克部分地方保留「送走摩蕾娜」的迎春習俗，以人偶象徵冬季或死亡，透過遊行及送走人偶的儀式，\n表達告別寒冬、迎接新生的心願。課程介紹季節與民俗的關係，再以自然素材製作春日人偶，\n讓孩子理解人們如何用故事迎接季節轉換。",
+  "text": "article-page paging-content\">\n【新店分館】116年1月社區學堂 - 01/20、01/27(三) 羊羊得意手作（以兩場全程參與為優先）\n【新店分館】116年1月社區學堂 - 01/20、01/27(三) 羊羊得意手作（以兩場全程參與為優先）\n社區學堂由新店分館一群具熱誠的志工，分享其所學所好，與您一同互動交流。\n1/20、1/27(三) 14:00-16:00 羊羊得意手作\n（上、下場）\n迎接116羊年，以扭扭棒做成可愛賀年小羊，帶給您順遂的一整年。\n請自備：保麗龍膠、剪刀、打火機、鑷子（建議使用尖頭）、2張A4回收紙（一面為白色）\n分享者：晴天\n即日起網路報名 \nhttps://reurl.cc/vogzDN\n 限20名（全程參為優先）\n 活動地點：新店分館3樓多功能教室（新北市新店區北新路三段105巷2號3樓）\n 聯絡電話：(02)2918-3181#230",
   "kid_required": false
  },
  {
@@ -2367,7 +2412,44 @@
     "venue": "新北市青少年圖書館"
    }
   ],
-  "text": "article-page paging-content\">\n【新北市青少年圖書館】116年1月活動總覽\n🌅.｡:🥂･*°♫ \n1月活動總覽\n °*･🎇.｡✨\n展覽\n1/9(六)-1/30(六)開館時間\n童畫・童話──孩子的創作世界\n書展\n活動詳情\n1/2(六)-1/31(日)開館時間\n主題書展「綠意派送」\n兒童書展「好書，發芽」\n青少年書展「SPRING INTO ACTION！春日行動計畫」\n🌈 \n彩虹故事屋\n 📖\n🎬 \n週六電影院\n 🎥\n研習班\n1/22(五)14:00-16:00\n捷克彩蛋奇遇記\n1/23(六)14:00-16:00\n「玩皮小羊」皮革證件套\n1/27(三)14:00-16:00\n捷克玻璃珠手鍊DIY\n1/30(六)14:00-16:00\n「羊羊得意」皮革鑰匙圈\n假日派對樂遊\n1/29(五)14:00-16:00\n桌遊《動文字》\n🎮\n2樓創新學習中心暨電競館 · 1月不開放的時間\n🕹️\n1/22(五)13:00-16:00\n全館不開放\n1/23(六)13:00-16:00\n1/27(三)13:00-16:00\n1/29(五)13:00-16:00\n僅創新中心不開放\n",
+  "text": "article-page paging-content\">\n【新北市青少年圖書館】116年1月活動總覽\n🌅.｡:🥂･*°♫ \n1月活動總覽\n °*･🎇.｡✨\n展覽\n1/9(六)-1/30(六)開館時間\n童畫・童話──孩子的創作世界\n書展\n活動詳情\n1/2(六)-1/31(日)開館時間\n主題書展「綠意派送」\n兒童書展「好書，發芽」\n青少年書展「SPRING INTO ACTION！春日行動計畫」\n🌈 \n彩虹故事屋\n 📖\n🎬 \n週六電影院\n 🎥\n研習班\n1/22(五)14:00-16:00\n捷克彩蛋奇遇記\n1/23(六)14:00-16:00\n「玩皮小羊」皮革證件套\n1/27(三)14:00-16:00\n捷克玻璃珠手鍊DIY\n1/30(六)14:00-16:00\n「羊羊得意」皮革鑰匙圈\n寒假派對樂遊\n1/29(五)14:00-16:00\n桌遊《動文字》\n🎮\n2樓創新學習中心暨電競館 · 1月不開放的時間\n🕹️\n1/22(五)13:00-16:00\n全館不開放\n1/23(六)13:00-16:00\n1/27(三)13:00-16:00\n1/29(五)13:00-16:00\n僅創新中心不開放\n",
+  "kid_required": false
+ },
+ {
+  "source": "新北圖",
+  "uid": "新北圖:11c3f8b2c73f4d6a97683d5b3e3ddbbd",
+  "title": "【林口區】「捷克奇『閱』記」寒期兒童閱讀推廣活動",
+  "url": "https://www.library.ntpc.gov.tw/singlehtml/ActvInfo?cntId=11c3f8b2c73f4d6a97683d5b3e3ddbbd",
+  "org": "新北市立圖書館",
+  "gov": true,
+  "price": 0,
+  "age": [
+   6,
+   12
+  ],
+  "reg_start": "2027-01-09",
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-01-21",
+    "end": "2027-01-21",
+    "city": "新北市",
+    "venue": "報名方式 講師 偶遇捷克: 走進捷克木偶世界 1 月23日 14:00-16:00 林口區李科永紀念圖書館 2 樓小學堂"
+   },
+   {
+    "start": "2027-02-21",
+    "end": "2027-02-21",
+    "city": "新北市",
+    "venue": "報名方式 講師 偶遇捷克: 走進捷克木偶世界 1 月23日 14:00-16:00 林口區李科永紀念圖書館 2 樓小學堂"
+   },
+   {
+    "start": "2027-01-23",
+    "end": "2027-01-23",
+    "city": "新北市",
+    "venue": "報名方式 講師 偶遇捷克: 走進捷克木偶世界 1 月23日 14:00-16:00 林口區李科永紀念圖書館 2 樓小學堂"
+   }
+  ],
+  "text": "article-page paging-content\">\n【林口區】「捷克奇『閱』記」寒期兒童閱讀推廣活動\n116\n年「捷克奇『閱』記」寒期兒童閱讀推廣活動\n配合國際書展「捷克」主題，透過靜態書展及動態研習，帶領讀者深入認識捷克的文學底蘊、藝術成就與獨特的東歐文化魅力。\n主題書展\n活動名稱\n日期\n辦理館別\n布拉格的書香漫步\n1/21-2/21\n林口分館\n林口西林圖書閱覽室\n八里分館\n八里龍形圖書閱覽室\n活動簡介:透過波希米亞風情的展場佈置，帶領讀者穿梭於捷克的經典文學、童書繪本、科普科幻與歷史藝術之間，\n沉浸於布拉格深厚的藝文底蘊與迷人的閱讀時光。\n二、研習班\n活動名稱\n日期\n時間\n辦理館別\n地點\n報名方式\n講師\n偶遇捷克：\n走進捷克木偶世界\n1\n月23日\n14:00-16:00\n林口區李科永紀念圖書館\n2\n樓小學堂\n網路報名\n預計於1/9開放報名\n許景棠\n活動簡介:捷克部分地方保留「送走摩蕾娜」的迎春習俗，以人偶象徵冬季或死亡，透過遊行及送走人偶的儀式，\n表達告別寒冬、迎接新生的心願。課程介紹季節與民俗的關係，再以自然素材製作春日人偶，\n讓孩子理解人們如何用故事迎接季節轉換。",
   "kid_required": false
  },
  {
@@ -2737,6 +2819,28 @@
  },
  {
   "source": "科教館",
+  "uid": "科教館:0000008191",
+  "title": "五力全開,師大理學院大師科學探索營",
+  "url": "https://estore.ntsec.gov.tw/classDetail.aspx?CLASS_NUM=0000008191",
+  "org": "國立臺灣科學教育館",
+  "gov": true,
+  "price": 7500,
+  "age": null,
+  "reg_start": "2026-12-11",
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-01-21",
+    "end": "2027-01-23",
+    "city": "臺北市",
+    "venue": "國立臺灣科學教育館"
+   }
+  ],
+  "text": "五力全開，師大理學院大師科學探索營\n僅供參考,實際內容將以開課後為主,且主辦單位保有修改或刪除之權利。",
+  "kid_required": false
+ },
+ {
+  "source": "科教館",
   "uid": "科教館:0000008197",
   "title": "機率遊戲科學一日營",
   "url": "https://estore.ntsec.gov.tw/classDetail.aspx?CLASS_NUM=0000008197",
@@ -2758,28 +2862,6 @@
    }
   ],
   "text": "機率遊戲科學一日營\n之權利。",
-  "kid_required": false
- },
- {
-  "source": "科教館",
-  "uid": "科教館:0000008191",
-  "title": "五力全開,師大理學院大師科學探索營",
-  "url": "https://estore.ntsec.gov.tw/classDetail.aspx?CLASS_NUM=0000008191",
-  "org": "國立臺灣科學教育館",
-  "gov": true,
-  "price": 7500,
-  "age": null,
-  "reg_start": "2026-12-11",
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2027-01-21",
-    "end": "2027-01-23",
-    "city": "臺北市",
-    "venue": "國立臺灣科學教育館"
-   }
-  ],
-  "text": "五力全開，師大理學院大師科學探索營\n僅供參考,實際內容將以開課後為主,且主辦單位保有修改或刪除之權利。",
   "kid_required": false
  },
  {
@@ -2906,17 +2988,17 @@
  },
  {
   "source": "科教館",
-  "uid": "科教館:0000008180",
-  "title": "智高積木-Micro:bit機器人",
-  "url": "https://estore.ntsec.gov.tw/classDetail.aspx?CLASS_NUM=0000008180",
+  "uid": "科教館:0000008162",
+  "title": "足球無人機競技訓練A (含無人機一臺)",
+  "url": "https://estore.ntsec.gov.tw/classDetail.aspx?CLASS_NUM=0000008162",
   "org": "國立臺灣科學教育館",
   "gov": true,
-  "price": 4000,
+  "price": 8800,
   "age": [
    6,
    12
   ],
-  "reg_start": "2026-10-16",
+  "reg_start": "2026-10-15",
   "reg_end": null,
   "sessions": [
    {
@@ -2926,32 +3008,7 @@
     "venue": "國立臺灣科學教育館"
    }
   ],
-  "text": "智高積木-Micro:bit機器人\n相關問題請洽02-6610-1234#1509吳小姐。",
-  "kid_required": false
- },
- {
-  "source": "科教館",
-  "uid": "科教館:0000008169",
-  "title": "STEAM科學星際戰",
-  "url": "https://estore.ntsec.gov.tw/classDetail.aspx?CLASS_NUM=0000008169",
-  "org": "國立臺灣科學教育館",
-  "gov": true,
-  "price": 4000,
-  "age": [
-   6,
-   12
-  ],
-  "reg_start": "2026-10-16",
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2027-02-01",
-    "end": "2027-02-03",
-    "city": "臺北市",
-    "venue": "國立臺灣科學教育館"
-   }
-  ],
-  "text": "STEAM科學星際戰\n1.拉線賽車",
+  "text": "足球無人機競技訓練Ａ (含無人機一台)\n僅供參考,實際內容將以開課後為主,且主辦單位保有修改或刪除之權利。",
   "kid_required": false
  },
  {
@@ -3031,6 +3088,31 @@
  },
  {
   "source": "科教館",
+  "uid": "科教館:0000008180",
+  "title": "智高積木-Micro:bit機器人",
+  "url": "https://estore.ntsec.gov.tw/classDetail.aspx?CLASS_NUM=0000008180",
+  "org": "國立臺灣科學教育館",
+  "gov": true,
+  "price": 4000,
+  "age": [
+   6,
+   12
+  ],
+  "reg_start": "2026-10-16",
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-02-01",
+    "end": "2027-02-03",
+    "city": "臺北市",
+    "venue": "國立臺灣科學教育館"
+   }
+  ],
+  "text": "智高積木-Micro:bit機器人\n相關問題請洽02-6610-1234#1509吳小姐。",
+  "kid_required": false
+ },
+ {
+  "source": "科教館",
   "uid": "科教館:0000008165",
   "title": "【寒假營隊】初階邏輯-Artec程式機器人",
   "url": "https://estore.ntsec.gov.tw/classDetail.aspx?CLASS_NUM=0000008165",
@@ -3106,17 +3188,17 @@
  },
  {
   "source": "科教館",
-  "uid": "科教館:0000008162",
-  "title": "足球無人機競技訓練A (含無人機一臺)",
-  "url": "https://estore.ntsec.gov.tw/classDetail.aspx?CLASS_NUM=0000008162",
+  "uid": "科教館:0000008169",
+  "title": "STEAM科學星際戰",
+  "url": "https://estore.ntsec.gov.tw/classDetail.aspx?CLASS_NUM=0000008169",
   "org": "國立臺灣科學教育館",
   "gov": true,
-  "price": 8800,
+  "price": 4000,
   "age": [
    6,
    12
   ],
-  "reg_start": "2026-10-15",
+  "reg_start": "2026-10-16",
   "reg_end": null,
   "sessions": [
    {
@@ -3126,7 +3208,7 @@
     "venue": "國立臺灣科學教育館"
    }
   ],
-  "text": "足球無人機競技訓練Ａ (含無人機一台)\n僅供參考,實際內容將以開課後為主,且主辦單位保有修改或刪除之權利。",
+  "text": "STEAM科學星際戰\n1.拉線賽車",
   "kid_required": false
  },
  {
@@ -3363,74 +3445,8 @@
  },
  {
   "source": "ACCUPASS",
-  "uid": "ACCUPASS:2612150723497911728600",
-  "title": "【高雄場】2/20 從零用錢到夢想:《親子金錢探險日》",
-  "url": "https://www.accupass.com/event/2612150723497911728600",
-  "org": "",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2027-02-20",
-    "end": "2027-02-20",
-    "city": "高雄市",
-    "venue": ""
-   }
-  ],
-  "text": "【高雄場】2/20 從零用錢到夢想：《親子金錢探險日》 兒童財商",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
-  "uid": "ACCUPASS:2612150659171648548438",
-  "title": "【臺中場】1/17 從零用錢到夢想:《親子金錢探險日》",
-  "url": "https://www.accupass.com/event/2612150659171648548438",
-  "org": "",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2027-01-17",
-    "end": "2027-01-17",
-    "city": "臺中市",
-    "venue": ""
-   }
-  ],
-  "text": "【台中場】1/17 從零用錢到夢想：《親子金錢探險日》 兒童財商",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
-  "uid": "ACCUPASS:2612180558411368011889",
-  "title": "【新竹場】2/20 從零用錢到夢想:《親子金錢探險日》",
-  "url": "https://www.accupass.com/event/2612180558411368011889",
-  "org": "",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2027-02-20",
-    "end": "2027-02-20",
-    "city": "新竹市",
-    "venue": ""
-   }
-  ],
-  "text": "【新竹場】2/20 從零用錢到夢想：《親子金錢探險日》 兒童財商",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
   "uid": "ACCUPASS:2612150719061109132148",
-  "title": "【臺北場】2/20 從零用錢到夢想:《親子金錢探險日》",
+  "title": "【臺北場・大童場 小三-小六】2/20 從零用錢到夢想:《親子金錢探險日》",
   "url": "https://www.accupass.com/event/2612150719061109132148",
   "org": "",
   "gov": false,
@@ -3446,14 +3462,14 @@
     "venue": ""
    }
   ],
-  "text": "【台北場】2/20 從零用錢到夢想：《親子金錢探險日》 兒童財商",
+  "text": "【台北場・大童場 小三-小六】2/20 從零用錢到夢想：《親子金錢探險日》 兒童財商",
   "kid_required": true
  },
  {
   "source": "ACCUPASS",
-  "uid": "ACCUPASS:2612150514072274615880",
-  "title": "【臺北場】1/16 從零用錢到夢想:《親子金錢探險日》",
-  "url": "https://www.accupass.com/event/2612150514072274615880",
+  "uid": "ACCUPASS:2612150723497911728600",
+  "title": "【高雄場・小童場 中班-小二】2/20 從零用錢到夢想:《親子金錢探險日》",
+  "url": "https://www.accupass.com/event/2612150723497911728600",
   "org": "",
   "gov": false,
   "price": null,
@@ -3462,13 +3478,57 @@
   "reg_end": null,
   "sessions": [
    {
-    "start": "2027-01-16",
-    "end": "2027-01-16",
-    "city": "臺北市",
+    "start": "2027-02-20",
+    "end": "2027-02-20",
+    "city": "高雄市",
     "venue": ""
    }
   ],
-  "text": "【台北場】1/16 從零用錢到夢想：《親子金錢探險日》 兒童財商",
+  "text": "【高雄場・小童場 中班-小二】2/20 從零用錢到夢想：《親子金錢探險日》 兒童財商",
+  "kid_required": true
+ },
+ {
+  "source": "ACCUPASS",
+  "uid": "ACCUPASS:2612150659171648548438",
+  "title": "【臺中場・大童場 小三-小六】1/17 從零用錢到夢想:《親子金錢探險日》",
+  "url": "https://www.accupass.com/event/2612150659171648548438",
+  "org": "",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-01-17",
+    "end": "2027-01-17",
+    "city": "臺中市",
+    "venue": ""
+   }
+  ],
+  "text": "【台中場・大童場 小三-小六】1/17 從零用錢到夢想：《親子金錢探險日》 兒童財商",
+  "kid_required": true
+ },
+ {
+  "source": "ACCUPASS",
+  "uid": "ACCUPASS:2612180558411368011889",
+  "title": "【新竹場・大童場 小三-小六】2/20 從零用錢到夢想:《親子金錢探險日》",
+  "url": "https://www.accupass.com/event/2612180558411368011889",
+  "org": "",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-02-20",
+    "end": "2027-02-20",
+    "city": "新竹市",
+    "venue": ""
+   }
+  ],
+  "text": "【新竹場・大童場 小三-小六】2/20 從零用錢到夢想：《親子金錢探險日》 兒童財商",
   "kid_required": true
  },
  {
@@ -3495,6 +3555,28 @@
  },
  {
   "source": "ACCUPASS",
+  "uid": "ACCUPASS:2612150514072274615880",
+  "title": "【臺北場・大童場 小三-小六】1/16 從零用錢到夢想:《親子金錢探險日》",
+  "url": "https://www.accupass.com/event/2612150514072274615880",
+  "org": "",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-01-16",
+    "end": "2027-01-16",
+    "city": "臺北市",
+    "venue": ""
+   }
+  ],
+  "text": "【台北場・大童場 小三-小六】1/16 從零用錢到夢想：《親子金錢探險日》 兒童財商",
+  "kid_required": true
+ },
+ {
+  "source": "ACCUPASS",
   "uid": "ACCUPASS:2612161042401403622460",
   "title": "小小美容師親子體驗營",
   "url": "https://www.accupass.com/event/2612161042401403622460",
@@ -3513,6 +3595,28 @@
    }
   ],
   "text": "小小美容師親子體驗營 兒童職業體",
+  "kid_required": true
+ },
+ {
+  "source": "ACCUPASS",
+  "uid": "ACCUPASS:2611240935541310462905",
+  "title": "《愛與陪伴|親子瑜伽課》一大一小・孩子 3–6 歲|8 堂",
+  "url": "https://www.accupass.com/event/2611240935541310462905",
+  "org": "",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-01-08",
+    "end": "2027-03-19",
+    "city": "新竹縣",
+    "venue": ""
+   }
+  ],
+  "text": "《愛與陪伴｜親子瑜伽課》一大一小・孩子 3–6 歲｜8 堂 親子共學",
   "kid_required": true
  },
  {
@@ -3557,28 +3661,6 @@
    }
   ],
   "text": "伊萊克斯親子廚房:財福雙全大禮包 兒童烘焙",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
-  "uid": "ACCUPASS:2612210619296738318490",
-  "title": "免費線上|職人講座| 該如何從生活中培養孩子自律學習能力",
-  "url": "https://www.accupass.com/event/2612210619296738318490",
-  "org": "",
-  "gov": false,
-  "price": 0,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2027-01-08",
-    "end": "2027-01-08",
-    "city": "臺北市",
-    "venue": ""
-   }
-  ],
-  "text": "免費線上｜職人講座｜ 該如何從生活中培養孩子自律學習能力 自律能力",
   "kid_required": true
  },
  {
@@ -3853,28 +3935,6 @@
  },
  {
   "source": "ACCUPASS",
-  "uid": "ACCUPASS:2601270519191944182174",
-  "title": "【限時優惠】 兒童英語會話線上桌遊課 讓孩子情不自禁開口說英語",
-  "url": "https://www.accupass.com/event/2601270519191944182174",
-  "org": "",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-07-01",
-    "end": "2027-02-28",
-    "city": "臺北市",
-    "venue": ""
-   }
-  ],
-  "text": "【限時優惠】 兒童英語會話線上桌遊課 讓孩子情不自禁開口說英語 英語桌遊",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
   "uid": "ACCUPASS:2606290515531549583066",
   "title": "兒童成長管理免費講座:身高、過敏、專注力一次看懂",
   "url": "https://www.accupass.com/event/2606290515531549583066",
@@ -3985,9 +4045,9 @@
  },
  {
   "source": "ACCUPASS",
-  "uid": "ACCUPASS:2612230808131877842370",
-  "title": "如何提升孩子的自信心",
-  "url": "https://www.accupass.com/event/2612230808131877842370",
+  "uid": "ACCUPASS:2612280248424686290530",
+  "title": "親子營養手作",
+  "url": "https://www.accupass.com/event/2612280248424686290530",
   "org": "",
   "gov": false,
   "price": null,
@@ -3996,13 +4056,13 @@
   "reg_end": null,
   "sessions": [
    {
-    "start": "2026-12-29",
-    "end": "2026-12-29",
+    "start": "2027-01-10",
+    "end": "2027-01-23",
     "city": "臺北市",
     "venue": ""
    }
   ],
-  "text": "如何提升孩子的自信心 提升自信",
+  "text": "親子營養手作 點心",
   "kid_required": true
  },
  {
@@ -4047,6 +4107,28 @@
    }
   ],
   "text": "蛋&番茄 繪本、ZINE迷你市集 主題工作坊--【回憶zine的工作坊】 zine",
+  "kid_required": true
+ },
+ {
+  "source": "ACCUPASS",
+  "uid": "ACCUPASS:2612282328481643737373",
+  "title": "古著停車場 Chako ChakoX好日市集",
+  "url": "https://www.accupass.com/event/2612282328481643737373",
+  "org": "",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-01-02",
+    "end": "2027-01-03",
+    "city": "臺北市",
+    "venue": ""
+   }
+  ],
+  "text": "古著停車場 Chako ChakoX好日市集 Garage Sales",
   "kid_required": true
  },
  {
@@ -4179,28 +4261,6 @@
    }
   ],
   "text": "2027第四屆好年味市集-百人好年味，公園吃辦桌 古早味美食",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
-  "uid": "ACCUPASS:2605110945261830943004",
-  "title": "🎉聖誕開航~~ expo肖年頭家耶誕市集_南西場【築夢飛行所】🎉|誠品生活文創平臺expo",
-  "url": "https://www.accupass.com/event/2605110945261830943004",
-  "org": "",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2026-12-08",
-    "end": "2026-12-29",
-    "city": "臺北市",
-    "venue": ""
-   }
-  ],
-  "text": "🎉聖誕開航~~ expo肖年頭家耶誕市集＿南西場【築夢飛行所】🎉｜誠品生活文創平台expo expo誠品生活文創平台",
   "kid_required": true
  },
  {
@@ -4403,28 +4463,6 @@
  },
  {
   "source": "ACCUPASS",
-  "uid": "ACCUPASS:2609010906082513196150",
-  "title": "2027 臺灣兩棲爬蟲特寵嘉年華-臺北花博新春場-",
-  "url": "https://www.accupass.com/event/2609010906082513196150",
-  "org": "",
-  "gov": false,
-  "price": null,
-  "age": null,
-  "reg_start": null,
-  "reg_end": null,
-  "sessions": [
-   {
-    "start": "2027-02-12",
-    "end": "2027-02-14",
-    "city": "臺北市",
-    "venue": ""
-   }
-  ],
-  "text": "2027 台灣兩棲爬蟲特寵嘉年華-台北花博新春場- 守宮",
-  "kid_required": true
- },
- {
-  "source": "ACCUPASS",
   "uid": "ACCUPASS:2612161707511965912350",
   "title": "好運島遊,唱旺2027!大南方新創開運嘉年華",
   "url": "https://www.accupass.com/event/2612161707511965912350",
@@ -4443,6 +4481,28 @@
    }
   ],
   "text": "好運島遊，唱旺2027！大南方新創開運嘉年華 2027年",
+  "kid_required": true
+ },
+ {
+  "source": "ACCUPASS",
+  "uid": "ACCUPASS:2609010906082513196150",
+  "title": "2027 臺灣兩棲爬蟲特寵嘉年華-臺北花博新春場-",
+  "url": "https://www.accupass.com/event/2609010906082513196150",
+  "org": "",
+  "gov": false,
+  "price": null,
+  "age": null,
+  "reg_start": null,
+  "reg_end": null,
+  "sessions": [
+   {
+    "start": "2027-02-12",
+    "end": "2027-02-14",
+    "city": "臺北市",
+    "venue": ""
+   }
+  ],
+  "text": "2027 台灣兩棲爬蟲特寵嘉年華-台北花博新春場- 守宮",
   "kid_required": true
  },
  {

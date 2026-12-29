@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29 05:33",
- "today": "2026-12-29",
+ "generated": "2026-12-30 02:55",
+ "today": "2026-12-30",
  "config": {
   "年齡下限": 6,
   "年齡上限": 8,
@@ -74,51 +74,51 @@
   {
    "source": "文化部",
    "status": "成功",
-   "fetched": 846,
+   "fetched": 833,
    "kept": 45,
-   "seconds": 2.9
+   "seconds": 3.5
   },
   {
    "source": "觀光署",
    "status": "成功",
    "fetched": 1346,
    "kept": 28,
-   "seconds": 2.8
+   "seconds": 3.3
   },
   {
    "source": "北市圖",
    "status": "成功",
    "fetched": 4,
    "kept": 4,
-   "seconds": 1.8
+   "seconds": 0.9
   },
   {
    "source": "新北圖",
    "status": "成功",
-   "fetched": 12,
-   "kept": 11,
-   "seconds": 5.2
+   "fetched": 13,
+   "kept": 12,
+   "seconds": 5.5
   },
   {
    "source": "科教館",
    "status": "成功",
    "fetched": 32,
    "kept": 26,
-   "seconds": 26.9
+   "seconds": 26.6
   },
   {
    "source": "桃園市民卡",
    "status": "成功",
    "fetched": 0,
    "kept": 0,
-   "seconds": 1.6
+   "seconds": 0.9
   },
   {
    "source": "ACCUPASS",
    "status": "成功",
    "fetched": 131,
-   "kept": 58,
-   "seconds": 3.7
+   "kept": 57,
+   "seconds": 4.9
   },
   {
    "source": "花博公園",
@@ -130,22 +130,22 @@
   {
    "source": "華山1914",
    "status": "成功",
-   "fetched": 28,
+   "fetched": 29,
    "kept": 1,
-   "seconds": 4.2
+   "seconds": 4.7
   },
   {
    "source": "松山文創園區",
    "status": "成功",
-   "fetched": 17,
+   "fetched": 19,
    "kept": 0,
-   "seconds": 1.0
+   "seconds": 1.2
   },
   {
    "source": "新聞線索",
    "status": "成功",
-   "fetched": 151,
-   "kept": 151
+   "fetched": 162,
+   "kept": 162
   }
  ],
  "events": [
@@ -331,6 +331,41 @@
    "no": 5
   },
   {
+   "uid": "新北圖:3e94962d442a42de9e63886ea737fcb0",
+   "key": "新店分館116年1月社區學堂01200127三羊羊得意手作以兩場全程參與為優先",
+   "title": "【新店分館】116年1月社區學堂 - 01/20、01/27(三) 羊羊得意手作(以兩場全程參與為優先)",
+   "url": "https://www.library.ntpc.gov.tw/singlehtml/ActvInfo?cntId=3e94962d442a42de9e63886ea737fcb0",
+   "view": "main",
+   "tier": 1,
+   "sources": [
+    "新北圖"
+   ],
+   "org": "新北市立圖書館",
+   "city": "新北市",
+   "region": "北部",
+   "home": true,
+   "venue": "新店分館3樓多功能教室(新北市新店區北新路三段105巷2號3樓)",
+   "next": "2027-01-20",
+   "start": "2027-01-20",
+   "end": "2027-01-27",
+   "dates": [
+    "2027-01-20",
+    "2027-01-27"
+   ],
+   "long": false,
+   "weekend": false,
+   "new": true,
+   "first_seen": "2026-12-30",
+   "price": 0,
+   "price_label": "免費",
+   "age": null,
+   "age_label": "未標示",
+   "reg_start": null,
+   "reg_end": null,
+   "reg_status": "",
+   "no": 6
+  },
+  {
    "uid": "新北圖:646a3a432d32421b89de843a05b5f8cf",
    "key": "平溪分館116年寒假閱讀推廣活動121221",
    "title": "【平溪分館】116年寒假閱讀推廣活動1/21-2/21",
@@ -354,7 +389,7 @@
    ],
    "long": false,
    "weekend": false,
-   "new": true,
+   "new": false,
    "first_seen": "2026-12-23",
    "price": 0,
    "price_label": "免費",
@@ -363,7 +398,7 @@
    "reg_start": "2027-01-29",
    "reg_end": null,
    "reg_status": "即將開放報名",
-   "no": 6
+   "no": 7
   },
   {
    "uid": "新北圖:11c3f8b2c73f4d6a97683d5b3e3ddbbd",
@@ -402,7 +437,7 @@
    "reg_start": "2027-01-09",
    "reg_end": null,
    "reg_status": "即將開放報名",
-   "no": 7
+   "no": 8
   },
   {
    "uid": "新北圖:3a08585b437f4b959be676f2ce9db31b",
@@ -436,7 +471,7 @@
    "reg_start": "2026-12-29",
    "reg_end": "2027-01-20",
    "reg_status": "報名中",
-   "no": 8
+   "no": 9
   },
   {
    "uid": "新北圖:0f188e4ba2df4402ab70d531f07e7bbc",
@@ -462,7 +497,7 @@
    ],
    "long": false,
    "weekend": false,
-   "new": true,
+   "new": false,
    "first_seen": "2026-12-23",
    "price": 0,
    "price_label": "免費",
@@ -474,7 +509,7 @@
    "reg_start": "2027-01-15",
    "reg_end": "2027-01-18",
    "reg_status": "即將開放報名",
-   "no": 9
+   "no": 10
   },
   {
    "uid": "新北圖:585398c19ceb4b29ba08ec1aaa3a1a52",
@@ -508,7 +543,7 @@
    "reg_start": null,
    "reg_end": null,
    "reg_status": "",
-   "no": 10
+   "no": 11
   },
   {
    "uid": "新北圖:3ca84c14c3e7449e9f6a1ee59fb03f40",
@@ -542,7 +577,7 @@
    "reg_start": null,
    "reg_end": null,
    "reg_status": "",
-   "no": 11
+   "no": 12
   },
   {
    "uid": "新北圖:4aebe7f2a38f495a9c31798f2cfa9468",
@@ -576,7 +611,7 @@
    "reg_start": null,
    "reg_end": null,
    "reg_status": "",
-   "no": 12
+   "no": 13
   },
   {
    "uid": "觀光署:Event_387000000A_010058",
@@ -593,11 +628,11 @@
    "region": "中部",
    "home": false,
    "venue": "中區",
-   "next": "2026-12-29",
+   "next": "2026-12-30",
    "start": "2026-02-15",
    "end": "2027-03-09",
    "dates": [
-    "2026-12-29"
+    "2026-12-30"
    ],
    "long": true,
    "weekend": true,
@@ -610,7 +645,7 @@
    "reg_start": null,
    "reg_end": null,
    "reg_status": "",
-   "no": 13
+   "no": 14
   },
   {
    "uid": "文化部:698f772f26b32454e437c995",
@@ -627,11 +662,11 @@
    "region": "中部",
    "home": false,
    "venue": "雲林布袋戲館",
-   "next": "2026-12-29",
+   "next": "2026-12-30",
    "start": "2026-01-02",
    "end": "2026-12-31",
    "dates": [
-    "2026-12-29"
+    "2026-12-30"
    ],
    "long": true,
    "weekend": false,
@@ -644,7 +679,7 @@
    "reg_start": null,
    "reg_end": null,
    "reg_status": "",
-   "no": 14
+   "no": 15
   },
   {
    "uid": "文化部:698f772d26b32454e437c994",
@@ -661,11 +696,11 @@
    "region": "中部",
    "home": false,
    "venue": "雲林布袋戲館",
-   "next": "2026-12-29",
+   "next": "2026-12-30",
    "start": "2026-01-02",
    "end": "2026-12-31",
    "dates": [
-    "2026-12-29"
+    "2026-12-30"
    ],
    "long": true,
    "weekend": false,
@@ -678,7 +713,7 @@
    "reg_start": null,
    "reg_end": null,
    "reg_status": "",
-   "no": 15
+   "no": 16
   },
   {
    "uid": "文化部:698cd2b326b32454e437c913",
@@ -695,11 +730,11 @@
    "region": "南部",
    "home": false,
    "venue": "國立臺灣史前文化博物館南科考古館",
-   "next": "2026-12-29",
+   "next": "2026-12-30",
    "start": "2026-01-01",
    "end": "2026-12-31",
    "dates": [
-    "2026-12-29"
+    "2026-12-30"
    ],
    "long": true,
    "weekend": false,
@@ -712,7 +747,7 @@
    "reg_start": null,
    "reg_end": null,
    "reg_status": "",
-   "no": 16
+   "no": 17
   },
   {
    "uid": "文化部:6aec3791647ad3bb538f9790",
@@ -729,11 +764,11 @@
    "region": "北部",
    "home": true,
    "venue": "中正紀念堂 三樓 多媒體人權展區",
-   "next": "2026-12-29",
+   "next": "2026-12-30",
    "start": "2026-11-05",
    "end": "2029-10-31",
    "dates": [
-    "2026-12-29"
+    "2026-12-30"
    ],
    "long": true,
    "weekend": true,
@@ -746,7 +781,7 @@
    "reg_start": null,
    "reg_end": null,
    "reg_status": "",
-   "no": 17
+   "no": 18
   },
   {
    "uid": "文化部:6a28645126b3243414ccd0af",
@@ -763,11 +798,11 @@
    "region": "北部",
    "home": true,
    "venue": "郵政博物館",
-   "next": "2026-12-29",
+   "next": "2026-12-30",
    "start": "2026-07-11",
    "end": "2027-01-03",
    "dates": [
-    "2026-12-29",
+    "2026-12-30",
     "2027-01-01"
    ],
    "long": true,
@@ -781,7 +816,7 @@
    "reg_start": null,
    "reg_end": null,
    "reg_status": "",
-   "no": 18
+   "no": 19
   },
   {
    "uid": "文化部:696aa7bb26b3243b1ca0c064",
@@ -798,11 +833,11 @@
    "region": "南部",
    "home": false,
    "venue": "高雄市旗山生活文化園區(原舊鼓山國小)",
-   "next": "2026-12-29",
+   "next": "2026-12-30",
    "start": "2026-01-01",
    "end": "2026-12-31",
    "dates": [
-    "2026-12-29"
+    "2026-12-30"
    ],
    "long": true,
    "weekend": false,
@@ -818,7 +853,7 @@
    "reg_start": null,
    "reg_end": null,
    "reg_status": "",
-   "no": 19
+   "no": 20
   },
   {
    "uid": "文化部:6973eb0b26b32454e437c3ec",
@@ -835,11 +870,11 @@
    "region": "北部",
    "home": true,
    "venue": "桃園市土地公文化館",
-   "next": "2026-12-29",
+   "next": "2026-12-30",
    "start": "2026-01-02",
    "end": "2026-12-31",
    "dates": [
-    "2026-12-29"
+    "2026-12-30"
    ],
    "long": true,
    "weekend": false,
@@ -852,7 +887,7 @@
    "reg_start": null,
    "reg_end": null,
    "reg_status": "",
-   "no": 20
+   "no": 21
   },
   {
    "uid": "文化部:5b3dd544aaa378d7ca9a2e9a",
@@ -869,11 +904,11 @@
    "region": "中部",
    "home": false,
    "venue": "人類文化廳二樓",
-   "next": "2026-12-29",
-   "start": "2026-12-29",
+   "next": "2026-12-30",
+   "start": "2026-12-30",
    "end": "2028-12-31",
    "dates": [
-    "2026-12-29"
+    "2026-12-30"
    ],
    "long": true,
    "weekend": true,
@@ -886,7 +921,7 @@
    "reg_start": null,
    "reg_end": null,
    "reg_status": "",
-   "no": 21
+   "no": 22
   },
   {
    "uid": "文化部:65eaa9c931bef923aa07d72e",
@@ -903,11 +938,11 @@
    "region": "中部",
    "home": false,
    "venue": "國立自然科學博物館",
-   "next": "2026-12-29",
+   "next": "2026-12-30",
    "start": "2024-01-19",
    "end": "2034-12-31",
    "dates": [
-    "2026-12-29"
+    "2026-12-30"
    ],
    "long": true,
    "weekend": true,
@@ -920,7 +955,7 @@
    "reg_start": null,
    "reg_end": null,
    "reg_status": "",
-   "no": 22
+   "no": 23
   },
   {
    "uid": "文化部:69b1c11e26b3242a48a9da86",
@@ -937,11 +972,11 @@
    "region": "南部",
    "home": false,
    "venue": "高雄市立歷史博物館",
-   "next": "2026-12-29",
+   "next": "2026-12-30",
    "start": "2026-01-01",
    "end": "2026-12-31",
    "dates": [
-    "2026-12-29"
+    "2026-12-30"
    ],
    "long": true,
    "weekend": false,
@@ -954,40 +989,6 @@
     99
    ],
    "age_label": "5歲以上",
-   "reg_start": null,
-   "reg_end": null,
-   "reg_status": "",
-   "no": 23
-  },
-  {
-   "uid": "ACCUPASS:2612210619296738318490",
-   "key": "免費線上職人講座該如何從生活中培養孩子自律學習能力",
-   "title": "免費線上|職人講座| 該如何從生活中培養孩子自律學習能力",
-   "url": "https://www.accupass.com/event/2612210619296738318490",
-   "view": "main",
-   "tier": 2,
-   "sources": [
-    "ACCUPASS"
-   ],
-   "org": "",
-   "city": "臺北市",
-   "region": "北部",
-   "home": true,
-   "venue": "",
-   "next": "2027-01-08",
-   "start": "2027-01-08",
-   "end": "2027-01-08",
-   "dates": [
-    "2027-01-08"
-   ],
-   "long": false,
-   "weekend": false,
-   "new": false,
-   "first_seen": "2026-12-22",
-   "price": 0,
-   "price_label": "免費",
-   "age": null,
-   "age_label": "未標示",
    "reg_start": null,
    "reg_end": null,
    "reg_status": "",
@@ -1008,11 +1009,11 @@
    "region": "北部",
    "home": true,
    "venue": "",
-   "next": "2026-12-29",
+   "next": "2026-12-30",
    "start": "2026-11-10",
    "end": "2027-11-01",
    "dates": [
-    "2026-12-29"
+    "2026-12-30"
    ],
    "long": true,
    "weekend": true,
@@ -1042,11 +1043,11 @@
    "region": "北部",
    "home": true,
    "venue": "《定格微光》線上攝影展",
-   "next": "2026-12-29",
+   "next": "2026-12-30",
    "start": "2025-10-15",
    "end": "2026-12-31",
    "dates": [
-    "2026-12-29"
+    "2026-12-30"
    ],
    "long": true,
    "weekend": false,
@@ -1076,11 +1077,11 @@
    "region": "南部",
    "home": false,
    "venue": "",
-   "next": "2026-12-29",
+   "next": "2026-12-30",
    "start": "2026-11-21",
    "end": "2027-02-14",
    "dates": [
-    "2026-12-29"
+    "2026-12-30"
    ],
    "long": true,
    "weekend": true,
@@ -1110,11 +1111,11 @@
    "region": "中部",
    "home": false,
    "venue": "臺灣客家文化館(客家委員會客家文化發展中心)",
-   "next": "2026-12-29",
+   "next": "2026-12-30",
    "start": "2026-01-01",
    "end": "2026-12-31",
    "dates": [
-    "2026-12-29"
+    "2026-12-30"
    ],
    "long": true,
    "weekend": false,
@@ -1128,40 +1129,6 @@
    "reg_end": null,
    "reg_status": "",
    "no": 28
-  },
-  {
-   "uid": "ACCUPASS:2612230808131877842370",
-   "key": "如何提升孩子的自信心",
-   "title": "如何提升孩子的自信心",
-   "url": "https://www.accupass.com/event/2612230808131877842370",
-   "view": "main",
-   "tier": 4,
-   "sources": [
-    "ACCUPASS"
-   ],
-   "org": "",
-   "city": "臺北市",
-   "region": "北部",
-   "home": true,
-   "venue": "",
-   "next": "2026-12-29",
-   "start": "2026-12-29",
-   "end": "2026-12-29",
-   "dates": [
-    "2026-12-29"
-   ],
-   "long": false,
-   "weekend": false,
-   "new": true,
-   "first_seen": "2026-12-29",
-   "price": null,
-   "price_label": "未標示",
-   "age": null,
-   "age_label": "未標示",
-   "reg_start": null,
-   "reg_end": null,
-   "reg_status": "",
-   "no": 29
   },
   {
    "uid": "ACCUPASS:2612240403527274421660",
@@ -1178,11 +1145,11 @@
    "region": "北部",
    "home": true,
    "venue": "",
-   "next": "2026-12-29",
+   "next": "2026-12-30",
    "start": "2026-12-26",
    "end": "2027-01-31",
    "dates": [
-    "2026-12-29"
+    "2026-12-30"
    ],
    "long": false,
    "weekend": true,
@@ -1195,7 +1162,7 @@
    "reg_start": null,
    "reg_end": null,
    "reg_status": "",
-   "no": 30
+   "no": 29
   },
   {
    "uid": "ACCUPASS:2612100434471220980456",
@@ -1229,7 +1196,7 @@
    "reg_start": null,
    "reg_end": null,
    "reg_status": "",
-   "no": 31
+   "no": 30
   },
   {
    "uid": "ACCUPASS:2612200416406060502210",
@@ -1263,7 +1230,7 @@
    "reg_start": null,
    "reg_end": null,
    "reg_status": "",
-   "no": 32
+   "no": 31
   },
   {
    "uid": "文化部:6ae772eb26b3245efc75375d",
@@ -1298,7 +1265,7 @@
    "reg_start": null,
    "reg_end": null,
    "reg_status": "",
-   "no": 33
+   "no": 32
   },
   {
    "uid": "ACCUPASS:2612220347151573625637",
@@ -1323,7 +1290,7 @@
    ],
    "long": false,
    "weekend": true,
-   "new": true,
+   "new": false,
    "first_seen": "2026-12-23",
    "price": null,
    "price_label": "未標示",
@@ -1332,7 +1299,7 @@
    "reg_start": null,
    "reg_end": null,
    "reg_status": "",
-   "no": 34
+   "no": 33
   },
   {
    "uid": "文化部:6a76106e26b32427d0604384",
@@ -1368,7 +1335,7 @@
    "reg_start": null,
    "reg_end": null,
    "reg_status": "",
-   "no": 35
+   "no": 34
   },
   {
    "uid": "ACCUPASS:2612110209301077028223",
@@ -1402,7 +1369,7 @@
    "reg_start": null,
    "reg_end": null,
    "reg_status": "",
-   "no": 36
+   "no": 35
   },
   {
    "uid": "文化部:6b15950e26b3245efc753918",
@@ -1436,7 +1403,7 @@
    "reg_start": null,
    "reg_end": null,
    "reg_status": "",
-   "no": 37
+   "no": 36
   },
   {
    "uid": "文化部:6af5f2c126b3245efc7537d1",
@@ -1473,7 +1440,7 @@
    "reg_start": null,
    "reg_end": null,
    "reg_status": "",
-   "no": 38
+   "no": 37
   },
   {
    "uid": "文化部:6b2359e6647a7a6fb5be854f",
@@ -1507,7 +1474,7 @@
    "reg_start": null,
    "reg_end": null,
    "reg_status": "",
-   "no": 39
+   "no": 38
   },
   {
    "uid": "文化部:6af4a17c26b3245efc7537c2",
@@ -1535,6 +1502,40 @@
    "weekend": false,
    "new": false,
    "first_seen": "2026-12-02",
+   "price": null,
+   "price_label": "未標示",
+   "age": null,
+   "age_label": "未標示",
+   "reg_start": null,
+   "reg_end": null,
+   "reg_status": "",
+   "no": 39
+  },
+  {
+   "uid": "ACCUPASS:2612280248424686290530",
+   "key": "親子營養手作",
+   "title": "親子營養手作",
+   "url": "https://www.accupass.com/event/2612280248424686290530",
+   "view": "main",
+   "tier": 4,
+   "sources": [
+    "ACCUPASS"
+   ],
+   "org": "",
+   "city": "臺北市",
+   "region": "北部",
+   "home": true,
+   "venue": "",
+   "next": "2027-01-10",
+   "start": "2027-01-10",
+   "end": "2027-01-23",
+   "dates": [
+    "2027-01-10"
+   ],
+   "long": false,
+   "weekend": false,
+   "new": true,
+   "first_seen": "2026-12-30",
    "price": null,
    "price_label": "未標示",
    "age": null,
@@ -1580,8 +1581,8 @@
   },
   {
    "uid": "ACCUPASS:2612150514072274615880",
-   "key": "臺北場116從零用錢到夢想親子金錢探險日",
-   "title": "【臺北場】1/16 從零用錢到夢想:《親子金錢探險日》",
+   "key": "臺北場大童場小三小六116從零用錢到夢想親子金錢探險日",
+   "title": "【臺北場・大童場 小三-小六】1/16 從零用錢到夢想:《親子金錢探險日》",
    "url": "https://www.accupass.com/event/2612150514072274615880",
    "view": "main",
    "tier": 4,
@@ -1718,8 +1719,8 @@
   },
   {
    "uid": "ACCUPASS:2612150659171648548438",
-   "key": "臺中場117從零用錢到夢想親子金錢探險日",
-   "title": "【臺中場】1/17 從零用錢到夢想:《親子金錢探險日》",
+   "key": "臺中場大童場小三小六117從零用錢到夢想親子金錢探險日",
+   "title": "【臺中場・大童場 小三-小六】1/17 從零用錢到夢想:《親子金錢探險日》",
    "url": "https://www.accupass.com/event/2612150659171648548438",
    "view": "main",
    "tier": 4,
@@ -2479,8 +2480,8 @@
   },
   {
    "uid": "ACCUPASS:2612180558411368011889",
-   "key": "新竹場220從零用錢到夢想親子金錢探險日",
-   "title": "【新竹場】2/20 從零用錢到夢想:《親子金錢探險日》",
+   "key": "新竹場大童場小三小六220從零用錢到夢想親子金錢探險日",
+   "title": "【新竹場・大童場 小三-小六】2/20 從零用錢到夢想:《親子金錢探險日》",
    "url": "https://www.accupass.com/event/2612180558411368011889",
    "view": "main",
    "tier": 4,
@@ -2500,7 +2501,7 @@
    ],
    "long": false,
    "weekend": false,
-   "new": true,
+   "new": false,
    "first_seen": "2026-12-23",
    "price": null,
    "price_label": "未標示",
@@ -2513,8 +2514,8 @@
   },
   {
    "uid": "ACCUPASS:2612150719061109132148",
-   "key": "臺北場220從零用錢到夢想親子金錢探險日",
-   "title": "【臺北場】2/20 從零用錢到夢想:《親子金錢探險日》",
+   "key": "臺北場大童場小三小六220從零用錢到夢想親子金錢探險日",
+   "title": "【臺北場・大童場 小三-小六】2/20 從零用錢到夢想:《親子金錢探險日》",
    "url": "https://www.accupass.com/event/2612150719061109132148",
    "view": "main",
    "tier": 4,
@@ -2534,7 +2535,7 @@
    ],
    "long": false,
    "weekend": false,
-   "new": true,
+   "new": false,
    "first_seen": "2026-12-23",
    "price": null,
    "price_label": "未標示",
@@ -2547,8 +2548,8 @@
   },
   {
    "uid": "ACCUPASS:2612150723497911728600",
-   "key": "高雄場220從零用錢到夢想親子金錢探險日",
-   "title": "【高雄場】2/20 從零用錢到夢想:《親子金錢探險日》",
+   "key": "高雄場小童場中班小二220從零用錢到夢想親子金錢探險日",
+   "title": "【高雄場・小童場 中班-小二】2/20 從零用錢到夢想:《親子金錢探險日》",
    "url": "https://www.accupass.com/event/2612150723497911728600",
    "view": "main",
    "tier": 4,
@@ -2596,11 +2597,12 @@
    "venue": "D.D.Box 劇場(Date Day Box)",
    "next": "2027-02-20",
    "start": "2027-02-20",
-   "end": "2027-02-27",
+   "end": "2027-02-28",
    "dates": [
     "2027-02-20",
     "2027-02-21",
-    "2027-02-27"
+    "2027-02-27",
+    "2027-02-28"
    ],
    "long": false,
    "weekend": false,
@@ -2666,11 +2668,11 @@
    "region": "南部",
    "home": false,
    "venue": "",
-   "next": "2026-12-29",
+   "next": "2026-12-30",
    "start": "2026-11-21",
    "end": "2027-01-16",
    "dates": [
-    "2026-12-29"
+    "2026-12-30"
    ],
    "long": true,
    "weekend": true,
@@ -2700,11 +2702,11 @@
    "region": "北部",
    "home": true,
    "venue": "",
-   "next": "2026-12-29",
+   "next": "2026-12-30",
    "start": "2026-08-18",
    "end": "2027-02-15",
    "dates": [
-    "2026-12-29"
+    "2026-12-30"
    ],
    "long": true,
    "weekend": true,
@@ -2734,11 +2736,11 @@
    "region": "北部",
    "home": true,
    "venue": "",
-   "next": "2026-12-29",
+   "next": "2026-12-30",
    "start": "2026-10-30",
    "end": "2027-04-11",
    "dates": [
-    "2026-12-29"
+    "2026-12-30"
    ],
    "long": true,
    "weekend": true,
@@ -2768,11 +2770,11 @@
    "region": "北部",
    "home": true,
    "venue": "松山 機場 國際 線 候 機 室",
-   "next": "2026-12-29",
+   "next": "2026-12-30",
    "start": "2026-11-01",
    "end": "2027-01-31",
    "dates": [
-    "2026-12-29"
+    "2026-12-30"
    ],
    "long": true,
    "weekend": true,
@@ -2786,40 +2788,6 @@
    "reg_end": null,
    "reg_status": "",
    "no": 76
-  },
-  {
-   "uid": "ACCUPASS:2601270519191944182174",
-   "key": "限時優惠兒童英語會話線上桌遊課讓孩子情不自禁開口說英語",
-   "title": "【限時優惠】 兒童英語會話線上桌遊課 讓孩子情不自禁開口說英語",
-   "url": "https://www.accupass.com/event/2601270519191944182174",
-   "view": "main",
-   "tier": 4,
-   "sources": [
-    "ACCUPASS"
-   ],
-   "org": "",
-   "city": "臺北市",
-   "region": "北部",
-   "home": true,
-   "venue": "",
-   "next": "2026-12-29",
-   "start": "2026-07-01",
-   "end": "2027-02-28",
-   "dates": [
-    "2026-12-29"
-   ],
-   "long": true,
-   "weekend": true,
-   "new": true,
-   "first_seen": "2026-12-29",
-   "price": null,
-   "price_label": "未標示",
-   "age": null,
-   "age_label": "未標示",
-   "reg_start": null,
-   "reg_end": null,
-   "reg_status": "",
-   "no": 77
   },
   {
    "uid": "文化部:69cc269326b3242a48a9dfc1",
@@ -2836,11 +2804,11 @@
    "region": "南部",
    "home": false,
    "venue": "嘉義縣表演藝術中心",
-   "next": "2026-12-29",
+   "next": "2026-12-30",
    "start": "2026-01-31",
    "end": "2027-01-31",
    "dates": [
-    "2026-12-29",
+    "2026-12-30",
     "2027-01-01"
    ],
    "long": true,
@@ -2854,7 +2822,7 @@
    "reg_start": null,
    "reg_end": null,
    "reg_status": "",
-   "no": 78
+   "no": 77
   },
   {
    "uid": "ACCUPASS:2103301021531578507856",
@@ -2871,11 +2839,11 @@
    "region": "中部",
    "home": false,
    "venue": "",
-   "next": "2026-12-29",
+   "next": "2026-12-30",
    "start": "2023-03-01",
    "end": "2030-12-29",
    "dates": [
-    "2026-12-29"
+    "2026-12-30"
    ],
    "long": true,
    "weekend": true,
@@ -2888,7 +2856,7 @@
    "reg_start": null,
    "reg_end": null,
    "reg_status": "",
-   "no": 79
+   "no": 78
   },
   {
    "uid": "文化部:69ebd96026b3242a48a9e6b5",
@@ -2905,11 +2873,11 @@
    "region": "北部",
    "home": false,
    "venue": "新瓦屋客家文化保存區",
-   "next": "2026-12-29",
+   "next": "2026-12-30",
    "start": "2026-01-01",
    "end": "2026-12-31",
    "dates": [
-    "2026-12-29"
+    "2026-12-30"
    ],
    "long": true,
    "weekend": false,
@@ -2922,7 +2890,7 @@
    "reg_start": null,
    "reg_end": null,
    "reg_status": "",
-   "no": 80
+   "no": 79
   },
   {
    "uid": "ACCUPASS:2606291307179354507070",
@@ -2939,11 +2907,11 @@
    "region": "北部",
    "home": true,
    "venue": "",
-   "next": "2026-12-29",
+   "next": "2026-12-30",
    "start": "2026-10-11",
    "end": "2026-12-31",
    "dates": [
-    "2026-12-29"
+    "2026-12-30"
    ],
    "long": true,
    "weekend": false,
@@ -2956,7 +2924,7 @@
    "reg_start": null,
    "reg_end": null,
    "reg_status": "",
-   "no": 81
+   "no": 80
   },
   {
    "uid": "文化部:699f5a5926b32454e437cb40",
@@ -2973,11 +2941,11 @@
    "region": "南部",
    "home": false,
    "venue": "高雄市電影館",
-   "next": "2026-12-29",
+   "next": "2026-12-30",
    "start": "2026-01-01",
    "end": "2026-12-31",
    "dates": [
-    "2026-12-29"
+    "2026-12-30"
    ],
    "long": true,
    "weekend": false,
@@ -2990,7 +2958,7 @@
    "reg_start": null,
    "reg_end": null,
    "reg_status": "",
-   "no": 82
+   "no": 81
   },
   {
    "uid": "文化部:5cd25532aaa3f054c2cc6bad",
@@ -3024,6 +2992,40 @@
    "reg_start": null,
    "reg_end": null,
    "reg_status": "",
+   "no": 82
+  },
+  {
+   "uid": "ACCUPASS:2611240935541310462905",
+   "key": "愛與陪伴親子瑜伽課一大一小孩子36歲8堂",
+   "title": "《愛與陪伴|親子瑜伽課》一大一小・孩子 3–6 歲|8 堂",
+   "url": "https://www.accupass.com/event/2611240935541310462905",
+   "view": "main",
+   "tier": 4,
+   "sources": [
+    "ACCUPASS"
+   ],
+   "org": "",
+   "city": "新竹縣",
+   "region": "北部",
+   "home": false,
+   "venue": "",
+   "next": "2027-01-08",
+   "start": "2027-01-08",
+   "end": "2027-03-19",
+   "dates": [
+    "2027-01-08"
+   ],
+   "long": true,
+   "weekend": false,
+   "new": true,
+   "first_seen": "2026-12-30",
+   "price": null,
+   "price_label": "未標示",
+   "age": null,
+   "age_label": "未標示",
+   "reg_start": null,
+   "reg_end": null,
+   "reg_status": "",
    "no": 83
   },
   {
@@ -3041,11 +3043,11 @@
    "region": "東部",
    "home": false,
    "venue": "花蓮市 花蓮縣各鄉鎮",
-   "next": "2026-12-29",
+   "next": "2026-12-30",
    "start": "2026-11-29",
    "end": "2027-01-05",
    "dates": [
-    "2026-12-29"
+    "2026-12-30"
    ],
    "long": false,
    "weekend": true,
@@ -3075,11 +3077,11 @@
    "region": "中部",
    "home": false,
    "venue": "中區 綠川里臺灣大道一段1號",
-   "next": "2026-12-29",
+   "next": "2026-12-30",
    "start": "2026-12-14",
    "end": "2027-01-04",
    "dates": [
-    "2026-12-29"
+    "2026-12-30"
    ],
    "long": false,
    "weekend": true,
@@ -3109,11 +3111,11 @@
    "region": "南部",
    "home": false,
    "venue": "中西區",
-   "next": "2026-12-29",
+   "next": "2026-12-30",
    "start": "2026-11-27",
    "end": "2027-01-04",
    "dates": [
-    "2026-12-29"
+    "2026-12-30"
    ],
    "long": false,
    "weekend": true,
@@ -3143,11 +3145,11 @@
    "region": "北部",
    "home": true,
    "venue": "瑞芳區 金光路8號(新北市立黃金博物館)",
-   "next": "2026-12-29",
+   "next": "2026-12-30",
    "start": "2026-12-25",
    "end": "2027-01-03",
    "dates": [
-    "2026-12-29"
+    "2026-12-30"
    ],
    "long": false,
    "weekend": true,
@@ -3823,11 +3825,11 @@
    "region": "南部",
    "home": false,
    "venue": "車城鄉 海口港看海美術館",
-   "next": "2026-12-29",
+   "next": "2026-12-30",
    "start": "2026-12-20",
    "end": "2027-03-01",
    "dates": [
-    "2026-12-29"
+    "2026-12-30"
    ],
    "long": true,
    "weekend": true,
@@ -3857,11 +3859,11 @@
    "region": "南部",
    "home": false,
    "venue": "鹽埕區 高雄流行音樂中心 珊瑚礁群、鯨魚堤岸",
-   "next": "2026-12-29",
+   "next": "2026-12-30",
    "start": "2026-11-14",
    "end": "2027-01-04",
    "dates": [
-    "2026-12-29"
+    "2026-12-30"
    ],
    "long": true,
    "weekend": true,
@@ -3891,11 +3893,11 @@
    "region": "南部",
    "home": false,
    "venue": "前金區 中央公園",
-   "next": "2026-12-29",
+   "next": "2026-12-30",
    "start": "2026-11-13",
    "end": "2027-01-04",
    "dates": [
-    "2026-12-29"
+    "2026-12-30"
    ],
    "long": true,
    "weekend": true,
@@ -4033,11 +4035,11 @@
    "region": "北部",
    "home": true,
    "venue": "花博公園",
-   "next": "2026-12-29",
+   "next": "2026-12-30",
    "start": "2026-12-22",
    "end": "2027-01-24",
    "dates": [
-    "2026-12-29"
+    "2026-12-30"
    ],
    "long": false,
    "weekend": true,
@@ -4067,11 +4069,11 @@
    "region": "中部",
    "home": false,
    "venue": "",
-   "next": "2026-12-29",
+   "next": "2026-12-30",
    "start": "2026-12-04",
    "end": "2027-01-04",
    "dates": [
-    "2026-12-29"
+    "2026-12-30"
    ],
    "long": false,
    "weekend": true,
@@ -4085,40 +4087,6 @@
    "reg_end": null,
    "reg_status": "",
    "no": 114
-  },
-  {
-   "uid": "ACCUPASS:2605110945261830943004",
-   "key": "聖誕開航expo肖年頭家耶誕市集南西場築夢飛行所誠品生活文創平臺expo",
-   "title": "🎉聖誕開航~~ expo肖年頭家耶誕市集_南西場【築夢飛行所】🎉|誠品生活文創平臺expo",
-   "url": "https://www.accupass.com/event/2605110945261830943004",
-   "view": "outing",
-   "tier": 4,
-   "sources": [
-    "ACCUPASS"
-   ],
-   "org": "",
-   "city": "臺北市",
-   "region": "北部",
-   "home": true,
-   "venue": "",
-   "next": "2026-12-29",
-   "start": "2026-12-08",
-   "end": "2026-12-29",
-   "dates": [
-    "2026-12-29"
-   ],
-   "long": false,
-   "weekend": false,
-   "new": true,
-   "first_seen": "2026-12-28",
-   "price": null,
-   "price_label": "未標示",
-   "age": null,
-   "age_label": "未標示",
-   "reg_start": null,
-   "reg_end": null,
-   "reg_status": "",
-   "no": 115
   },
   {
    "uid": "ACCUPASS:2611050905111628911263",
@@ -4152,7 +4120,7 @@
    "reg_start": null,
    "reg_end": null,
    "reg_status": "",
-   "no": 116
+   "no": 115
   },
   {
    "uid": "ACCUPASS:2611180656071886089160",
@@ -4186,7 +4154,7 @@
    "reg_start": null,
    "reg_end": null,
    "reg_status": "",
-   "no": 117
+   "no": 116
   },
   {
    "uid": "ACCUPASS:2612161707511965912350",
@@ -4213,6 +4181,40 @@
    "weekend": false,
    "new": false,
    "first_seen": "2026-12-19",
+   "price": null,
+   "price_label": "未標示",
+   "age": null,
+   "age_label": "未標示",
+   "reg_start": null,
+   "reg_end": null,
+   "reg_status": "",
+   "no": 117
+  },
+  {
+   "uid": "ACCUPASS:2612282328481643737373",
+   "key": "古著停車場chakochakox好日市集",
+   "title": "古著停車場 Chako ChakoX好日市集",
+   "url": "https://www.accupass.com/event/2612282328481643737373",
+   "view": "outing",
+   "tier": 4,
+   "sources": [
+    "ACCUPASS"
+   ],
+   "org": "",
+   "city": "臺北市",
+   "region": "北部",
+   "home": true,
+   "venue": "",
+   "next": "2027-01-02",
+   "start": "2027-01-02",
+   "end": "2027-01-03",
+   "dates": [
+    "2027-01-02"
+   ],
+   "long": false,
+   "weekend": true,
+   "new": true,
+   "first_seen": "2026-12-30",
    "price": null,
    "price_label": "未標示",
    "age": null,
@@ -4611,11 +4613,11 @@
    "region": "北部",
    "home": true,
    "venue": "",
-   "next": "2026-12-29",
+   "next": "2026-12-30",
    "start": "2026-12-16",
    "end": "2027-01-31",
    "dates": [
-    "2026-12-29"
+    "2026-12-30"
    ],
    "long": true,
    "weekend": true,
@@ -4645,11 +4647,11 @@
    "region": "北部",
    "home": true,
    "venue": "",
-   "next": "2026-12-29",
+   "next": "2026-12-30",
    "start": "2026-10-10",
    "end": "2027-12-31",
    "dates": [
-    "2026-12-29"
+    "2026-12-30"
    ],
    "long": true,
    "weekend": true,
